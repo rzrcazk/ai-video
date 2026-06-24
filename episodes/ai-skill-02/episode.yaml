@@ -1,0 +1,98 @@
+title: "AI Skill 结构与编写原创白板"
+slug: "ai-skill-02"
+status: delivered
+
+source:
+  reference_video: "reference/skills-02.mp4"
+  reference_subtitle: "reference/skill-02.srt"
+  notes: "reference/lapian/transcript.txt"
+
+rewrite:
+  script_v5_teaching: "rewrite/rewrite_v5_script.md"
+  srt_v5_teaching: "rewrite/rewrite_v5.srt"
+  script_v4: "rewrite/rewrite_v4_script.md"
+  srt_v4: "rewrite/rewrite_v4.srt"
+  notes: "rewrite/rewrite-notes.md"
+  platform_copy: "rewrite/platform-copy/platform-copy.md"
+  legacy_v03:
+    script: "rewrite/rewrite_script.md"
+    srt: "rewrite/rewrite.srt"
+    note: "v03 teaching-board 板书模式，作为历史参考保留。"
+
+route:
+  selected: "whiteboard"
+  selected_at: "2026-06-15"
+  reason: "基于参考视频和字幕进行拉片分析后，重新撰写技术向脚本 v05_teaching，保留原视频全部技术知识点：目录结构、编写路径、安装配置、作用域、第三方资源。使用 teaching-board 模式生成板书风格白板视频。"
+
+outputs:
+  current_dist: "../../dist/2026-06-17/xiaohongshu/AI Skill结构与编写原创白板/"
+  version: "5-teaching"
+  primary_schema: "outputs.platforms"
+  video: "../../dist/2026-06-17/xiaohongshu/AI Skill结构与编写原创白板/AI Skill结构与编写原创白板-小红书-9x16-v05-teaching.mp4"
+  audio: ""
+  subtitle: "../../dist/2026-06-17/xiaohongshu/AI Skill结构与编写原创白板/AI Skill结构与编写原创白板-小红书-9x16-v05-teaching.srt"
+  preview: "routes/whiteboard/v5_teaching/image/gpt_image_2_teaching-board_1781536452567_01.png"
+  platforms:
+    douyin:
+      platform: "douyin"
+      aspect_ratio: "3:4"
+      date: ""
+      status: "skipped"
+      video: ""
+      subtitle: ""
+      cover: ""
+      notes: "用户本次明确只需要小红书版本。"
+    bilibili:
+      platform: "bilibili"
+      aspect_ratio: "16:9"
+      date: ""
+      status: "skipped"
+      video: ""
+      subtitle: ""
+      cover: ""
+      notes: "用户本次明确只需要小红书版本。"
+    xiaohongshu:
+      platform: "xiaohongshu"
+      aspect_ratio: "9:16"
+      date: "2026-06-17"
+      status: "generated"
+      video: "../../dist/2026-06-17/xiaohongshu/AI Skill结构与编写原创白板/AI Skill结构与编写原创白板-小红书-9x16-v05-teaching.mp4"
+      subtitle: "../../dist/2026-06-17/xiaohongshu/AI Skill结构与编写原创白板/AI Skill结构与编写原创白板-小红书-9x16-v05-teaching.srt"
+      cover: "../../dist/2026-06-17/xiaohongshu/AI Skill结构与编写原创白板/AI Skill结构与编写原创白板-封面-v05-teaching.jpg"
+      notes: "9:16 全屏白板教学视频（v05_teaching，teaching-board 模式），2:04 时长 / 17 张分镜 / 无音轨。脚本保留原视频全部技术知识点：skill.md/scripts/reference/assets 目录结构、3条编写路径、.cloud-skills 安装配置、项目级vs用户级作用域、skills.ss 和 find-skills 第三方资源。"
+
+archive:
+  latest_archive: "archive/ai-skill-02/20260615-231500/归档说明.md"
+  policy: "Archive old dist before replacing current formal deliverables."
+
+srt_audio_overlap_fix:
+  applied_at: '2026-06-22'
+  reason: rewrite.srt 和 rewrite_v5.srt 触发 validate_srt.py 的 tts-overflow 规则。
+  method: 拉长溢出 cue 窗口至字数/5.5字秒+200ms（封顶 4000ms），后续 cue 顺延。
+  remaining_issues:
+    - file: rewrite/rewrite_v5.srt
+      cue: 4
+      text: "今天一次讲清楚：Skill 是什么、怎么写、怎么用。"
+      chars: 21
+      need_ms: 4018
+      have_ms: 4000
+      short_ms: 18
+      note: 21 字中文无法在 4000ms 内读完（5.5cps+200ms padding 上限），需人工拆句。
+    - file: rewrite/rewrite.srt
+      cue: 31
+      text: "去skills.ss开源网站，各种技能应有尽有。"
+      chars: 21
+      need_ms: 4018
+      have_ms: 4000
+      short_ms: 18
+      note: 21 字中文无法在 4000ms 内读完，需人工拆句。
+  affected_files:
+    - episodes/ai-skill-02/rewrite/rewrite_v5.srt
+    - episodes/ai-skill-02/rewrite/rewrite.srt
+  backups:
+    - episodes/ai-skill-02/rewrite/rewrite_v5.srt.bak
+    - episodes/ai-skill-02/rewrite/rewrite.srt.bak
+
+platform_copy:
+  xiaohongshu_v5: "rewrite/platform-copy/platform-copy-v5.md"
+  xiaohongshu_v4: "rewrite/platform-copy/platform-copy.md"

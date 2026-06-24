@@ -1,0 +1,75 @@
+created_at: '2026-06-23'
+episode: ep_2026-06-23-liuqian-magic-math
+outputs:
+  platforms:
+    bilibili:
+      aspect_ratio: '16:9'
+      cover: /Volumes/juanshen/github/ai-video/dist/2026-06-23/bilibili/刘谦魔术数学原理/刘谦魔术数学原理-封面-v01.jpg
+      date: '2026-06-23'
+      post_info: /Volumes/juanshen/github/ai-video/dist/2026-06-23/bilibili/刘谦魔术数学原理/发布文案.md
+      resolution: 1920x1080
+      status: generated
+      subtitle: /Volumes/juanshen/github/ai-video/dist/2026-06-23/bilibili/刘谦魔术数学原理/刘谦魔术数学原理-B站-16x9-v01-whiteboard.srt
+      version: v01
+      video: /Volumes/juanshen/github/ai-video/dist/2026-06-23/bilibili/刘谦魔术数学原理/刘谦魔术数学原理-B站-16x9-v01-whiteboard.mp4
+    douyin:
+      aspect_ratio: '3:4'
+      cover: /Volumes/juanshen/github/ai-video/dist/2026-06-23/douyin/刘谦魔术数学原理/刘谦魔术数学原理-封面-v01.jpg
+      date: '2026-06-23'
+      post_info: /Volumes/juanshen/github/ai-video/dist/2026-06-23/douyin/刘谦魔术数学原理/发布文案.md
+      resolution: 1080x1440
+      status: generated
+      subtitle: /Volumes/juanshen/github/ai-video/dist/2026-06-23/douyin/刘谦魔术数学原理/刘谦魔术数学原理-抖音-3x4-v01-whiteboard.srt
+      version: v01
+      video: /Volumes/juanshen/github/ai-video/dist/2026-06-23/douyin/刘谦魔术数学原理/刘谦魔术数学原理-抖音-3x4-v01-whiteboard.mp4
+    xiaohongshu:
+      aspect_ratio: '9:16'
+      not_generated_reason: 用户明确说'生成抖音和b站就好了',小红书跳过
+      status: skipped_by_user
+production:
+  platforms_generated:
+  - douyin
+  - bilibili
+  stage: platform_delivery
+rewrite:
+  draft: /Volumes/juanshen/github/ai-video/episodes/ep_2026-06-23-liuqian-magic-math/rewrite/rewrite.md
+  hook_strategy: 前7条字幕明确点出'刘谦2025年春晚的纸牌魔术刷屏了',但立刻转折'今天不聊刘谦,只聊这道数学题',建立双视角钩子
+  srt: /Volumes/juanshen/github/ai-video/episodes/ep_2026-06-23-liuqian-magic-math/rewrite/rewrite.srt
+  srt_cue_count: 87
+  srt_duration_ms: 277400
+  srt_validated: true
+route: whiteboard
+selection_rationale: 方向C:保留刘谦作为开场钩子(1-2句),主体内容完全聚焦数学推导;开场画面用抽象几何符号代表热点情境,不画刘谦本人,规避肖像权
+source:
+  reference_srt: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-23/【揭秘】刘谦春晚魔术背后是什么数学原理？.字幕.ai-zh.srt
+  reference_video: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-23/【揭秘】刘谦春晚魔术背后是什么数学原理？.mp4
+status: generated
+title: 刘谦魔术背后，藏着一道 2000 年前的数学题
+tts:
+  analysis_method: manual
+  confidence: 0.928
+  content_type: math
+  llm_analysis:
+    atmosphere: 魔术揭秘
+    emotional_tone: 有趣、神秘
+    narrative_perspective: 第三人称讲解
+    rhythm: 有变化
+  matched_keywords:
+  - 数学
+  model: mimo-v2.5-tts-voicedesign
+  provider: mimo
+  reason: 数学科普内容，需要清晰的逻辑表达和严谨的语调
+  voice_style: 沉稳磁性的男声，语速平稳，带点神秘感
+whiteboard:
+  image_review_status: pass
+  images_dir: /Volumes/juanshen/github/ai-video/episodes/ep_2026-06-23-liuqian-magic-math/routes/whiteboard/image
+  master_aspect_ratio: '16:9'
+  master_resolution: 1920x1080
+  master_video_bilibili: /Volumes/juanshen/github/ai-video/episodes/ep_2026-06-23-liuqian-magic-math/routes/whiteboard/whiteboard_20260623_064100.mp4
+  master_video_douyin: /Volumes/juanshen/github/ai-video/episodes/ep_2026-06-23-liuqian-magic-math/routes/whiteboard/whiteboard_3x4_20260623_065346.mp4
+  scene_001_visual_note: Jimeng拒绝'2025春晚/舞台/魔术师/礼帽'组合,已降级为抽象几何圆环+简笔人物+全网热议标签,保留热点符号但规避肖像与内容策略
+  storyboard:
+    path: /Volumes/juanshen/github/ai-video/episodes/ep_2026-06-23-liuqian-magic-math/routes/whiteboard/storyboard/storyboard.json
+    scene_count: 11
+    total_duration_ms: 276400
+  video_segments: /Volumes/juanshen/github/ai-video/episodes/ep_2026-06-23-liuqian-magic-math/routes/whiteboard/video/video_segments.json

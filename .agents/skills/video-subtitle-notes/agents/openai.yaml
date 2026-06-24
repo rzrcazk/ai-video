@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Subtitle Notes"
+  short_description: "把视频字幕转为中文 Markdown 笔记并插入截图"
+  default_prompt: "Use $video-subtitle-notes to convert a video and subtitle file into Markdown notes with ffmpeg screenshots."

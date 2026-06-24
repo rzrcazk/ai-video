@@ -1,0 +1,76 @@
+{
+  "groups": [
+    {
+      "sceneId": "scene_001",
+      "fromIndex": 1,
+      "toIndex": 6,
+      "visualHint": "竖版白板笔记页，顶部写主题“Vibe Coding 不是许愿”，中间画一个错误提示框“帮我做 App”被红笔划掉，旁边用箭头指向“先说清楚”。"
+    },
+    {
+      "sceneId": "scene_002",
+      "fromIndex": 7,
+      "toIndex": 11,
+      "visualHint": "竖版白板上画用户和 AI 工程搭子的关系图，用户脑中有模糊产品云朵，AI 旁边有代码、页面、问题排查三个小图标。"
+    },
+    {
+      "sceneId": "scene_003",
+      "fromIndex": 12,
+      "toIndex": 16,
+      "visualHint": "白板三问清单，写出“谁用、解决什么、第一眼看到什么”，用马克笔勾选框和箭头串联。"
+    },
+    {
+      "sceneId": "scene_004",
+      "fromIndex": 17,
+      "toIndex": 21,
+      "visualHint": "白板需求文档模板，画出页面、按钮、输入、输出、异常情况五个便签，突出“不要只写高级一点”。"
+    },
+    {
+      "sceneId": "scene_005",
+      "fromIndex": 22,
+      "toIndex": 25,
+      "visualHint": "一个大需求方块被拆成登录、首页、生成结果、保存记录四个小模块，用剪刀和分支线表达拆任务。"
+    },
+    {
+      "sceneId": "scene_006",
+      "fromIndex": 26,
+      "toIndex": 29,
+      "visualHint": "白板手机线框图，周围标注颜色、字体、页面顺序、每屏重点，像产品草图笔记。"
+    },
+    {
+      "sceneId": "scene_007",
+      "fromIndex": 30,
+      "toIndex": 33,
+      "visualHint": "前端、后端、数据、接口四格架构图，使用手绘连线连接，表现代码设计先于写代码。"
+    },
+    {
+      "sceneId": "scene_008",
+      "fromIndex": 34,
+      "toIndex": 36,
+      "visualHint": "模块开发流程笔记，画一个模块卡片，旁边是运行按钮、截图框和问题标注，强调一次只做一块。"
+    },
+    {
+      "sceneId": "scene_009",
+      "fromIndex": 37,
+      "toIndex": 40,
+      "visualHint": "修 bug 证据包，白板上有报错、截图、期待结果三个文件夹，一起投递给 AI 机器人。"
+    },
+    {
+      "sceneId": "scene_010",
+      "fromIndex": 41,
+      "toIndex": 43,
+      "visualHint": "核心公式页，写“Vibe Coding = 表达 + 拆分 + 验证”，三词用不同颜色圈出。"
+    },
+    {
+      "sceneId": "scene_011",
+      "fromIndex": 44,
+      "toIndex": 45,
+      "visualHint": "普通人入门提示页，画一个不会写代码的人拿着需求清单站在白板前，旁边写“需求清楚”。"
+    },
+    {
+      "sceneId": "scene_012",
+      "fromIndex": 46,
+      "toIndex": 47,
+      "visualHint": "结尾金句白板页，中央大字“先说清，再让 AI 写”，底部画收藏星标和 7 步流程缩略图。"
+    }
+  ]
+}

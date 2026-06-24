@@ -1,0 +1,1013 @@
+00ef627a190c00751bc21437e6b6aa3f0d4fdaa3a7cbce47bf4a2e3b9f6d84b0:
+  attempt_count: 3
+  category: raw_inputs
+  claimed_at: '2026-06-18 10:31:40'
+  completed_at: '2026-06-18 11:34:56'
+  created_at: '2026-06-18 09:18:34'
+  date: '2026-06-18'
+  episode_name: ep_20260618_boy_probability
+  error: ''
+  failed_at: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: run_20260618_092701
+  md5: 0bd650b9d3b8df24d1a3a1d0f93e4f50
+  mtime_ns: 1781680650112264169
+  notes: ''
+  queue_reason: 等待 Codex 按手动生产流程处理
+  review_url: http://127.0.0.1:8765/episode/ep_20260618_boy_probability
+  route: whiteboard
+  sha256: 00ef627a190c00751bc21437e6b6aa3f0d4fdaa3a7cbce47bf4a2e3b9f6d84b0
+  size: 8942627
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-18/生男孩的概率.mp4
+  started_at: '2026-06-18 09:27:01'
+  status: master_review_pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-18/生男孩的概率.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  topic_hint: 生男孩的概率
+  updated_at: '2026-06-18 11:34:56'
+065467b13dd88018acf271b222807903a0d1881e674f9db9803143c45dbd1e74:
+  attempt_count: 3
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: '2026-06-22 22:10:01'
+  created_at: '2026-06-18 23:45:22'
+  episode_name: ep_20260621_概率的本质_频率派vs贝叶斯派
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 9d3f992a9b1b28297d612fc74421afe2
+  migration_reason: ''
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781796798491023581
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 065467b13dd88018acf271b222807903a0d1881e674f9db9803143c45dbd1e74
+  size: 87791309
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-21/概率的本质是什么？频率派 vs 贝叶斯派视角：两种应对不确定性的哲学.mp4
+  started_at: '2026-06-22 21:14:08'
+  status: platforms_generated
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-21/概率的本质是什么？频率派 vs 贝叶斯派视角：两种应对不确定性的哲学.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+  updated_at: '2026-06-22 22:10:01'
+  review_url: http://127.0.0.1:8765/episode/ep_20260621_概率的本质_频率派vs贝叶斯派
+  approved_platforms:
+  - bilibili
+  - douyin
+  release_date: '2026-06-22'
+  skipped_platforms:
+  - xiaohongshu
+08818d0eea3c295b596562a3ef20a177d8b8f8a1b7e39bf663753fadb70b91d8:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:19'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 8108e5c73a6b1adb334f3a121a3942bb
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797394032955356
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 08818d0eea3c295b596562a3ef20a177d8b8f8a1b7e39bf663753fadb70b91d8
+  size: 35851231
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士科普】不是，这帮数学大佬都是怎么注意到的？.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士科普】不是，这帮数学大佬都是怎么注意到的？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+0bbb0fee180022afcf49915680d79da6468323884e205024b7b74b75d434f953:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:20'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 40ed6bf1d03624a1eb8cff0f11f0f4b8
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797451965414953
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 0bbb0fee180022afcf49915680d79da6468323884e205024b7b74b75d434f953
+  size: 30534108
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士科普】如何最简单且本质地理解欧拉公式？.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士科普】如何最简单且本质地理解欧拉公式？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+0d82ae970fca9359c4cb833ab6d724a7be57514f346431e1972ecc5499eb7168:
+  attempt_count: 1
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-19 22:51:09'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: run_20260619_215623
+  md5: c6d8962868aaacf592ebae59653e434e
+  mtime_ns: 1781797127941795557
+  notes: ''
+  route: whiteboard
+  sha256: 0d82ae970fca9359c4cb833ab6d724a7be57514f346431e1972ecc5499eb7168
+  size: 32219844
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-20/概率与统计/同一个事件竟有三个概率？非也，它其实有无穷多个概率.mp4
+  started_at: '2026-06-19 22:51:09'
+  status: processing
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-20/概率与统计/同一个事件竟有三个概率？非也，它其实有无穷多个概率.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+0da1e680b071b7ab6218870c3e2df3f3edc53f96a24fe39b91e02dd542037c88:
+  attempt_count: 1
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-19 12:16:15'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 170167a0ec7e14fd09d3cea7176a5dec
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797555819908317
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 0da1e680b071b7ab6218870c3e2df3f3edc53f96a24fe39b91e02dd542037c88
+  size: 81049038
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】倒反天罡！用物理法解数学题，还更快？.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】倒反天罡！用物理法解数学题，还更快？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+136ea817f49427fe511ba12a0c34cc2b934d6df7b32dee2133c3e48c036e91aa:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:20'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: da8c331af18eda10b8fbabebb73bba4d
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797385460750883
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 136ea817f49427fe511ba12a0c34cc2b934d6df7b32dee2133c3e48c036e91aa
+  size: 62791224
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+245efaefe0bad00c555dbd0604b2cb70fa7e9144455728e2f5dd5d254046e09c:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:20'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 87809f049cdfe3a94266a975c6115596
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797354621292987
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 245efaefe0bad00c555dbd0604b2cb70fa7e9144455728e2f5dd5d254046e09c
+  size: 32900653
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/手算根号g会发现什么惊人的巧合.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/手算根号g会发现什么惊人的巧合.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+355e9b65f624527b3c79e8aa72268dc03d73b4774acfbb29e46706bb4b45614f:
+  attempt_count: 1
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-19 12:17:22'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: ce5d086bdd949a449979c421135edc53
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797568932146889
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 355e9b65f624527b3c79e8aa72268dc03d73b4774acfbb29e46706bb4b45614f
+  size: 61103435
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】当心！这些人类未解难题看起来都很简单.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】当心！这些人类未解难题看起来都很简单.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+40a30bf68573dd4178e6d3a134bb8618300c45677f51c98cfa78bbf5f3abd416:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:20'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: f9a0c0f29d185663d664be6c682332e6
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797339674475716
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 40a30bf68573dd4178e6d3a134bb8618300c45677f51c98cfa78bbf5f3abd416
+  size: 45222252
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/全体自然数之和等于-1_12？真相远没有那么简单！.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/全体自然数之和等于-1_12？真相远没有那么简单！.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+42c4c3d929543c40aa6fd499eb0e7507:
+  attempt_count: 1
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-16 16:13:21'
+  episode_name: ep_xiaohongshu_20260616_大模型如何调用skill
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: /Volumes/juanshen/github/ai-video/raw_inputs/xiaohongshu/2026-06-16/大模型如何调用skill/大模型如何调用skill.mov
+  legacy_processed_at: '2026-06-16 16:13:21'
+  lock_run_id: ''
+  md5: 42c4c3d929543c40aa6fd499eb0e7507
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781579620858913556
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 790a2a93e4661c521fee359c16a42132d8f2a460b7e9db07f511d54fb711431b
+  size: 849456702
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-17/大模型如何调用skill/大模型如何调用skill.mov
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-17/大模型如何调用skill/大模型如何调用skill.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+4a3beb9e3597e54056335501d7877698bfed678850f597cd857f2adccc1f8c65:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:20'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 751f4e6d46cb0caa65682e77079b662e
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797444249044391
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 4a3beb9e3597e54056335501d7877698bfed678850f597cd857f2adccc1f8c65
+  size: 158845180
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士科普】这是最大的质数，不服来战.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士科普】这是最大的质数，不服来战.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+4b813fd65da6cb9c2f72c5c38846d0a429d1a3fb8f3e92fa6bcbf86e24ad693b:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:19'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 4553dd8d3cd4767df597eb6743f7f414
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797462255888246
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 4b813fd65da6cb9c2f72c5c38846d0a429d1a3fb8f3e92fa6bcbf86e24ad693b
+  size: 55627528
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】99%的人都会答错！为什么概率这么反直觉？.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】99%的人都会答错！为什么概率这么反直觉？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+54c540c29fcadd247e65049b2366aa6e568049ae48849d642f217cbeb1b3ef9f:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:21'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: eb355d2047943508c7bbce17a2d40640
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797326824576902
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 54c540c29fcadd247e65049b2366aa6e568049ae48849d642f217cbeb1b3ef9f
+  size: 11398370
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/站在树林前，就能一眼看透有理数的奥秘？.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/站在树林前，就能一眼看透有理数的奥秘？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+569dd34d9f38d0408f3464b1de7e62f3df3a5e4cd62acd011da5406cda2282eb:
+  attempt_count: 1
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-19 21:56:29'
+  episode_name: ep_raw_inputs_20260619_AI到底是如何进行编程的？抓包拆解Claude_Code
+  error: needs_codex_rewrite：旧版相似风险过高，已归档，禁止使用原字幕直转；等待 Codex 原创重写和 originality_checklist.md。
+  failed_at: '2026-06-20 11:11:31'
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: run_20260619_215623
+  md5: f94e61065140e7e701327b4afcc765b2
+  mtime_ns: 1781877089938207537
+  notes: ''
+  review_url: ''
+  route: whiteboard
+  sha256: 569dd34d9f38d0408f3464b1de7e62f3df3a5e4cd62acd011da5406cda2282eb
+  size: 49600094
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-19/跟大叔学AI编程/AI到底是如何进行编程的？抓包拆解Claude Code.mp4
+  started_at: '2026-06-19 21:56:29'
+  status: blocked
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-19/跟大叔学AI编程/AI到底是如何进行编程的？抓包拆解Claude Code.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+63c89ea1af5a927b3b476ef19f69942ea4540405b755ed500384fa4f761baf14:
+  attempt_count: 3
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:21'
+  episode_name: ''
+  error: 'needs_codex_rewrite: 缺少 Codex 原创改写稿 /Volumes/juanshen/github/ai-video/episodes/ep_raw_inputs_20260622_如何科学防忽悠：用统计学思维拆解4种日常生活中的谬误/rewrite/rewrite_narration.md，禁止使用原字幕直转'
+  failed_at: '2026-06-21 16:49:09'
+  failure_class: permanent
+  input_config: ''
+  last_error_classification_at: '2026-06-21 16:49:09'
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: run_20260621_164856
+  md5: fde3dafc4a6d0e769ecd8b11d6fff665
+  mtime_ns: 1781796782812143396
+  notes: '选题闸门: 传播潜力强，适合进入任务1生产；大众熟悉概念加分: 幸存者偏差, 概率；传播钩子: 本质, 真相, 背后, 防忽悠'
+  route: whiteboard
+  sha256: 63c89ea1af5a927b3b476ef19f69942ea4540405b755ed500384fa4f761baf14
+  size: 38269340
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-22/如何科学防忽悠：用统计学思维拆解4种日常生活中的谬误.mp4
+  started_at: '2026-06-21 16:48:59'
+  status: failed
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-22/如何科学防忽悠：用统计学思维拆解4种日常生活中的谬误.字幕.ai-zh.srt
+  target_platforms:
+  - douyin
+  - bilibili
+75d0fd0e0ee3310e3845d48f08c034bc454bdc6ad7517c594e5f754aa589253c:
+  attempt_count: 1
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-19 12:16:40'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 9fc73a149005c7a7c370d1625dbf84d8
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797538644375165
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 75d0fd0e0ee3310e3845d48f08c034bc454bdc6ad7517c594e5f754aa589253c
+  size: 58663902
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】冲突背后的数学：懦夫博弈科普.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】冲突背后的数学：懦夫博弈科普.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+9189ee911682bd41cf43065a2e154a9a789dec03a08e098e0d2ff8617c3e4ede:
+  attempt_count: 1
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-19 12:19:07'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 75700afba77285fe01929325781002ac
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797526291385754
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 9189ee911682bd41cf43065a2e154a9a789dec03a08e098e0d2ff8617c3e4ede
+  size: 112123109
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】闰的哲学：连分数与黄金分割的真正密码.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】闰的哲学：连分数与黄金分割的真正密码.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+997f9f3f031185f91d03ec743d9a489338f6559eabbbbfb09c7599cc472bcd7e:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:21'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 5530f1bb840f7170096cf02e7adb5ae6
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797364210254508
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 997f9f3f031185f91d03ec743d9a489338f6559eabbbbfb09c7599cc472bcd7e
+  size: 30116389
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/清华学长详解2024新高考数学压轴题，如何打开思维？.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/清华学长详解2024新高考数学压轴题，如何打开思维？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+9d200f5eed5d07792c34a2fa8f74eb59d4aa4b7ea73bfac078079eabe4a47d57:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:21'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 0a1d71e8cfa8d4511f8b634bf53fb1df
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781796737299028850
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: 9d200f5eed5d07792c34a2fa8f74eb59d4aa4b7ea73bfac078079eabe4a47d57
+  size: 17039016
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/生活中的统计学/剧情大反转？彻底搞懂辛普森悖论！5个关键反问识破生活中的反直觉数据陷阱.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/生活中的统计学/剧情大反转？彻底搞懂辛普森悖论！5个关键反问识破生活中的反直觉数据陷阱.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+a1cdfc5930553c50f31f7aa67d3474c9c77587d29a4315749f7ced5bb9c27493:
+  attempt_count: 3
+  category: raw_inputs
+  completed_at: '2026-06-19 13:51:46'
+  created_at: '2026-06-18 23:44:56'
+  episode_name: ep_raw_inputs_20260601_为什么你等的公交总是不来？
+  error: ''
+  failed_at: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: run_20260619_134537
+  md5: ba2ea910f2831f211209d113ed9ca551
+  mtime_ns: 1781796527331352378
+  notes: ''
+  review_url: http://127.0.0.1:8765/episode/ep_raw_inputs_20260601_为什么你等的公交总是不来？
+  route: whiteboard
+  sha256: a1cdfc5930553c50f31f7aa67d3474c9c77587d29a4315749f7ced5bb9c27493
+  size: 78381097
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/十来个为什么/为什么你等的公交总是不来？.mp4
+  started_at: '2026-06-19 13:45:37'
+  status: master_review_pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/十来个为什么/为什么你等的公交总是不来？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+a7783f636a2cd1514bd18ba3dbe102f5b95f534e25d93e707b4a4a2dc922a51f:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:19'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 74f4721e1a18a316ed402f08d70f5791
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797333234967451
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: a7783f636a2cd1514bd18ba3dbe102f5b95f534e25d93e707b4a4a2dc922a51f
+  size: 34542374
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【揭秘】刘谦春晚魔术背后是什么数学原理？.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【揭秘】刘谦春晚魔术背后是什么数学原理？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+af8df1187ec3f1a0dd9c2789f3734b7000ec77ff67939e94400df8ae0b68033a:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:21'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: fbc6a13c191e0146139d9a2f745e8e50
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797420326165410
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: af8df1187ec3f1a0dd9c2789f3734b7000ec77ff67939e94400df8ae0b68033a
+  size: 144965949
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/解密相变：水结冰的背后，藏着量变引起质变的秘密.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/解密相变：水结冰的背后，藏着量变引起质变的秘密.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+b121e3781f9df1d23962d7498cf5ebaf9d14d0e36b2635f42e2db427e9bec9ff:
+  attempt_count: 2
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:19'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: run_20260619_121528
+  md5: 1afc8fcc15efc55ad55987c38bc953fe
+  mtime_ns: 1781797359366350157
+  notes: ''
+  route: whiteboard
+  sha256: b121e3781f9df1d23962d7498cf5ebaf9d14d0e36b2635f42e2db427e9bec9ff
+  size: 26396984
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士科普】为什么1_89的小数部分藏着斐波那契数列？.mp4
+  started_at: '2026-06-19 12:19:51'
+  status: processing
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士科普】为什么1_89的小数部分藏着斐波那契数列？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+b185cc30780ea8e505be118ec4e6ecafc3f155a56e99129991314fe50e35d363:
+  attempt_count: 1
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-19 12:18:26'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 02c0033e116818a0feb3d0997e55b09e
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797696071960291
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: b185cc30780ea8e505be118ec4e6ecafc3f155a56e99129991314fe50e35d363
+  size: 264156943
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】游戏背后的数学：如何在游戏中必胜？.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】游戏背后的数学：如何在游戏中必胜？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+b2380f2787d1e43a66d976ae85a62b360f07d8a7b851437953b4a17a923189bb:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:21'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 7fc10dce8843036a0d86fda17ec0f81e
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797349029879658
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: b2380f2787d1e43a66d976ae85a62b360f07d8a7b851437953b4a17a923189bb
+  size: 57516760
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/看完它，再也没有数论压轴题能难倒你.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/看完它，再也没有数论压轴题能难倒你.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+b7981fddc680518d72e7d94c0be7693b8fdbaa866cf9066089c2f3e44df535f7:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:20'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: b34bf1ed3ee2ecc4276808ccba6a946f
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797374271556513
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: b7981fddc680518d72e7d94c0be7693b8fdbaa866cf9066089c2f3e44df535f7
+  size: 16219643
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/分而治之：编程算法背后的哲学智慧.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/分而治之：编程算法背后的哲学智慧.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+c8ec70220ea998f0a910fc6cee196a9abe10274a1e5a8fe0e5bc7eadcf919252:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:19'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 7dab3a75468363acd204ef36e910f02e
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797477748478431
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: c8ec70220ea998f0a910fc6cee196a9abe10274a1e5a8fe0e5bc7eadcf919252
+  size: 82944549
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】把组合数学学明白是一种什么体验？.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】把组合数学学明白是一种什么体验？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+d41d8cd98f00b204e9800998ecf8427e:
+  category: xiaohongshu
+  completed_at: '2026-06-16 11:00:30'
+  date: '2026-06-16'
+  episode_name: ep_xiaohongshu_20260616_test_lesson
+  filepath: /Volumes/juanshen/github/ai-video/raw_inputs/xiaohongshu/2026-06-16/test_lesson.mp4
+  processed_at: '2026-06-16 11:00:27'
+  status: success
+d81d9d401cba153adefca04e6b1da6d33c92c75b395735b556b92da6fdb527bb:
+  attempt_count: 1
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-19 12:17:39'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: b035dce19ad2e2c3e1c693ad3d78cc54
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797497731373531
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: d81d9d401cba153adefca04e6b1da6d33c92c75b395735b556b92da6fdb527bb
+  size: 58207473
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】怎么把疯狂的想法变成严谨的数学.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】怎么把疯狂的想法变成严谨的数学.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+dbd18ab4472ddb658fd2d6aa80f03a477c730b49fe816eaf27a28e4d1952b8af:
+  attempt_count: 1
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-19 12:16:57'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: 99f6a8d02cb7a76a857e0ad0f2f029bf
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797507591503698
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: dbd18ab4472ddb658fd2d6aa80f03a477c730b49fe816eaf27a28e4d1952b8af
+  size: 59202977
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】动听的音乐背后，藏着怎样的数学密码？.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】动听的音乐背后，藏着怎样的数学密码？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+de08cddcf669b3a20cdbd51dc373bb844b53ecce3b5dec8eed557d97947b8c73:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:19'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: d31b29414cc12219e164c09cbfba3d28
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797370482064569
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: de08cddcf669b3a20cdbd51dc373bb844b53ecce3b5dec8eed557d97947b8c73
+  size: 35687594
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士科普】为什么数学不允许除以0，却定义了根号-1？.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士科普】为什么数学不允许除以0，却定义了根号-1？.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0
+fc7cc98115b5a1cd05910c2f7f7732a7bb8e6aaaec51f27a4e894cd63292817e:
+  attempt_count: 2
+  backoff_seconds: 0
+  category: raw_inputs
+  completed_at: ''
+  created_at: '2026-06-18 23:45:19'
+  episode_name: ''
+  error: ''
+  failed_at: ''
+  failure_class: ''
+  input_config: ''
+  legacy_filepath: ''
+  legacy_processed_at: ''
+  lock_run_id: ''
+  md5: ebd1703c5360d49686427d200ed1d808
+  migration_reason: transient_error_recovered
+  migration_reset_at: '2026-06-20 13:17:40'
+  mtime_ns: 1781797486471936677
+  next_attempt_at: ''
+  notes: ''
+  route: whiteboard
+  sha256: fc7cc98115b5a1cd05910c2f7f7732a7bb8e6aaaec51f27a4e894cd63292817e
+  size: 37138547
+  source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】一个数学脑筋急转弯的诅咒，造就了有性生殖.mp4
+  started_at: ''
+  status: pending
+  subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06/数理小品/【漫士】一个数学脑筋急转弯的诅咒，造就了有性生殖.字幕.ai-zh.srt
+  target_platforms:
+  - xiaohongshu
+  - douyin
+  - bilibili
+  transient_attempt_count: 0

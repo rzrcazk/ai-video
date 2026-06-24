@@ -1,0 +1,481 @@
+{
+  "createdAt": "2026-06-17 18:00:29",
+  "overallStatus": "uncertain",
+  "items": [
+    {
+      "status": "success",
+      "path": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/scene_001_jimeng.png",
+      "provider": "jimeng",
+      "model": "jimeng-5.0",
+      "prompt": "Minimal hand-drawn illustration, pure illustration without any text, off-white paper background(#F6F1E3), dark gray sketch lines, orange as the only accent color(#CD6441), lots of negative space, Notion-like doodle aesthetic, faceless round-headed human figure, clean editorial composition, conceptual rather than literal, simple background. Absolutely no text, no words, no letters, no typography, no realism, no 3D, no painterly texture, no high saturation, no complex scene, no photographic detail. The overall mood is restrained, lucid, and emotionally calm. Keep the whole series visually consistent.目标平台与画幅：抖音 3:4，比例 3:4。\n构图要求：竖向 3:4 白板构图，主体内容铺满画面高度的 75% 到 90%，不要做横屏画面居中留白。\n安全区要求：关键公式、数字、人物和箭头放在中心 80% 安全区内，上下可有呼吸空间但不能形成大面积空白。\n严禁生成横屏白板后放进竖向画布，严禁上下大面积空白，严禁 letterbox/pillarbox 构图。\n视觉元素建议：\n\"图片元素包含一间白板教室、24个简笔学生头像、右侧大问号和一个365天日历。\"",
+      "sceneId": "scene_001",
+      "ratio": "3:4",
+      "review": {
+        "status": "uncertain",
+        "reasons": [
+          "pillow_unavailable_for_blank_image_check"
+        ],
+        "checks": [
+          {
+            "width": 1728,
+            "height": 2304
+          },
+          {
+            "expectedRatio": "3:4",
+            "actualRatio": 0.75,
+            "ratioDelta": 0.0
+          },
+          {
+            "semanticCheck": "not_vision_verified",
+            "sampleTerms": [
+              "Minimal",
+              "hand-drawn",
+              "illustration",
+              "pure",
+              "illustration",
+              "without",
+              "any",
+              "text",
+              "off-white",
+              "paper",
+              "background",
+              "F6F1E3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "path": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/scene_002_jimeng.png",
+      "provider": "jimeng",
+      "model": "jimeng-5.0",
+      "prompt": "Minimal hand-drawn illustration, pure illustration without any text, off-white paper background(#F6F1E3), dark gray sketch lines, orange as the only accent color(#CD6441), lots of negative space, Notion-like doodle aesthetic, faceless round-headed human figure, clean editorial composition, conceptual rather than literal, simple background. Absolutely no text, no words, no letters, no typography, no realism, no 3D, no painterly texture, no high saturation, no complex scene, no photographic detail. The overall mood is restrained, lucid, and emotionally calm. Keep the whole series visually consistent.目标平台与画幅：抖音 3:4，比例 3:4。\n构图要求：竖向 3:4 白板构图，主体内容铺满画面高度的 75% 到 90%，不要做横屏画面居中留白。\n安全区要求：关键公式、数字、人物和箭头放在中心 80% 安全区内，上下可有呼吸空间但不能形成大面积空白。\n严禁生成横屏白板后放进竖向画布，严禁上下大面积空白，严禁 letterbox/pillarbox 构图。\n视觉元素建议：\n\"图片元素包含24除以365的错误直觉算式、红色叉号、53.8%醒目数字和硬币图标。\"",
+      "sceneId": "scene_002",
+      "ratio": "3:4",
+      "review": {
+        "status": "uncertain",
+        "reasons": [
+          "pillow_unavailable_for_blank_image_check"
+        ],
+        "checks": [
+          {
+            "width": 1728,
+            "height": 2304
+          },
+          {
+            "expectedRatio": "3:4",
+            "actualRatio": 0.75,
+            "ratioDelta": 0.0
+          },
+          {
+            "semanticCheck": "not_vision_verified",
+            "sampleTerms": [
+              "Minimal",
+              "hand-drawn",
+              "illustration",
+              "pure",
+              "illustration",
+              "without",
+              "any",
+              "text",
+              "off-white",
+              "paper",
+              "background",
+              "F6F1E3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "path": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/scene_003_jimeng.png",
+      "provider": "jimeng",
+      "model": "jimeng-5.0",
+      "prompt": "Minimal hand-drawn illustration, pure illustration without any text, off-white paper background(#F6F1E3), dark gray sketch lines, orange as the only accent color(#CD6441), lots of negative space, Notion-like doodle aesthetic, faceless round-headed human figure, clean editorial composition, conceptual rather than literal, simple background. Absolutely no text, no words, no letters, no typography, no realism, no 3D, no painterly texture, no high saturation, no complex scene, no photographic detail. The overall mood is restrained, lucid, and emotionally calm. Keep the whole series visually consistent.目标平台与画幅：抖音 3:4，比例 3:4。\n构图要求：竖向 3:4 白板构图，主体内容铺满画面高度的 75% 到 90%，不要做横屏画面居中留白。\n安全区要求：关键公式、数字、人物和箭头放在中心 80% 安全区内，上下可有呼吸空间但不能形成大面积空白。\n严禁生成横屏白板后放进竖向画布，严禁上下大面积空白，严禁 letterbox/pillarbox 构图。\n视觉元素建议：\n\"图片元素包含一个人物头像被单独圈出、旁边有多个人两两连线，表现我和任意两人的区别。\"",
+      "sceneId": "scene_003",
+      "ratio": "3:4",
+      "review": {
+        "status": "uncertain",
+        "reasons": [
+          "pillow_unavailable_for_blank_image_check"
+        ],
+        "checks": [
+          {
+            "width": 1728,
+            "height": 2304
+          },
+          {
+            "expectedRatio": "3:4",
+            "actualRatio": 0.75,
+            "ratioDelta": 0.0
+          },
+          {
+            "semanticCheck": "not_vision_verified",
+            "sampleTerms": [
+              "Minimal",
+              "hand-drawn",
+              "illustration",
+              "pure",
+              "illustration",
+              "without",
+              "any",
+              "text",
+              "off-white",
+              "paper",
+              "background",
+              "F6F1E3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "path": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/scene_004_jimeng.png",
+      "provider": "jimeng",
+      "model": "jimeng-5.0",
+      "prompt": "Minimal hand-drawn illustration, pure illustration without any text, off-white paper background(#F6F1E3), dark gray sketch lines, orange as the only accent color(#CD6441), lots of negative space, Notion-like doodle aesthetic, faceless round-headed human figure, clean editorial composition, conceptual rather than literal, simple background. Absolutely no text, no words, no letters, no typography, no realism, no 3D, no painterly texture, no high saturation, no complex scene, no photographic detail. The overall mood is restrained, lucid, and emotionally calm. Keep the whole series visually consistent.目标平台与画幅：抖音 3:4，比例 3:4。\n构图要求：竖向 3:4 白板构图，主体内容铺满画面高度的 75% 到 90%，不要做横屏画面居中留白。\n安全区要求：关键公式、数字、人物和箭头放在中心 80% 安全区内，上下可有呼吸空间但不能形成大面积空白。\n严禁生成横屏白板后放进竖向画布，严禁上下大面积空白，严禁 letterbox/pillarbox 构图。\n视觉元素建议：\n\"图片元素包含复杂分叉的相同生日情况、补集箭头、公式P(至少一对)=1-P(全不同)\"",
+      "sceneId": "scene_004",
+      "ratio": "3:4",
+      "review": {
+        "status": "uncertain",
+        "reasons": [
+          "pillow_unavailable_for_blank_image_check"
+        ],
+        "checks": [
+          {
+            "width": 1728,
+            "height": 2304
+          },
+          {
+            "expectedRatio": "3:4",
+            "actualRatio": 0.75,
+            "ratioDelta": 0.0
+          },
+          {
+            "semanticCheck": "not_vision_verified",
+            "sampleTerms": [
+              "Minimal",
+              "hand-drawn",
+              "illustration",
+              "pure",
+              "illustration",
+              "without",
+              "any",
+              "text",
+              "off-white",
+              "paper",
+              "background",
+              "F6F1E3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "path": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/scene_005_jimeng.png",
+      "provider": "jimeng",
+      "model": "jimeng-5.0",
+      "prompt": "Minimal hand-drawn illustration, pure illustration without any text, off-white paper background(#F6F1E3), dark gray sketch lines, orange as the only accent color(#CD6441), lots of negative space, Notion-like doodle aesthetic, faceless round-headed human figure, clean editorial composition, conceptual rather than literal, simple background. Absolutely no text, no words, no letters, no typography, no realism, no 3D, no painterly texture, no high saturation, no complex scene, no photographic detail. The overall mood is restrained, lucid, and emotionally calm. Keep the whole series visually consistent.目标平台与画幅：抖音 3:4，比例 3:4。\n构图要求：竖向 3:4 白板构图，主体内容铺满画面高度的 75% 到 90%，不要做横屏画面居中留白。\n安全区要求：关键公式、数字、人物和箭头放在中心 80% 安全区内，上下可有呼吸空间但不能形成大面积空白。\n严禁生成横屏白板后放进竖向画布，严禁上下大面积空白，严禁 letterbox/pillarbox 构图。\n视觉元素建议：\n\"图片元素包含24个人排队进入教室，前三个人旁边标注365/365、364/365、363/365。\"",
+      "sceneId": "scene_005",
+      "ratio": "3:4",
+      "review": {
+        "status": "uncertain",
+        "reasons": [
+          "pillow_unavailable_for_blank_image_check"
+        ],
+        "checks": [
+          {
+            "width": 1728,
+            "height": 2304
+          },
+          {
+            "expectedRatio": "3:4",
+            "actualRatio": 0.75,
+            "ratioDelta": 0.0
+          },
+          {
+            "semanticCheck": "not_vision_verified",
+            "sampleTerms": [
+              "Minimal",
+              "hand-drawn",
+              "illustration",
+              "pure",
+              "illustration",
+              "without",
+              "any",
+              "text",
+              "off-white",
+              "paper",
+              "background",
+              "F6F1E3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "path": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/scene_006_jimeng.png",
+      "provider": "jimeng",
+      "model": "jimeng-5.0",
+      "prompt": "Minimal hand-drawn illustration, pure illustration without any text, off-white paper background(#F6F1E3), dark gray sketch lines, orange as the only accent color(#CD6441), lots of negative space, Notion-like doodle aesthetic, faceless round-headed human figure, clean editorial composition, conceptual rather than literal, simple background. Absolutely no text, no words, no letters, no typography, no realism, no 3D, no painterly texture, no high saturation, no complex scene, no photographic detail. The overall mood is restrained, lucid, and emotionally calm. Keep the whole series visually consistent.目标平台与画幅：抖音 3:4，比例 3:4。\n构图要求：竖向 3:4 白板构图，主体内容铺满画面高度的 75% 到 90%，不要做横屏画面居中留白。\n安全区要求：关键公式、数字、人物和箭头放在中心 80% 安全区内，上下可有呼吸空间但不能形成大面积空白。\n严禁生成横屏白板后放进竖向画布，严禁上下大面积空白，严禁 letterbox/pillarbox 构图。\n视觉元素建议：\n\"图片元素包含从第4人到第24人的队列、末尾标注342/365，下面写连乘约等于0.462。\"",
+      "sceneId": "scene_006",
+      "ratio": "3:4",
+      "review": {
+        "status": "uncertain",
+        "reasons": [
+          "pillow_unavailable_for_blank_image_check"
+        ],
+        "checks": [
+          {
+            "width": 1728,
+            "height": 2304
+          },
+          {
+            "expectedRatio": "3:4",
+            "actualRatio": 0.75,
+            "ratioDelta": 0.0
+          },
+          {
+            "semanticCheck": "not_vision_verified",
+            "sampleTerms": [
+              "Minimal",
+              "hand-drawn",
+              "illustration",
+              "pure",
+              "illustration",
+              "without",
+              "any",
+              "text",
+              "off-white",
+              "paper",
+              "background",
+              "F6F1E3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "path": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/scene_007_jimeng.png",
+      "provider": "jimeng",
+      "model": "jimeng-5.0",
+      "prompt": "Minimal hand-drawn illustration, pure illustration without any text, off-white paper background(#F6F1E3), dark gray sketch lines, orange as the only accent color(#CD6441), lots of negative space, Notion-like doodle aesthetic, faceless round-headed human figure, clean editorial composition, conceptual rather than literal, simple background. Absolutely no text, no words, no letters, no typography, no realism, no 3D, no painterly texture, no high saturation, no complex scene, no photographic detail. The overall mood is restrained, lucid, and emotionally calm. Keep the whole series visually consistent.目标平台与画幅：抖音 3:4，比例 3:4。\n构图要求：竖向 3:4 白板构图，主体内容铺满画面高度的 75% 到 90%，不要做横屏画面居中留白。\n安全区要求：关键公式、数字、人物和箭头放在中心 80% 安全区内，上下可有呼吸空间但不能形成大面积空白。\n严禁生成横屏白板后放进竖向画布，严禁上下大面积空白，严禁 letterbox/pillarbox 构图。\n视觉元素建议：\n\"图片元素包含大号公式1-0.462=0.538，以及53.8%被橙色圆圈强调。\"",
+      "sceneId": "scene_007",
+      "ratio": "3:4",
+      "review": {
+        "status": "uncertain",
+        "reasons": [
+          "pillow_unavailable_for_blank_image_check"
+        ],
+        "checks": [
+          {
+            "width": 1728,
+            "height": 2304
+          },
+          {
+            "expectedRatio": "3:4",
+            "actualRatio": 0.75,
+            "ratioDelta": 0.0
+          },
+          {
+            "semanticCheck": "not_vision_verified",
+            "sampleTerms": [
+              "Minimal",
+              "hand-drawn",
+              "illustration",
+              "pure",
+              "illustration",
+              "without",
+              "any",
+              "text",
+              "off-white",
+              "paper",
+              "background",
+              "F6F1E3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "path": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/scene_008_jimeng.png",
+      "provider": "jimeng",
+      "model": "jimeng-5.0",
+      "prompt": "Minimal hand-drawn illustration, pure illustration without any text, off-white paper background(#F6F1E3), dark gray sketch lines, orange as the only accent color(#CD6441), lots of negative space, Notion-like doodle aesthetic, faceless round-headed human figure, clean editorial composition, conceptual rather than literal, simple background. Absolutely no text, no words, no letters, no typography, no realism, no 3D, no painterly texture, no high saturation, no complex scene, no photographic detail. The overall mood is restrained, lucid, and emotionally calm. Keep the whole series visually consistent.目标平台与画幅：抖音 3:4，比例 3:4。\n构图要求：竖向 3:4 白板构图，主体内容铺满画面高度的 75% 到 90%，不要做横屏画面居中留白。\n安全区要求：关键公式、数字、人物和箭头放在中心 80% 安全区内，上下可有呼吸空间但不能形成大面积空白。\n严禁生成横屏白板后放进竖向画布，严禁上下大面积空白，严禁 letterbox/pillarbox 构图。\n视觉元素建议：\n\"图片元素包含24个头像之间的多条配对线，旁边写C(24,2)=276组比较。\"",
+      "sceneId": "scene_008",
+      "ratio": "3:4",
+      "review": {
+        "status": "uncertain",
+        "reasons": [
+          "pillow_unavailable_for_blank_image_check"
+        ],
+        "checks": [
+          {
+            "width": 1728,
+            "height": 2304
+          },
+          {
+            "expectedRatio": "3:4",
+            "actualRatio": 0.75,
+            "ratioDelta": 0.0
+          },
+          {
+            "semanticCheck": "not_vision_verified",
+            "sampleTerms": [
+              "Minimal",
+              "hand-drawn",
+              "illustration",
+              "pure",
+              "illustration",
+              "without",
+              "any",
+              "text",
+              "off-white",
+              "paper",
+              "background",
+              "F6F1E3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "path": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/scene_009_jimeng.png",
+      "provider": "jimeng",
+      "model": "jimeng-5.0",
+      "prompt": "Minimal hand-drawn illustration, pure illustration without any text, off-white paper background(#F6F1E3), dark gray sketch lines, orange as the only accent color(#CD6441), lots of negative space, Notion-like doodle aesthetic, faceless round-headed human figure, clean editorial composition, conceptual rather than literal, simple background. Absolutely no text, no words, no letters, no typography, no realism, no 3D, no painterly texture, no high saturation, no complex scene, no photographic detail. The overall mood is restrained, lucid, and emotionally calm. Keep the whole series visually consistent.目标平台与画幅：抖音 3:4，比例 3:4。\n构图要求：竖向 3:4 白板构图，主体内容铺满画面高度的 75% 到 90%，不要做横屏画面居中留白。\n安全区要求：关键公式、数字、人物和箭头放在中心 80% 安全区内，上下可有呼吸空间但不能形成大面积空白。\n严禁生成横屏白板后放进竖向画布，严禁上下大面积空白，严禁 letterbox/pillarbox 构图。\n视觉元素建议：\n\"图片元素包含概率增长曲线，标出23人超过50%、60人超过99%的节点。\"",
+      "sceneId": "scene_009",
+      "ratio": "3:4",
+      "review": {
+        "status": "uncertain",
+        "reasons": [
+          "pillow_unavailable_for_blank_image_check"
+        ],
+        "checks": [
+          {
+            "width": 1728,
+            "height": 2304
+          },
+          {
+            "expectedRatio": "3:4",
+            "actualRatio": 0.75,
+            "ratioDelta": 0.0
+          },
+          {
+            "semanticCheck": "not_vision_verified",
+            "sampleTerms": [
+              "Minimal",
+              "hand-drawn",
+              "illustration",
+              "pure",
+              "illustration",
+              "without",
+              "any",
+              "text",
+              "off-white",
+              "paper",
+              "background",
+              "F6F1E3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "path": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/scene_010_jimeng.png",
+      "provider": "jimeng",
+      "model": "jimeng-5.0",
+      "prompt": "Minimal hand-drawn illustration, pure illustration without any text, off-white paper background(#F6F1E3), dark gray sketch lines, orange as the only accent color(#CD6441), lots of negative space, Notion-like doodle aesthetic, faceless round-headed human figure, clean editorial composition, conceptual rather than literal, simple background. Absolutely no text, no words, no letters, no typography, no realism, no 3D, no painterly texture, no high saturation, no complex scene, no photographic detail. The overall mood is restrained, lucid, and emotionally calm. Keep the whole series visually consistent.目标平台与画幅：抖音 3:4，比例 3:4。\n构图要求：竖向 3:4 白板构图，主体内容铺满画面高度的 75% 到 90%，不要做横屏画面居中留白。\n安全区要求：关键公式、数字、人物和箭头放在中心 80% 安全区内，上下可有呼吸空间但不能形成大面积空白。\n严禁生成横屏白板后放进竖向画布，严禁上下大面积空白，严禁 letterbox/pillarbox 构图。\n视觉元素建议：\n\"图片元素包含生日悖论标题、一个被划掉的悖论标签，以及关系网络图。\"",
+      "sceneId": "scene_010",
+      "ratio": "3:4",
+      "review": {
+        "status": "uncertain",
+        "reasons": [
+          "pillow_unavailable_for_blank_image_check"
+        ],
+        "checks": [
+          {
+            "width": 1728,
+            "height": 2304
+          },
+          {
+            "expectedRatio": "3:4",
+            "actualRatio": 0.75,
+            "ratioDelta": 0.0
+          },
+          {
+            "semanticCheck": "not_vision_verified",
+            "sampleTerms": [
+              "Minimal",
+              "hand-drawn",
+              "illustration",
+              "pure",
+              "illustration",
+              "without",
+              "any",
+              "text",
+              "off-white",
+              "paper",
+              "background",
+              "F6F1E3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "status": "success",
+      "path": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/scene_011_jimeng.png",
+      "provider": "jimeng",
+      "model": "jimeng-5.0",
+      "prompt": "Minimal hand-drawn illustration, pure illustration without any text, off-white paper background(#F6F1E3), dark gray sketch lines, orange as the only accent color(#CD6441), lots of negative space, Notion-like doodle aesthetic, faceless round-headed human figure, clean editorial composition, conceptual rather than literal, simple background. Absolutely no text, no words, no letters, no typography, no realism, no 3D, no painterly texture, no high saturation, no complex scene, no photographic detail. The overall mood is restrained, lucid, and emotionally calm. Keep the whole series visually consistent.目标平台与画幅：抖音 3:4，比例 3:4。\n构图要求：竖向 3:4 白板构图，主体内容铺满画面高度的 75% 到 90%，不要做横屏画面居中留白。\n安全区要求：关键公式、数字、人物和箭头放在中心 80% 安全区内，上下可有呼吸空间但不能形成大面积空白。\n严禁生成横屏白板后放进竖向画布，严禁上下大面积空白，严禁 letterbox/pillarbox 构图。\n视觉元素建议：\n\"图片元素包含有限空间抽样盒子、哈希碰撞、抽奖号码重复和碰撞提前发生的箭头。\"",
+      "sceneId": "scene_011",
+      "ratio": "3:4",
+      "review": {
+        "status": "uncertain",
+        "reasons": [
+          "pillow_unavailable_for_blank_image_check"
+        ],
+        "checks": [
+          {
+            "width": 1728,
+            "height": 2304
+          },
+          {
+            "expectedRatio": "3:4",
+            "actualRatio": 0.75,
+            "ratioDelta": 0.0
+          },
+          {
+            "semanticCheck": "not_vision_verified",
+            "sampleTerms": [
+              "Minimal",
+              "hand-drawn",
+              "illustration",
+              "pure",
+              "illustration",
+              "without",
+              "any",
+              "text",
+              "off-white",
+              "paper",
+              "background",
+              "F6F1E3"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "reviewJson": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/image-review.json",
+  "reviewHtml": "/Volumes/juanshen/github/ai-video/episodes/birthday-paradox/routes/whiteboard/douyin/image_20260617_175146/review/index.html"
+}

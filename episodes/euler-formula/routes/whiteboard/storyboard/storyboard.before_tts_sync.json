@@ -1,0 +1,706 @@
+{
+  "totalDuration": 264480,
+  "timelineStart": 0,
+  "timelineEnd": 398400,
+  "sceneCount": 16,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 0,
+      "duration": 10720,
+      "segments": [
+        {
+          "text": "数学界有一个等式",
+          "relativeStart": 0,
+          "relativeDuration": 2144
+        },
+        {
+          "text": "被评为最美的公式",
+          "relativeStart": 2144,
+          "relativeDuration": 2144
+        },
+        {
+          "text": "几乎所有理工科学生都听过",
+          "relativeStart": 4288,
+          "relativeDuration": 2412
+        },
+        {
+          "text": "但真要说清为什么成立",
+          "relativeStart": 6700,
+          "relativeDuration": 2412
+        },
+        {
+          "text": "绝大多数人会卡壳",
+          "relativeStart": 9112,
+          "relativeDuration": 1608
+        }
+      ],
+      "visualHint": "标题板：'最美的公式'大字，问号和五个常数符号散落"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 10720,
+      "duration": 12640,
+      "segments": [
+        {
+          "text": "e的iπ次方加一等于零",
+          "relativeStart": 0,
+          "relativeDuration": 2298
+        },
+        {
+          "text": "五个来自完全不同世界的常数",
+          "relativeStart": 2298,
+          "relativeDuration": 2298
+        },
+        {
+          "text": "凭什么能被一个等号连在一起",
+          "relativeStart": 4596,
+          "relativeDuration": 2298
+        },
+        {
+          "text": "今天用最基础的导数和几何",
+          "relativeStart": 6894,
+          "relativeDuration": 2298
+        },
+        {
+          "text": "从地基开始搭给你看",
+          "relativeStart": 9192,
+          "relativeDuration": 3448
+        }
+      ],
+      "visualHint": "公式 e^(iπ)+1=0 写在中央，下方写'从地基开始搭'"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 23360,
+      "duration": 21120,
+      "segments": [
+        {
+          "text": "从最简单的起点开始",
+          "relativeStart": 0,
+          "relativeDuration": 2863
+        },
+        {
+          "text": "面前有一根线",
+          "relativeStart": 2863,
+          "relativeDuration": 3221
+        },
+        {
+          "text": "左端标零 往右标一二三",
+          "relativeStart": 6085,
+          "relativeDuration": 3221
+        },
+        {
+          "text": "这根线叫数轴",
+          "relativeStart": 9307,
+          "relativeDuration": 2505
+        },
+        {
+          "text": "零是起点 一是刻度",
+          "relativeStart": 11812,
+          "relativeDuration": 3221
+        },
+        {
+          "text": "有了它们加法就自然出现了",
+          "relativeStart": 15034,
+          "relativeDuration": 3221
+        },
+        {
+          "text": "减法不过是反方向的跳",
+          "relativeStart": 18256,
+          "relativeDuration": 2864
+        }
+      ],
+      "visualHint": "水平数轴，零标左端，向右标一二三，双向箭头表示加减法"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 44480,
+      "duration": 22400,
+      "segments": [
+        {
+          "text": "数轴上每个位置",
+          "relativeStart": 0,
+          "relativeDuration": 5894
+        },
+        {
+          "text": "都是从零出发通过加减到达的地方",
+          "relativeStart": 5894,
+          "relativeDuration": 5305
+        },
+        {
+          "text": "零 一 加法 数轴",
+          "relativeStart": 11200,
+          "relativeDuration": 5894
+        },
+        {
+          "text": "数学宇宙的第一层地基",
+          "relativeStart": 17094,
+          "relativeDuration": 5306
+        }
+      ],
+      "visualHint": "数轴标注'第一层地基'，零和一高亮"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 66880,
+      "duration": 7520,
+      "segments": [
+        {
+          "text": "但是数轴是一条直线",
+          "relativeStart": 0,
+          "relativeDuration": 1781
+        },
+        {
+          "text": "直线之外还有整个平面",
+          "relativeStart": 1781,
+          "relativeDuration": 1583
+        },
+        {
+          "text": "如果想把数学拓展到二维",
+          "relativeStart": 3364,
+          "relativeDuration": 1978
+        },
+        {
+          "text": "需要什么",
+          "relativeStart": 5343,
+          "relativeDuration": 2177
+        }
+      ],
+      "visualHint": "一维数轴向二维平面展开的过渡图，问号"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 74400,
+      "duration": 12160,
+      "segments": [
+        {
+          "text": "答案是一个叫i的符号",
+          "relativeStart": 0,
+          "relativeDuration": 2545
+        },
+        {
+          "text": "i的平方等于负一",
+          "relativeStart": 2545,
+          "relativeDuration": 2262
+        },
+        {
+          "text": "这个定义的本质是一个操作指令",
+          "relativeStart": 4807,
+          "relativeDuration": 2545
+        },
+        {
+          "text": "乘以i等于把方向旋转90度",
+          "relativeStart": 7352,
+          "relativeDuration": 2545
+        },
+        {
+          "text": "来做个实验",
+          "relativeStart": 9897,
+          "relativeDuration": 2263
+        }
+      ],
+      "visualHint": "符号i，i²=-1，标注'乘以i=旋转90度'"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 86560,
+      "duration": 15840,
+      "segments": [
+        {
+          "text": "在数轴上取位置三",
+          "relativeStart": 0,
+          "relativeDuration": 2851
+        },
+        {
+          "text": "乘以i得到3i",
+          "relativeStart": 2851,
+          "relativeDuration": 2534
+        },
+        {
+          "text": "再乘以i得到负三",
+          "relativeStart": 5385,
+          "relativeDuration": 2534
+        },
+        {
+          "text": "方向变化是这样的",
+          "relativeStart": 7920,
+          "relativeDuration": 2534
+        },
+        {
+          "text": "正右 正上 正左",
+          "relativeStart": 10454,
+          "relativeDuration": 2217
+        },
+        {
+          "text": "每乘一次就逆时针转90度",
+          "relativeStart": 12672,
+          "relativeDuration": 3168
+        }
+      ],
+      "visualHint": "数轴上3→3i→-3路径图，三箭头显示正右→正上→正左"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 102400,
+      "duration": 19360,
+      "segments": [
+        {
+          "text": "再深挖一步",
+          "relativeStart": 0,
+          "relativeDuration": 2562
+        },
+        {
+          "text": "一个复数a加bi乘以i",
+          "relativeStart": 2562,
+          "relativeDuration": 2562
+        },
+        {
+          "text": "代数上变成负b加ai",
+          "relativeStart": 5124,
+          "relativeDuration": 2277
+        },
+        {
+          "text": "翻译成几何",
+          "relativeStart": 7402,
+          "relativeDuration": 2562
+        },
+        {
+          "text": "往右走的a步变成了往上走",
+          "relativeStart": 9964,
+          "relativeDuration": 2277
+        },
+        {
+          "text": "往上走的b步变成了往左走",
+          "relativeStart": 12242,
+          "relativeDuration": 2277
+        },
+        {
+          "text": "每步方向都转了90度",
+          "relativeStart": 14520,
+          "relativeDuration": 2562
+        },
+        {
+          "text": "不管a和b是正是负",
+          "relativeStart": 17082,
+          "relativeDuration": 2278
+        }
+      ],
+      "visualHint": "复平面坐标系，a+bi乘以i变成-b+ai的代数变换，箭头旋转"
+    },
+    {
+      "id": "scene_009",
+      "startTime": 121760,
+      "duration": 13280,
+      "segments": [
+        {
+          "text": "这不是巧合",
+          "relativeStart": 0,
+          "relativeDuration": 1572
+        },
+        {
+          "text": "而是i的平方等于负一",
+          "relativeStart": 1572,
+          "relativeDuration": 1572
+        },
+        {
+          "text": "自动赋予复数平面的旋转结构",
+          "relativeStart": 3145,
+          "relativeDuration": 1572
+        },
+        {
+          "text": "有了这个转盘",
+          "relativeStart": 4717,
+          "relativeDuration": 1572
+        },
+        {
+          "text": "一维数轴升级为二维复平面",
+          "relativeStart": 6290,
+          "relativeDuration": 1397
+        },
+        {
+          "text": "乘法不再只是变大变小",
+          "relativeStart": 7688,
+          "relativeDuration": 1572
+        },
+        {
+          "text": "而是同时包含缩放和旋转",
+          "relativeStart": 9261,
+          "relativeDuration": 1572
+        },
+        {
+          "text": "这是第二层地基",
+          "relativeStart": 10833,
+          "relativeDuration": 2447
+        }
+      ],
+      "visualHint": "复平面全图：乘法=缩放+旋转，标注'第二层地基'"
+    },
+    {
+      "id": "scene_010",
+      "startTime": 135040,
+      "duration": 12640,
+      "segments": [
+        {
+          "text": "请出第二个常数e",
+          "relativeStart": 0,
+          "relativeDuration": 1743
+        },
+        {
+          "text": "大约等于2.718",
+          "relativeStart": 1743,
+          "relativeDuration": 1743
+        },
+        {
+          "text": "假设种一片竹子",
+          "relativeStart": 3486,
+          "relativeDuration": 1961
+        },
+        {
+          "text": "生长速度正比于当前数量",
+          "relativeStart": 5448,
+          "relativeDuration": 1743
+        },
+        {
+          "text": "增长率100%",
+          "relativeStart": 7191,
+          "relativeDuration": 1961
+        },
+        {
+          "text": "直觉上会觉得数量无穷大",
+          "relativeStart": 9153,
+          "relativeDuration": 1743
+        },
+        {
+          "text": "但实际上收敛到e",
+          "relativeStart": 10896,
+          "relativeDuration": 1744
+        }
+      ],
+      "visualHint": "竹林增长示意图，增长曲线趋近2.718的渐近线"
+    },
+    {
+      "id": "scene_011",
+      "startTime": 147680,
+      "duration": 23360,
+      "segments": [
+        {
+          "text": "因为每个微小时间段",
+          "relativeStart": 0,
+          "relativeDuration": 2336
+        },
+        {
+          "text": "只能增长一点点",
+          "relativeStart": 2336,
+          "relativeDuration": 1868
+        },
+        {
+          "text": "总量被天花板约束住了",
+          "relativeStart": 4204,
+          "relativeDuration": 1868
+        },
+        {
+          "text": "e的x次方有一个独一无二的性质",
+          "relativeStart": 6073,
+          "relativeDuration": 2102
+        },
+        {
+          "text": "变化速度永远等于自身值",
+          "relativeStart": 8175,
+          "relativeDuration": 2102
+        },
+        {
+          "text": "e的x次方的导数就是它自己",
+          "relativeStart": 10278,
+          "relativeDuration": 2102
+        },
+        {
+          "text": "这个函数是完全自驱动的",
+          "relativeStart": 12380,
+          "relativeDuration": 2102
+        },
+        {
+          "text": "自己推着自己走",
+          "relativeStart": 14483,
+          "relativeDuration": 1868
+        },
+        {
+          "text": "值越大增速越快",
+          "relativeStart": 16351,
+          "relativeDuration": 1868
+        },
+        {
+          "text": "但比例始终一比一",
+          "relativeStart": 18220,
+          "relativeDuration": 1868
+        },
+        {
+          "text": "这是第三层地基",
+          "relativeStart": 20089,
+          "relativeDuration": 3271
+        }
+      ],
+      "visualHint": "e^x函数图像，切线斜率=函数值，标注'自驱动'，第三层地基"
+    },
+    {
+      "id": "scene_012",
+      "startTime": 171040,
+      "duration": 16320,
+      "segments": [
+        {
+          "text": "把前两层合在一起",
+          "relativeStart": 0,
+          "relativeDuration": 2251
+        },
+        {
+          "text": "把e的指数从实数换成虚数ix",
+          "relativeStart": 2251,
+          "relativeDuration": 2532
+        },
+        {
+          "text": "对e的ix次方求导",
+          "relativeStart": 4783,
+          "relativeDuration": 2251
+        },
+        {
+          "text": "根据链式法则",
+          "relativeStart": 7034,
+          "relativeDuration": 2251
+        },
+        {
+          "text": "结果是i乘以e的ix次方",
+          "relativeStart": 9285,
+          "relativeDuration": 2532
+        },
+        {
+          "text": "比原函数多了一个i",
+          "relativeStart": 11817,
+          "relativeDuration": 2251
+        },
+        {
+          "text": "乘以i就是旋转90度",
+          "relativeStart": 14068,
+          "relativeDuration": 2252
+        }
+      ],
+      "visualHint": "e^(ix)导数推导：f'=i·e^(ix)，箭头标注'多了一个i=旋转90度'"
+    },
+    {
+      "id": "scene_013",
+      "startTime": 187360,
+      "duration": 20320,
+      "segments": [
+        {
+          "text": "翻译一下",
+          "relativeStart": 0,
+          "relativeDuration": 2471
+        },
+        {
+          "text": "e的ix次方描绘的运动",
+          "relativeStart": 2471,
+          "relativeDuration": 2196
+        },
+        {
+          "text": "速度方向永远垂直于",
+          "relativeStart": 4668,
+          "relativeDuration": 2471
+        },
+        {
+          "text": "当前位置和原点的连线",
+          "relativeStart": 7139,
+          "relativeDuration": 1922
+        },
+        {
+          "text": "什么东西时刻垂直于半径",
+          "relativeStart": 9061,
+          "relativeDuration": 2471
+        },
+        {
+          "text": "圆周运动",
+          "relativeStart": 11532,
+          "relativeDuration": 1647
+        },
+        {
+          "text": "就像甩绳子",
+          "relativeStart": 13180,
+          "relativeDuration": 2471
+        },
+        {
+          "text": "小球的速度沿着圆的切线",
+          "relativeStart": 15651,
+          "relativeDuration": 2196
+        },
+        {
+          "text": "始终垂直于绳子方向",
+          "relativeStart": 17848,
+          "relativeDuration": 2472
+        }
+      ],
+      "visualHint": "甩绳子圆周运动图，速度切线箭头垂直于半径，单位圆"
+    },
+    {
+      "id": "scene_014",
+      "startTime": 207680,
+      "duration": 10720,
+      "segments": [
+        {
+          "text": "而且因为自驱动的特殊比例",
+          "relativeStart": 0,
+          "relativeDuration": 2010
+        },
+        {
+          "text": "速率恒定 半径为一",
+          "relativeStart": 2010,
+          "relativeDuration": 1786
+        },
+        {
+          "text": "它从点一出发",
+          "relativeStart": 3796,
+          "relativeDuration": 2010
+        },
+        {
+          "text": "沿单位圆匀速前进",
+          "relativeStart": 5806,
+          "relativeDuration": 1786
+        },
+        {
+          "text": "x就是走过的弧长",
+          "relativeStart": 7593,
+          "relativeDuration": 3127
+        }
+      ],
+      "visualHint": "单位圆从(1,0)出发匀速前进，标注速率恒定半径为1"
+    },
+    {
+      "id": "scene_015",
+      "startTime": 218400,
+      "duration": 20320,
+      "segments": [
+        {
+          "text": "圆的周长与直径之比是π",
+          "relativeStart": 0,
+          "relativeDuration": 1890
+        },
+        {
+          "text": "在单位圆上从最右边出发",
+          "relativeStart": 1890,
+          "relativeDuration": 1890
+        },
+        {
+          "text": "走π的距离",
+          "relativeStart": 3780,
+          "relativeDuration": 1890
+        },
+        {
+          "text": "刚好半个圆周",
+          "relativeStart": 5670,
+          "relativeDuration": 1890
+        },
+        {
+          "text": "到达最左边",
+          "relativeStart": 7560,
+          "relativeDuration": 1653
+        },
+        {
+          "text": "负一的位置",
+          "relativeStart": 9214,
+          "relativeDuration": 1653
+        },
+        {
+          "text": "所以e的iπ次方等于负一",
+          "relativeStart": 10868,
+          "relativeDuration": 2126
+        },
+        {
+          "text": "把负一移到等号右边",
+          "relativeStart": 12995,
+          "relativeDuration": 2126
+        },
+        {
+          "text": "e的iπ次方加一等于零",
+          "relativeStart": 15121,
+          "relativeDuration": 2126
+        },
+        {
+          "text": "这就是欧拉公式",
+          "relativeStart": 17248,
+          "relativeDuration": 3072
+        }
+      ],
+      "visualHint": "单位圆走π到达(-1,0)，e^(iπ)=-1，移项得欧拉公式"
+    },
+    {
+      "id": "scene_016",
+      "startTime": 238720,
+      "duration": 25760,
+      "segments": [
+        {
+          "text": "回顾一下",
+          "relativeStart": 0,
+          "relativeDuration": 1962
+        },
+        {
+          "text": "零和一定义了数轴",
+          "relativeStart": 1962,
+          "relativeDuration": 1962
+        },
+        {
+          "text": "i赋予旋转能力",
+          "relativeStart": 3925,
+          "relativeDuration": 1717
+        },
+        {
+          "text": "e创造了自驱动函数",
+          "relativeStart": 5642,
+          "relativeDuration": 1962
+        },
+        {
+          "text": "e的ix次方画出了完美的圆",
+          "relativeStart": 7605,
+          "relativeDuration": 1962
+        },
+        {
+          "text": "π度量了圆的尺寸",
+          "relativeStart": 9568,
+          "relativeDuration": 1962
+        },
+        {
+          "text": "五个不同起源的常数",
+          "relativeStart": 11530,
+          "relativeDuration": 2208
+        },
+        {
+          "text": "被一个等号统一",
+          "relativeStart": 13738,
+          "relativeDuration": 1717
+        },
+        {
+          "text": "这不是人为设计",
+          "relativeStart": 15455,
+          "relativeDuration": 2208
+        },
+        {
+          "text": "而是数学结构自身的必然",
+          "relativeStart": 17664,
+          "relativeDuration": 1962
+        },
+        {
+          "text": "你不需要记住公式",
+          "relativeStart": 19626,
+          "relativeDuration": 2208
+        },
+        {
+          "text": "理解每一步在做什么",
+          "relativeStart": 21834,
+          "relativeDuration": 1962
+        },
+        {
+          "text": "公式就会自己浮现",
+          "relativeStart": 23797,
+          "relativeDuration": 1963
+        }
+      ],
+      "visualHint": "五层地基快速回顾，五个常数汇聚到等号，收束画面"
+    }
+  ]
+}

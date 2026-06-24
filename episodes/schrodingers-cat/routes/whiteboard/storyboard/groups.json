@@ -1,0 +1,166 @@
+{
+  "groups": [
+    {
+      "sceneId": "scene_001",
+      "fromIndex": 1,
+      "toIndex": 4,
+      "visualHint": "横屏白板左侧写标题“猫被讲错了”，右侧画一个未打开的盒子和问号，强调误解入口。"
+    },
+    {
+      "sceneId": "scene_002",
+      "fromIndex": 5,
+      "toIndex": 7,
+      "visualHint": "板书两栏对比：不知道 vs 还没选出来，用红色圈出“不是不知道”。"
+    },
+    {
+      "sceneId": "scene_003",
+      "fromIndex": 8,
+      "toIndex": 12,
+      "visualHint": "画密封盒剖面：猫、放射源、探测器、毒气机关四个标签，用箭头连接。"
+    },
+    {
+      "sceneId": "scene_004",
+      "fromIndex": 13,
+      "toIndex": 16,
+      "visualHint": "画简单因果分叉：原子衰变到机关启动到猫死；未衰变到机关不动到猫活。"
+    },
+    {
+      "sceneId": "scene_005",
+      "fromIndex": 17,
+      "toIndex": 20,
+      "visualHint": "画日常概率题：50%/50% 天平或硬币，旁边写“答案已在盒子里？”"
+    },
+    {
+      "sceneId": "scene_006",
+      "fromIndex": 21,
+      "toIndex": 25,
+      "visualHint": "画微观粒子波形和两种状态叠在一起，板书“叠加态 = 衰变 + 未衰变”。"
+    },
+    {
+      "sceneId": "scene_007",
+      "fromIndex": 26,
+      "toIndex": 28,
+      "visualHint": "用音乐和弦类比叠加态，画两个音符同时汇入一条波线。"
+    },
+    {
+      "sceneId": "scene_008",
+      "fromIndex": 29,
+      "toIndex": 34,
+      "visualHint": "画从原子到探测器到机关到猫的链式放大箭头。"
+    },
+    {
+      "sceneId": "scene_009",
+      "fromIndex": 35,
+      "toIndex": 40,
+      "visualHint": "画整套系统状态式：原子、机关、猫三行，各自左右两态同时并列。"
+    },
+    {
+      "sceneId": "scene_010",
+      "fromIndex": 41,
+      "toIndex": 45,
+      "visualHint": "画薛定谔站在黑板旁指出“宏观荒唐图”，旁边是大盒子示意。"
+    },
+    {
+      "sceneId": "scene_011",
+      "fromIndex": 46,
+      "toIndex": 48,
+      "visualHint": "板书“公式 vs 直觉”，公式一侧打勾，直觉一侧画裂纹。"
+    },
+    {
+      "sceneId": "scene_012",
+      "fromIndex": 49,
+      "toIndex": 54,
+      "visualHint": "画盒子打开瞬间，叠加波形坍缩成单一路径：活猫或死猫二选一。"
+    },
+    {
+      "sceneId": "scene_013",
+      "fromIndex": 55,
+      "toIndex": 59,
+      "visualHint": "两栏板书：信息不足 / 物理叠加，分别配眼睛图标和波函数图标。"
+    },
+    {
+      "sceneId": "scene_014",
+      "fromIndex": 60,
+      "toIndex": 63,
+      "visualHint": "画爱因斯坦头像剪影和骰子，被写上“隐藏规律？”"
+    },
+    {
+      "sceneId": "scene_015",
+      "fromIndex": 64,
+      "toIndex": 65,
+      "visualHint": "画波尔一派的剧本纸被划掉，写“不是提前写好的答案”。"
+    },
+    {
+      "sceneId": "scene_016",
+      "fromIndex": 66,
+      "toIndex": 68,
+      "visualHint": "画贝尔不等式像一把尺子，把哲学争论推向实验台。"
+    },
+    {
+      "sceneId": "scene_017",
+      "fromIndex": 69,
+      "toIndex": 71,
+      "visualHint": "画数据点突破数学边界线，标注“纠缠更接近真实”。"
+    },
+    {
+      "sceneId": "scene_018",
+      "fromIndex": 72,
+      "toIndex": 74,
+      "visualHint": "画实验时间线和 2022 Nobel 奖章，强调多次实验结果。"
+    },
+    {
+      "sceneId": "scene_019",
+      "fromIndex": 75,
+      "toIndex": 77,
+      "visualHint": "画真实家猫旁边打叉，写“不是稳定宏观猫”。"
+    },
+    {
+      "sceneId": "scene_020",
+      "fromIndex": 78,
+      "toIndex": 81,
+      "visualHint": "画空气、光线、地面的小箭头不断撞向猫和盒子，表示环境交换信息。"
+    },
+    {
+      "sceneId": "scene_021",
+      "fromIndex": 82,
+      "toIndex": 86,
+      "visualHint": "板书“退相干”，画叠加波形被橡皮擦抹平为确定线条。"
+    },
+    {
+      "sceneId": "scene_022",
+      "fromIndex": 87,
+      "toIndex": 90,
+      "visualHint": "画微观世界和宏观世界之间的边界线，标出“脆弱”。"
+    },
+    {
+      "sceneId": "scene_023",
+      "fromIndex": 91,
+      "toIndex": 93,
+      "visualHint": "画系统越大越容易断开的链条，环境噪声图标包围系统。"
+    },
+    {
+      "sceneId": "scene_024",
+      "fromIndex": 94,
+      "toIndex": 98,
+      "visualHint": "画现代猫态：许多粒子点共同连接成两团可区分状态，不画真实猫。"
+    },
+    {
+      "sceneId": "scene_025",
+      "fromIndex": 99,
+      "toIndex": 103,
+      "visualHint": "画量子计算芯片和精密测量仪器，旁边写“保护量子特性”。"
+    },
+    {
+      "sceneId": "scene_026",
+      "fromIndex": 104,
+      "toIndex": 108,
+      "visualHint": "回到盒子：盒子变成通向量子力学的入口门，黑板写“现实不总按直觉运行”。"
+    },
+    {
+      "sceneId": "scene_027",
+      "fromIndex": 109,
+      "toIndex": 113,
+      "visualHint": "终章板书：是/不是之外还有叠加，画现实被记录前的多条淡色路径。"
+    }
+  ]
+}

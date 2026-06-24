@@ -1,0 +1,65 @@
+episode:
+  content_angle: 相同主题，全新讲解
+  created_at: '2026-06-24T08:35:00+08:00'
+  image_mode: teaching-board
+  name: euler-formula
+  planned_date: '2026-06-24'
+  platforms:
+  - bilibili
+  - douyin
+  route: whiteboard
+  source:
+    original_path: raw_inputs/2026-07-05/【漫士科普】如何最简单且本质地理解欧拉公式？.mp4
+    subtitle: reference/reference-srt.srt
+    video: reference/reference-video.mp4
+  status: completed
+  target_duration: 12-15min
+  title: 如何最简单且本质地理解欧拉公式
+  topic: 欧拉公式
+outputs:
+  platforms:
+    bilibili:
+      aspect_ratio: '16:9'
+      cover: dist/2026-06-24/bilibili/欧拉公式/欧拉公式-封面-v01.jpg
+      date: '2026-06-24'
+      duration_seconds: 297.9
+      has_audio: true
+      post_info: dist/2026-06-24/bilibili/欧拉公式/发布文案.md
+      route: whiteboard
+      status: generated
+      subtitle: dist/2026-06-24/bilibili/欧拉公式/欧拉公式-B站-16x9-v01-whiteboard.srt
+      video: dist/2026-06-24/bilibili/欧拉公式/欧拉公式-B站-16x9-v01-whiteboard.mp4
+    douyin:
+      aspect_ratio: '3:4'
+      cover: dist/2026-06-24/douyin/欧拉公式/欧拉公式-封面-v01.jpg
+      date: '2026-06-24'
+      duration_seconds: 305.2
+      has_audio: true
+      post_info: dist/2026-06-24/douyin/欧拉公式/发布文案.md
+      route: whiteboard
+      status: generated
+      subtitle: dist/2026-06-24/douyin/欧拉公式/欧拉公式-抖音-3x4-v01-whiteboard.srt
+      video: dist/2026-06-24/douyin/欧拉公式/欧拉公式-抖音-3x4-v01-whiteboard.mp4
+production:
+  review:
+    status: completed
+  tts:
+    status: completed
+  whiteboard:
+    images_dir: routes/whiteboard/image/
+    images_dir_douyin: routes/whiteboard/image_douyin/
+    merged_video_bilibili: routes/whiteboard/whiteboard_with_audio_20260624_112258.mp4
+    merged_video_douyin: routes/whiteboard/whiteboard_with_audio_20260624_112301.mp4
+    storyboard: routes/whiteboard/storyboard/storyboard.json
+    video_dir_bilibili: routes/whiteboard/video_bilibili/
+    video_dir_douyin: routes/whiteboard/video_douyin/
+tts:
+  audio_path: audio/narration.wav
+  config_path: tts_config.yaml
+  duration_ms: 264480
+  emotional_arc: 好奇→平静→严肃→活泼→惊讶→兴奋→欣慰
+  generated_at: '2026-06-24T20:37:58.510531'
+  model: mimo-v2.5-tts-voiceclone
+  overall_persona: 好奇清晰的数学讲解者
+  provider: mimo
+  scene_count: 16

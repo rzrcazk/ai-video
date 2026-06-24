@@ -1,0 +1,15 @@
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_001_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_002_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_003_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_004_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_005_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_006_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_007_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_008_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_009_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_010_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_011_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_012_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_013_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_014_16x9.png
+/Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/bilibili/image/jimeng_bilibili_015_16x9.png

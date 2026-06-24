@@ -1,0 +1,563 @@
+{
+  "totalDuration": 259200,
+  "sceneCount": 19,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 0,
+      "duration": 16000,
+      "segments": [
+        {
+          "text": "同一个 AI 助手，",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "别人用起来像自动化工厂，",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "你却总要从头解释一遍？",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "今天只讲一个基础概念：",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "Skill。",
+          "relativeStart": 12800,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "竖屏白板开场，画出一个 AI 助手和两条对比路径：自动化工厂与反复解释，板书关键词：Skill"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 16000,
+      "duration": 12800,
+      "segments": [
+        {
+          "text": "你可以先把 Skill 理解成",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "给 AI 助手看的操作手册。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "它不是单纯一句提示词，",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "而是一个可调用的小工具包。",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "画出一本写着 Skill 的操作手册，旁边是 AI 助手图标，表示可调用的小工具包"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 28800,
+      "duration": 12800,
+      "segments": [
+        {
+          "text": "里面可以放做事规则，",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "也可以放脚本和素材。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "为什么要有它？",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "先看一个很常见的场景。",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "白板上分出规则、脚本、素材三块，底部写问题：为什么需要 Skill"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 41600,
+      "duration": 16000,
+      "segments": [
+        {
+          "text": "你想让 AI 写一篇文章。",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "第一次，你要告诉它主题，",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "还要告诉它受众和结构。",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "语气、字数、限制条件，",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "也都要一条条补上。",
+          "relativeStart": 12800,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "写文章任务流程图，包含主题、受众、结构、语气、字数、限制条件等短关键词"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 57600,
+      "duration": 16000,
+      "segments": [
+        {
+          "text": "它照着做完了，",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "这就是一次普通提示词任务。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "下一步，你想让 AI 做封面。",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "它可能要调用生图接口，",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "读取标题和图片素材，",
+          "relativeStart": 12800,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "从普通提示词任务扩展到封面制作，画出文章卡片、标题、图片素材和生图接口"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 73600,
+      "duration": 9600,
+      "segments": [
+        {
+          "text": "再生成一个处理脚本。",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "这里就不只是提示词了。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "代码、文件、素材都出现了。",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "封面制作流程继续展开，强调代码、文件、素材三个元素被加入任务"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 83200,
+      "duration": 12800,
+      "segments": [
+        {
+          "text": "再下一步，",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "你希望 AI 自动发布文章。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "它还要知道平台接口，",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "发布字段和封面路径。",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "自动发布文章场景，画出平台接口、发布字段、封面路径连接到发布按钮"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 96000,
+      "duration": 12800,
+      "segments": [
+        {
+          "text": "最好还要知道失败后",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "应该怎么重试。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "到这里，",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "一个完整工作流就出现了。",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "完整工作流图：写文章、做封面、自动发布、失败重试形成闭环"
+    },
+    {
+      "id": "scene_009",
+      "startTime": 108800,
+      "duration": 12800,
+      "segments": [
+        {
+          "text": "问题也跟着来了。",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "下次再做一篇文章，",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "难道还要全部重讲一遍吗？",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "这就是 Skill 的价值。",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "画出重复劳动的场景，一堆重复说明箭头指向 AI，然后用 Skill 作为解决方案"
+    },
+    {
+      "id": "scene_010",
+      "startTime": 121600,
+      "duration": 12800,
+      "segments": [
+        {
+          "text": "它把重复的协作规则",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "沉淀成一份说明书。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "AI 遇到合适任务时，",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "就能打开这份说明书。",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "Skill 说明书打开，里面写协作规则，AI 在合适任务时读取说明书"
+    },
+    {
+      "id": "scene_011",
+      "startTime": 134400,
+      "duration": 16000,
+      "segments": [
+        {
+          "text": "所以 Skill 更像工作流说明书。",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "它写清楚怎么判断任务，",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "按什么顺序执行，",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "需要读取哪些文件，",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "遇到错误怎么处理。",
+          "relativeStart": 12800,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "工作流说明书四象限：判断任务、执行顺序、读取文件、错误处理"
+    },
+    {
+      "id": "scene_012",
+      "startTime": 150400,
+      "duration": 12800,
+      "segments": [
+        {
+          "text": "一个最基础的 Skill，",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "通常会有一个 SKILL.md。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "里面最关键的是两块：",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "name 和 description。",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "画出 SKILL.md 文件卡片，突出 name 与 description 两个字段"
+    },
+    {
+      "id": "scene_013",
+      "startTime": 163200,
+      "duration": 12800,
+      "segments": [
+        {
+          "text": "name 是名字，",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "description 是触发条件。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "它告诉 AI：",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "什么场景该使用这个 Skill。",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "解释 name 是名字，description 是触发条件，箭头指向使用场景"
+    },
+    {
+      "id": "scene_014",
+      "startTime": 176000,
+      "duration": 12800,
+      "segments": [
+        {
+          "text": "但成熟的 Skill",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "不会只塞满一篇长文。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "它可以有 scripts 目录，",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "用来放可执行脚本。",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "成熟 Skill 的目录结构开始展开，强调不是一篇很长的说明文"
+    },
+    {
+      "id": "scene_015",
+      "startTime": 188800,
+      "duration": 12800,
+      "segments": [
+        {
+          "text": "它也可以有 assets 目录，",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "放模板、图片和示例文件。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "还可以有 references 目录，",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "放更详细的规范。",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "目录树包含 scripts、assets、references，分别连接脚本、模板素材、详细规范"
+    },
+    {
+      "id": "scene_016",
+      "startTime": 201600,
+      "duration": 9600,
+      "segments": [
+        {
+          "text": "这样设计有两个好处。",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "第一，AI 执行更稳定。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "它不用每次重新理解流程。",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "好处一：AI 执行更稳定，画出稳定流程线和减少重复理解的标记"
+    },
+    {
+      "id": "scene_017",
+      "startTime": 211200,
+      "duration": 9600,
+      "segments": [
+        {
+          "text": "第二，还能节省 token。",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "一开始只看名字和描述，",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "需要时再读取细节。",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "好处二：节省 token，画出只先读取 name 与 description，需要时再读细节"
+    },
+    {
+      "id": "scene_018",
+      "startTime": 220800,
+      "duration": 16000,
+      "segments": [
+        {
+          "text": "那什么时候该做成 Skill？",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "记住一个三次原则。",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "同类任务做过三次，",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "还总要重复说明步骤，",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "就适合沉淀成 Skill。",
+          "relativeStart": 12800,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "三次原则：同类任务做过三次，重复说明步骤，就沉淀成 Skill"
+    },
+    {
+      "id": "scene_019",
+      "startTime": 236800,
+      "duration": 22400,
+      "segments": [
+        {
+          "text": "最后总结一下。",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "提示词像临时指令，",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "Skill 像长期操作手册。",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "它能封装提示词，",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "也能封装工作流和脚本。",
+          "relativeStart": 12800,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "学会 Skill，",
+          "relativeStart": 16000,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "你是在训练一个稳定助手。",
+          "relativeStart": 19200,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "总结页，对比临时提示词和长期操作手册，最后画出稳定 AI 助手"
+    }
+  ]
+}

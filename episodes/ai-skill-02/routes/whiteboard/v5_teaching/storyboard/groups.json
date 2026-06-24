@@ -1,0 +1,106 @@
+{
+  "groups": [
+    {
+      "sceneId": "scene_001",
+      "fromIndex": 1,
+      "toIndex": 4,
+      "visualHint": "白板大标题\"AI Skill = AI 的外挂插件\"，旁边画一个简笔机器人和加号，下方列举\"发邮件、查天气、写代码\"三个功能图标。"
+    },
+    {
+      "sceneId": "scene_002",
+      "fromIndex": 5,
+      "toIndex": 6,
+      "visualHint": "画一个文件夹图标，标注\"一个 Skill = 一个文件夹\"，为目录树做铺垫。"
+    },
+    {
+      "sceneId": "scene_003",
+      "fromIndex": 7,
+      "toIndex": 8,
+      "visualHint": "目录树第一分支：skill.md 文件，带星星标记，旁边写\"身份证\"三个字，文件内展示几行描述文字。"
+    },
+    {
+      "sceneId": "scene_004",
+      "fromIndex": 9,
+      "toIndex": 9,
+      "visualHint": "目录树第二分支：scripts/ 文件夹，下面画一个小代码块图标（{ }符号），标注\"代码\"。"
+    },
+    {
+      "sceneId": "scene_005",
+      "fromIndex": 10,
+      "toIndex": 10,
+      "visualHint": "目录树第三分支：reference/ 文件夹，下面画几页纸的图标，标注\"资料\"。"
+    },
+    {
+      "sceneId": "scene_006",
+      "fromIndex": 11,
+      "toIndex": 12,
+      "visualHint": "目录树第四分支：assets/ 文件夹，下面画一张图片图标，标注\"素材\"。四个分支全部亮起，打勾。"
+    },
+    {
+      "sceneId": "scene_007",
+      "fromIndex": 13,
+      "toIndex": 13,
+      "visualHint": "白板顶部写\"写 Skill 的 3 条路\"，下面画三条平行箭头，箭头起点对齐。"
+    },
+    {
+      "sceneId": "scene_008",
+      "fromIndex": 14,
+      "toIndex": 15,
+      "visualHint": "第一条路：画一个工具/扳手图标，标注\"官方 Skill Creator\"，旁边画一个框架示意图。"
+    },
+    {
+      "sceneId": "scene_009",
+      "fromIndex": 16,
+      "toIndex": 18,
+      "visualHint": "第二条路：画一支笔的图标，标注\"Writing Skill\"，旁边画一个问答对话框（问：功能？规则？答：自动填）。"
+    },
+    {
+      "sceneId": "scene_010",
+      "fromIndex": 19,
+      "toIndex": 22,
+      "visualHint": "第三条路：画一个对话框，里面写\"帮我写发邮件 Skill\"，旁边画 AI 机器人点头写字的动作。三条路下方汇总：\"从繁到简\"。"
+    },
+    {
+      "sceneId": "scene_011",
+      "fromIndex": 23,
+      "toIndex": 25,
+      "visualHint": "画面中央画一个 Skill 文件夹，一个大箭头指向右侧的目录 .cloud-skills/，箭头上方写\"拷贝\"两个大字。"
+    },
+    {
+      "sceneId": "scene_012",
+      "fromIndex": 26,
+      "toIndex": 26,
+      "visualHint": "画面分成左右两半，中间画一条竖线。左边写\"项目级\"，右边写\"用户级\"，两个大字高亮。"
+    },
+    {
+      "sceneId": "scene_013",
+      "fromIndex": 27,
+      "toIndex": 28,
+      "visualHint": "左半边：画一个工作目录文件夹，里面有个 .cloud-skills/ 子文件夹，Skill 文件夹在里面。箭头指向\"当前项目可用\"。"
+    },
+    {
+      "sceneId": "scene_014",
+      "fromIndex": 29,
+      "toIndex": 31,
+      "visualHint": "右半边：画一个 AI 安装目录（比如 ~/.codex/），里面有个 .cloud-skills/ 子文件夹。箭头指向\"所有项目可用\"。下方总结：\"专属 vs 通用\"。"
+    },
+    {
+      "sceneId": "scene_015",
+      "fromIndex": 32,
+      "toIndex": 32,
+      "visualHint": "左右两半并列，中间 Skill 文件夹有两个箭头分别指向左右。底部大勾：\"拷贝对了才能用\"。"
+    },
+    {
+      "sceneId": "scene_016",
+      "fromIndex": 33,
+      "toIndex": 38,
+      "visualHint": "画一个浏览器窗口：地址栏 skills.ss，下面列表显示 Skill 名称和下载量。旁边画一个搜索框，写 find-skills。"
+    },
+    {
+      "sceneId": "scene_017",
+      "fromIndex": 39,
+      "toIndex": 41,
+      "visualHint": "回到目录树，四个分支全部亮起发光。底部大标题：\"Skill = AI 的外挂\"，旁边写\"动手写一个吧\"。"
+    }
+  ]
+}

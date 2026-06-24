@@ -1,0 +1,59 @@
+title: "熵增定律原创白板科普"
+slug: "entropy-increase-law"
+status: delivered
+
+source:
+  reference_video: "reference/熵增定律：这可能是物理学界最可怕的定律了，万物的结局就是灭亡.mp4"
+  reference_subtitle: "reference/熵增定律：这可能是物理学界最可怕的定律了，万物的结局就是灭亡.字幕.ai-zh.srt"
+  notes: "reference/lapian/transcript.txt"
+
+rewrite:
+  script: "rewrite/script.md"
+  srt: "rewrite/rewrite.srt"
+  notes: "rewrite/rewrite-notes.md"
+
+route:
+  selected: "whiteboard"
+  selected_at: "2026-06-14"
+  reason: "用户要求基于参考视频和字幕生成原创字幕与白板视频，并输出抖音、Bilibili、小红书三平台原生格式。"
+
+outputs:
+  current_dist: "../../dist/2026-06-14/"
+  version: 1
+  primary_schema: "outputs.platforms"
+  video: ""
+  audio: ""
+  subtitle: "rewrite/rewrite.srt"
+  preview: ""
+  platforms:
+    douyin:
+      platform: "douyin"
+      aspect_ratio: "3:4"
+      date: "2026-06-14"
+      status: "generated"
+      video: "../../dist/2026-06-14/douyin/熵增定律/熵增定律-抖音-3x4-v01.mp4"
+      subtitle: "../../dist/2026-06-14/douyin/熵增定律/熵增定律-抖音-3x4-v01.srt"
+      cover: "../../dist/2026-06-14/douyin/熵增定律/熵增定律-封面.jpg"
+      notes: "原生 3:4 白板图生成后，正式交付版转码为 1080x1440；按计划暂不含中文配音。"
+    bilibili:
+      platform: "bilibili"
+      aspect_ratio: "16:9"
+      date: "2026-06-14"
+      status: "generated"
+      video: "../../dist/2026-06-14/bilibili/熵增定律/熵增定律-B站-16x9-v01.mp4"
+      subtitle: "../../dist/2026-06-14/bilibili/熵增定律/熵增定律-B站-16x9-v01.srt"
+      cover: "../../dist/2026-06-14/bilibili/熵增定律/熵增定律-封面.jpg"
+      notes: "原生 16:9 白板图生成后，正式交付版转码为 1920x1080；按计划暂不含中文配音。"
+    xiaohongshu:
+      platform: "xiaohongshu"
+      aspect_ratio: "9:16"
+      date: "2026-06-16"
+      status: "generated"
+      video: "../../dist/2026-06-16/xiaohongshu/熵增定律/熵增定律-小红书-9x16-v02.mp4"
+      subtitle: "../../dist/2026-06-16/xiaohongshu/熵增定律/熵增定律-小红书-9x16-v02.srt"
+      cover: "../../dist/2026-06-16/xiaohongshu/熵增定律/熵增定律-封面.jpg"
+      notes: "v02 参考 skill-01 竖屏讲解节奏重做，小红书正式版转码为 1080x1920；字幕放慢并增加呼吸间隔，按计划暂不含中文配音。"
+
+archive:
+  latest_archive: "archive/entropy-increase-law/20260614-100500/"
+  policy: "Archive old dist before replacing current formal deliverables."

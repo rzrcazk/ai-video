@@ -1,0 +1,228 @@
+{
+  "total": 22,
+  "succeeded": 22,
+  "failed": 0,
+  "concurrency": 2,
+  "segments": [
+    {
+      "index": 0,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_001_jimeng.png",
+      "duration": 18300,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213353_028337_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_001.log",
+      "error": null
+    },
+    {
+      "index": 1,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_002_jimeng.png",
+      "duration": 16000,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213353_031017_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_002.log",
+      "error": null
+    },
+    {
+      "index": 2,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_003_jimeng.png",
+      "duration": 17000,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213406_842258_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_003.log",
+      "error": null
+    },
+    {
+      "index": 3,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_004_jimeng.png",
+      "duration": 10700,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213408_286410_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_004.log",
+      "error": null
+    },
+    {
+      "index": 4,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_005_jimeng.png",
+      "duration": 13900,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213419_036124_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_005.log",
+      "error": null
+    },
+    {
+      "index": 5,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_006_jimeng.png",
+      "duration": 8100,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213421_532903_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_006.log",
+      "error": null
+    },
+    {
+      "index": 6,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_007_jimeng.png",
+      "duration": 21500,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213429_808109_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_007.log",
+      "error": null
+    },
+    {
+      "index": 7,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_008_jimeng.png",
+      "duration": 17500,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213436_268609_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_008.log",
+      "error": null
+    },
+    {
+      "index": 8,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_009_jimeng.png",
+      "duration": 11000,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213446_853423_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_009.log",
+      "error": null
+    },
+    {
+      "index": 9,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_010_jimeng.png",
+      "duration": 9600,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213452_066563_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_010.log",
+      "error": null
+    },
+    {
+      "index": 10,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_011_jimeng.png",
+      "duration": 12200,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213459_996864_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_011.log",
+      "error": null
+    },
+    {
+      "index": 11,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_012_jimeng.png",
+      "duration": 12300,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213502_921639_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_012.log",
+      "error": null
+    },
+    {
+      "index": 12,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_013_jimeng.png",
+      "duration": 9900,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213509_860032_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_013.log",
+      "error": null
+    },
+    {
+      "index": 13,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_014_jimeng.png",
+      "duration": 7700,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213515_954691_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_014.log",
+      "error": null
+    },
+    {
+      "index": 14,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_015_jimeng.png",
+      "duration": 14200,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213521_581226_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_015.log",
+      "error": null
+    },
+    {
+      "index": 15,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_016_jimeng.png",
+      "duration": 7600,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213527_712226_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_016.log",
+      "error": null
+    },
+    {
+      "index": 16,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_017_jimeng.png",
+      "duration": 12900,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213533_811336_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_017.log",
+      "error": null
+    },
+    {
+      "index": 17,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_018_jimeng.png",
+      "duration": 7100,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213535_726831_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_018.log",
+      "error": null
+    },
+    {
+      "index": 18,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_019_jimeng.png",
+      "duration": 14500,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213547_727125_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_019.log",
+      "error": null
+    },
+    {
+      "index": 19,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_020_jimeng.png",
+      "duration": 6500,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213548_431204_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_020.log",
+      "error": null
+    },
+    {
+      "index": 20,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_021_jimeng.png",
+      "duration": 10600,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213555_435632_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_021.log",
+      "error": null
+    },
+    {
+      "index": 21,
+      "image": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_022_jimeng.png",
+      "duration": 7400,
+      "success": true,
+      "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213557_776600_h264.mp4",
+      "returncode": 0,
+      "logPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/logs/segment_022.log",
+      "error": null
+    }
+  ]
+}

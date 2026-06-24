@@ -1,0 +1,60 @@
+title: "AI Skill 基础课原创白板"
+slug: "ai-skill-01"
+status: delivered
+
+source:
+  reference_video: "reference/skills-01.mp4"
+  reference_subtitle: "reference/skill-01.srt"
+  notes: "reference/lapian/transcript.txt"
+
+rewrite:
+  script: "rewrite/script.md"
+  srt: "rewrite/rewrite.srt"
+  notes: "rewrite/rewrite-notes.md"
+  platform_copy: "rewrite/platform-copy/platform-copy.md"
+
+route:
+  selected: "whiteboard"
+  selected_at: "2026-06-14"
+  reason: "用户要求基于参考视频和字幕生成原创字幕与白板视频，本次只需要小红书版本。"
+
+outputs:
+  current_dist: "../../dist/2026-06-15/xiaohongshu/AI Skill基础课原创白板/"
+  version: 1
+  primary_schema: "outputs.platforms"
+  video: ""
+  audio: ""
+  subtitle: "rewrite/rewrite.srt"
+  preview: "routes/whiteboard/xiaohongshu/image/contact_sheet.jpg"
+  platforms:
+    douyin:
+      platform: "douyin"
+      aspect_ratio: "3:4"
+      date: "2026-06-14"
+      status: "skipped"
+      video: ""
+      subtitle: ""
+      cover: ""
+      notes: "用户本次明确只需要小红书版本。"
+    bilibili:
+      platform: "bilibili"
+      aspect_ratio: "16:9"
+      date: "2026-06-14"
+      status: "skipped"
+      video: ""
+      subtitle: ""
+      cover: ""
+      notes: "用户本次明确只需要小红书版本。"
+    xiaohongshu:
+      platform: "xiaohongshu"
+      aspect_ratio: "9:16"
+      date: "2026-06-15"
+      status: "generated"
+      video: "../../dist/2026-06-15/xiaohongshu/AI Skill基础课原创白板/AI Skill基础课原创白板-小红书-9x16-v01.mp4"
+      subtitle: "../../dist/2026-06-15/xiaohongshu/AI Skill基础课原创白板/AI Skill基础课原创白板-小红书-9x16-v01.srt"
+      cover: "../../dist/2026-06-15/xiaohongshu/AI Skill基础课原创白板/AI Skill基础课原创白板-封面.jpg"
+      notes: "9:16 白板教学板书视频，正式版转码为 1080x1920；当前为无配音版本，字幕以独立 SRT 交付；发布标题和描述见 rewrite/platform-copy/platform-copy.md。"
+
+archive:
+  latest_archive: ""
+  policy: "Archive old dist before replacing current formal deliverables."

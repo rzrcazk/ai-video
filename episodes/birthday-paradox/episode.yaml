@@ -1,0 +1,55 @@
+created_at: '2026-06-17'
+episode: birthday-paradox
+outputs:
+  platforms:
+    bilibili:
+      aspect_ratio: '16:9'
+      cover: ../../dist/2026-06-17/bilibili/生日悖论/生日悖论-封面.jpg
+      note: 已生成16:9白板视频；当前环境ffmpeg缺少subtitles filter，字幕以同名SRT交付，未烧录进画面。
+      path: ../../dist/2026-06-17/bilibili/生日悖论/生日悖论-B站-16x9-v01.mp4
+      status: ready
+      subtitle: ../../dist/2026-06-17/bilibili/生日悖论/生日悖论-B站-16x9-v01.srt
+    douyin:
+      aspect_ratio: '3:4'
+      cover: ../../dist/2026-06-17/douyin/生日悖论/生日悖论-封面-v03.jpg
+      note: v03 关键修复：4 张高信息密度分镜（006 公式推导、008 配对网络、010 悖论解释、011 有限空间）复用母版 local 图，ffmpeg
+        居中+上下白边 16:9→3:4 转换；其余 7 张 jimeng 用 jimeng-5.0 i2i 适配 3:4 保持母版构图。v02 全部 11
+        张用 jimeng txt2img 在 3:4 下重生成导致 4 张关键分镜信息塌陷，已归档至 archive/birthday-paradox/20260617-212000/。
+      path: ../../dist/2026-06-17/douyin/生日悖论/生日悖论-抖音-3x4-v03.mp4
+      status: ready
+      subtitle: ../../dist/2026-06-17/douyin/生日悖论/生日悖论-抖音-3x4-v03.srt
+    xiaohongshu:
+      aspect_ratio: '9:16'
+      reason: 用户本次只要求抖音和 B 站。
+      status: skipped
+rewrite:
+  narration: rewrite/rewrite.md
+  srt: rewrite/rewrite.srt
+  structure_comparison: rewrite/structure-comparison.md
+route:
+  reason: 用户要求白板视频；内容为数学科普，适合白板手绘推导。
+  selected: whiteboard
+source:
+  subtitle: /Volumes/juanshen/bilibili-download/视频复刻/反直觉的数学/生日悖论.srt
+  video: /Volumes/juanshen/bilibili-download/视频复刻/反直觉的数学/【反直觉的数学问题】生日悖论：24个人中至少两个人生日相同的概率竟然超越50%.mp4
+title: 生日悖论：为什么24个人就超过50%
+tts:
+  analysis_method: manual
+  audio_path: audio/narration.wav
+  confidence: 0.93
+  content_type: math
+  cue_count: 64
+  duration_ms: 169300
+  generated_at: '2026-06-23T12:02:29.590495'
+  llm_analysis:
+    atmosphere: 科普课堂/TED演讲
+    emotional_tone: 轻松/有趣
+    narrative_perspective: 第一人称讲解
+    rhythm: 中等节奏
+  matched_keywords:
+  - 计算
+  - 概率
+  model: mimo-v2.5-tts-voicedesign
+  provider: mimo
+  reason: 数学科普内容，需要清晰的逻辑表达和严谨的语调
+  voice_style: 温暖磁性的男声，语速平稳，带点轻松幽默

@@ -1,0 +1,414 @@
+{
+  "totalDuration": 169300,
+  "sceneCount": 11,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 0,
+      "duration": 15000,
+      "segments": [
+        {
+          "text": "一间教室里有24个人。",
+          "relativeStart": 0,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "至少两个人同一天生日，",
+          "relativeStart": 2600,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "这个概率有多大？",
+          "relativeStart": 5100,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "很多人会觉得很小。",
+          "relativeStart": 7500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "一年毕竟有365天，",
+          "relativeStart": 10000,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "才24个人而已。",
+          "relativeStart": 12600,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "图片元素包含一间白板教室、24个简笔学生头像、右侧大问号和一个365天日历"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 15000,
+      "duration": 13100,
+      "segments": [
+        {
+          "text": "如果粗略用24除以365，",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "看起来只有百分之几。",
+          "relativeStart": 2700,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "但真实答案约为53.8%。",
+          "relativeStart": 5100,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "也就是说，24个人里撞生日，",
+          "relativeStart": 7800,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "比抛硬币猜对还更容易。",
+          "relativeStart": 10500,
+          "relativeDuration": 2600
+        }
+      ],
+      "visualHint": "图片元素包含24除以365的错误直觉算式、红色叉号、53.8%醒目数字和硬币图标"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 28100,
+      "duration": 15900,
+      "segments": [
+        {
+          "text": "为什么直觉会错？",
+          "relativeStart": 0,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "因为我们常常想成：",
+          "relativeStart": 2600,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "有没有人和我同一天生日。",
+          "relativeStart": 5300,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "可题目问的是：",
+          "relativeStart": 7900,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "任意两个人会不会同一天。",
+          "relativeStart": 10600,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "这两个问题差很多。",
+          "relativeStart": 13300,
+          "relativeDuration": 2600
+        }
+      ],
+      "visualHint": "图片元素包含一个人物头像被单独圈出、旁边有多个人两两连线，表现我和任意两人的区别"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 44000,
+      "duration": 18500,
+      "segments": [
+        {
+          "text": "直接数“至少一对相同”，",
+          "relativeStart": 0,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "其实不太好算。",
+          "relativeStart": 2600,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "可能是一对，也可能是两对，",
+          "relativeStart": 5200,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "还可能三个人同一天。",
+          "relativeStart": 7900,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "所以换个方向。",
+          "relativeStart": 10500,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "先算所有人的生日都不同，",
+          "relativeStart": 13200,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "再用1减掉它。",
+          "relativeStart": 15900,
+          "relativeDuration": 2600
+        }
+      ],
+      "visualHint": "图片元素包含复杂分叉的相同生日情况、补集箭头、公式P(至少一对)=1-P(全不同)"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 62500,
+      "duration": 18200,
+      "segments": [
+        {
+          "text": "想象24个人排队进教室。",
+          "relativeStart": 0,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "第一个人不受限制，",
+          "relativeStart": 2600,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "生日可以是任意一天。",
+          "relativeStart": 5200,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "第二个人要避开他，",
+          "relativeStart": 7800,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "概率是364/365。",
+          "relativeStart": 10400,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "第三个人要避开前两个人，",
+          "relativeStart": 13000,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "概率是363/365。",
+          "relativeStart": 15600,
+          "relativeDuration": 2600
+        }
+      ],
+      "visualHint": "图片元素包含24个人排队进入教室，前三个人旁边标注365/365、364/365、363/365"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 80700,
+      "duration": 18700,
+      "segments": [
+        {
+          "text": "后面的人也是一样。",
+          "relativeStart": 0,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "到了第24个人，",
+          "relativeStart": 2600,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "他要避开前面23个生日，",
+          "relativeStart": 5300,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "概率是342/365。",
+          "relativeStart": 8000,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "把这些概率全部连乘，",
+          "relativeStart": 10600,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "就是24个人生日全不同的概率。",
+          "relativeStart": 13300,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "结果约等于0.462。",
+          "relativeStart": 16000,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "图片元素包含从第4人到第24人的队列、末尾标注342/365，下面写连乘约等于0.462"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 99400,
+      "duration": 10700,
+      "segments": [
+        {
+          "text": "所以至少两个人生日相同，",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "就是1减0.462。",
+          "relativeStart": 2700,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "结果约等于0.538。",
+          "relativeStart": 5400,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "也就是53.8%。",
+          "relativeStart": 8000,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "图片元素包含大号公式1-0.462=0.538，以及53.8%被橙色圆圈强调"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 110100,
+      "duration": 18800,
+      "segments": [
+        {
+          "text": "那概率为什么涨这么快？",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "关键不是人和天数相比。",
+          "relativeStart": 2700,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "关键是人和人之间，",
+          "relativeStart": 5400,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "有多少次配对机会。",
+          "relativeStart": 8100,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "24个人不是24次比较。",
+          "relativeStart": 10800,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "而是24乘23再除以2，",
+          "relativeStart": 13500,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "一共有276组比较。",
+          "relativeStart": 16200,
+          "relativeDuration": 2600
+        }
+      ],
+      "visualHint": "图片元素包含24个头像之间的多条配对线，旁边写C(24,2)=276组比较"
+    },
+    {
+      "id": "scene_009",
+      "startTime": 128900,
+      "duration": 16100,
+      "segments": [
+        {
+          "text": "配对机会越多，",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "碰撞概率就越快累积。",
+          "relativeStart": 2700,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "所以23个人时，",
+          "relativeStart": 5400,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "概率已经超过一半。",
+          "relativeStart": 8100,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "60个人时，",
+          "relativeStart": 10800,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "概率超过99%。",
+          "relativeStart": 13500,
+          "relativeDuration": 2600
+        }
+      ],
+      "visualHint": "图片元素包含概率增长曲线，标出23人超过50%、60人超过99%的节点"
+    },
+    {
+      "id": "scene_010",
+      "startTime": 145000,
+      "duration": 10800,
+      "segments": [
+        {
+          "text": "生日悖论不是真悖论。",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "它只是提醒我们，",
+          "relativeStart": 2700,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "概率问题不能只盯着单个人。",
+          "relativeStart": 5400,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "要看所有对象之间的关系数量。",
+          "relativeStart": 8100,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "图片元素包含生日悖论标题、一个被划掉的悖论标签，以及关系网络图"
+    },
+    {
+      "id": "scene_011",
+      "startTime": 155800,
+      "duration": 13500,
+      "segments": [
+        {
+          "text": "同样的思路，",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "也会出现在哈希碰撞、",
+          "relativeStart": 2700,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "抽样编号和抽奖号码重复里。",
+          "relativeStart": 5400,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "只要在有限空间里不断抽样，",
+          "relativeStart": 8100,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "碰撞就会比直觉更早发生。",
+          "relativeStart": 10800,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "图片元素包含有限空间抽样盒子、哈希碰撞、抽奖号码重复和碰撞提前发生的箭头"
+    }
+  ]
+}

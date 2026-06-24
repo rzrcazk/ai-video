@@ -1,0 +1,52 @@
+{
+  "createdAt": "2026-06-22 22:01:37",
+  "overallStatus": "pass",
+  "items": [
+    {
+      "status": "success",
+      "path": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/douyin/image/scene_019_jimeng.png",
+      "provider": "jimeng",
+      "model": "jimeng-5.0",
+      "prompt": "Minimal hand-drawn educational whiteboard illustration, off-white paper background(#F6F1E3), dark gray sketch lines, orange as the only accent color(#CD6441), lots of negative space, Notion-like doodle aesthetic, faceless round-headed human figure, clean editorial composition, conceptual rather than literal, simple background. Use concise teaching-board text only when it helps comprehension: short Chinese labels, numbers, variables, arrows, axes, equations, and simple math or physics notation are allowed and should be large, legible, and spatially separated. Prefer diagrams, formulas, and labeled steps over decorative scenes. The overall mood is restrained, lucid, and emotionally calm. Keep the whole series visually consistent. Absolutely avoid: long paragraphs, tiny unreadable text, garbled text, random letters, decorative typography, logos, watermarks, brand names, photorealism, 3D render, painterly texture, high saturation, complex scene, photographic detail, gore, blood, weapons, sexual content, political symbols, religious symbols, 真实人物照片, 品牌商标, 英文大段文字. 目标平台与画幅：抖音 3:4，比例 3:4。\n构图要求：竖向 3:4 白板构图，主体内容铺满画面高度的 75% 到 90%，不要做横屏画面居中留白。\n安全区要求：关键公式、数字、人物和箭头放在中心 80% 安全区内，上下可有呼吸空间但不能形成大面积空白。\n严禁生成横屏白板后放进竖向画布，严禁上下大面积空白，严禁 letterbox/pillarbox 构图。\n视觉元素建议：\n\"竖向白板左侧写一个名字标签，右侧画一个抽象的全知符号（圆环内嵌圆心），符号下方画若干均匀分布的小圆点，圆点之间用细虚线连接，象征系统性的连接。简化抽象表达，不要写任何英文字符，避免出现眼睛、人脸或任何可能被内容审核拦截的元素。\" ",
+      "sceneId": "scene_019",
+      "ratio": "3:4",
+      "review": {
+        "status": "pass",
+        "reasons": [],
+        "checks": [
+          {
+            "width": 1728,
+            "height": 2304,
+            "variance": 323.531819442908,
+            "colorSpan": 255.0
+          },
+          {
+            "expectedRatio": "3:4",
+            "actualRatio": 0.75,
+            "ratioDelta": 0.0
+          },
+          {
+            "semanticCheck": "not_vision_verified",
+            "semanticReviewMode": "note",
+            "sampleTerms": [
+              "Minimal",
+              "hand-drawn",
+              "educational",
+              "whiteboard",
+              "illustration",
+              "off-white",
+              "paper",
+              "background",
+              "F6F1E3",
+              "dark",
+              "gray",
+              "sketch"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "reviewJson": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/douyin/image/image-review.json",
+  "reviewHtml": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/douyin/image/review/index.html"
+}

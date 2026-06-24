@@ -1,0 +1,72 @@
+title: 组合数学的体验
+description: 基于漫士组合数学教学视频的原创白板讲解
+route: whiteboard
+status: in_progress
+
+reference:
+  video: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/reference/参考视频.mp4
+  subtitle: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/reference/原字幕.srt
+  duration: 24:52
+  type: 教学/科普
+
+production:
+  route: whiteboard
+  platform: xiaohongshu
+  aspect_ratio: 9:16
+  target_duration: 8:22
+  image_mode: teaching-board
+  
+  rewrite:
+    status: completed
+    rewrite_md: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/rewrite/rewrite.md
+    rewrite_srt: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/rewrite/rewrite.srt
+    structure_comparison: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/rewrite/structure-comparison.md
+    originality_checklist: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/rewrite/originality_checklist.md
+    
+  storyboard:
+    status: completed
+    storyboard_json: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/routes/whiteboard/storyboard/storyboard.json
+    scene_count: 17
+    total_duration: 501600
+    
+  images:
+    status: completed
+    image_dir: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/routes/whiteboard/image
+    image_review: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/routes/whiteboard/image/image-review.json
+    overall_status: pass
+    
+  video:
+    status: completed
+    video_dir: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/routes/whiteboard/video
+    video_segments: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/routes/whiteboard/video/video_segments.json
+    merged_video: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/routes/whiteboard/video/whiteboard_20260624_003657.mp4
+    total_segments: 17
+    size_mb: 175.4
+    merge_mode: ffmpeg-concat-copy
+    has_audio: false
+    
+  tts:
+    status: skipped
+    reason: 未启用 TTS 配音（enableTts 默认为 true，但未执行步骤 7.5）
+    
+  review:
+    status: pending
+    
+  delivery:
+    status: pending
+
+outputs:
+  platforms:
+    xiaohongshu:
+      status: generated
+      video: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/routes/whiteboard/video/whiteboard_20260624_003657.mp4
+      subtitle: /Volumes/juanshen/github/ai-video/episodes/ep_20260624_组合数学的体验/rewrite/rewrite.srt
+      aspect_ratio: 9:16
+      duration: 501.6
+      has_audio: false
+    douyin:
+      status: pending
+      reason: 仅生成了小红书版本（9:16），抖音版本（3:4）需要重新生成
+    bilibili:
+      status: pending
+      reason: 仅生成了小红书版本（9:16），B站版本（16:9）需要重新生成

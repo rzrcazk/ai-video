@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "remotion-best-practices": {
+      "source": "YangAgent/remotion-video-skill",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-best-practices/SKILL.md",
+      "computedHash": "2f673b7710813ac07c71c0a54657f740078aec6585f15edf351494499e1f9ac3"
+    },
+    "srt-remotion-video": {
+      "source": "YangAgent/remotion-video-skill",
+      "sourceType": "github",
+      "skillPath": "skills/srt-remotion-video/SKILL.md",
+      "computedHash": "47b475a41998da0aee742db22e07de81a8a476520d8038a55ca9ec28be9ccbbc"
+    },
+    "whiteboard-animation": {
+      "source": "YangAgent/whiteboard-animation-skill",
+      "sourceType": "github",
+      "skillPath": "skills/whiteboard-animation/SKILL.md",
+      "computedHash": "520f89e1762755b6964e2ac493417a220215d288e9255398cb7e65a09fbaa30c"
+    },
+    "whiteboard-video-workflow": {
+      "source": "YangAgent/whiteboard-animation-skill",
+      "sourceType": "github",
+      "skillPath": "skills/whiteboard-video-workflow/SKILL.md",
+      "computedHash": "c56c1a473e0661645d46b9a15130d11a3f79d357e944831bb3cac70a8b3552f3"
+    }
+  }
+}

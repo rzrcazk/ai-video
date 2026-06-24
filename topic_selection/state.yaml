@@ -1,0 +1,1172 @@
+version: 1
+updated_at: '2026-06-20 07:00:54'
+strategy: 爆款优先
+materials:
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-20/概率与统计/同一个事件竟有三个概率？非也，它其实有无穷多个概率.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-20/概率与统计/同一个事件竟有三个概率？非也，它其实有无穷多个概率.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-20/概率与统计/同一个事件竟有三个概率？非也，它其实有无穷多个概率.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-20/概率与统计/同一个事件竟有三个概率？非也，它其实有无穷多个概率.字幕.ai-zh.srt
+    planned_date: '2026-06-20'
+    title: 同一个事件竟有三个概率？非也，它其实有无穷多个概率
+    category: 科普类
+    score: 85
+    level: A
+    status: approved_for_production
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 18
+      whiteboard_fit: 20
+      platform_fit: 15
+      freshness: 10
+      production_cost: 7
+      penalty: 10
+    signals:
+      popular_concepts:
+      - 概率
+      - 贝叶斯
+      hook_keywords:
+      - 本质
+      - 悖论
+      whiteboard_keywords:
+      - 本质
+      - 哲学
+      - 思维
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 拓扑
+        weak_whiteboard: []
+    reasons:
+    - 传播潜力强，适合进入任务1生产
+    - '深数学/推导倾向: 拓扑'
+    - '大众熟悉概念加分: 概率, 贝叶斯'
+    - '传播钩子: 本质, 悖论'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-21/概率的本质是什么？频率派 vs 贝叶斯派视角：两种应对不确定性的哲学.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-21/概率的本质是什么？频率派 vs 贝叶斯派视角：两种应对不确定性的哲学.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-21/概率的本质是什么？频率派
+      vs 贝叶斯派视角：两种应对不确定性的哲学.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-21/概率的本质是什么？频率派
+      vs 贝叶斯派视角：两种应对不确定性的哲学.字幕.ai-zh.srt
+    planned_date: '2026-06-21'
+    title: 概率的本质是什么？频率派 vs 贝叶斯派视角：两种应对不确定性的哲学
+    category: 科普类
+    score: 87
+    level: A
+    status: approved_for_production
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 20
+      whiteboard_fit: 20
+      platform_fit: 15
+      freshness: 10
+      production_cost: 7
+      penalty: 10
+    signals:
+      popular_concepts:
+      - 概率
+      - 贝叶斯
+      hook_keywords:
+      - 本质
+      - 真相
+      whiteboard_keywords:
+      - 本质
+      - 视角
+      - 拆解
+      - 哲学
+      - 思维
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 证明
+        weak_whiteboard: []
+    reasons:
+    - 传播潜力强，适合进入任务1生产
+    - '深数学/推导倾向: 证明'
+    - '大众熟悉概念加分: 概率, 贝叶斯'
+    - '传播钩子: 本质, 真相'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-22/如何科学防忽悠：用统计学思维拆解4种日常生活中的谬误.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-22/如何科学防忽悠：用统计学思维拆解4种日常生活中的谬误.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-22/如何科学防忽悠：用统计学思维拆解4种日常生活中的谬误.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-22/如何科学防忽悠：用统计学思维拆解4种日常生活中的谬误.字幕.ai-zh.srt
+    planned_date: '2026-06-22'
+    title: 如何科学防忽悠：用统计学思维拆解4种日常生活中的谬误
+    category: 科普类
+    score: 98
+    level: A
+    status: approved_for_production
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 18
+      whiteboard_fit: 20
+      platform_fit: 15
+      freshness: 10
+      production_cost: 10
+      penalty: 0
+    signals:
+      popular_concepts:
+      - 幸存者偏差
+      - 概率
+      hook_keywords:
+      - 本质
+      - 真相
+      - 背后
+      - 防忽悠
+      whiteboard_keywords:
+      - 本质
+      - 拆解
+      - 哲学
+      - 思维
+      hard_keywords:
+        exam: []
+        deep_math: []
+        weak_whiteboard: []
+    reasons:
+    - 传播潜力强，适合进入任务1生产
+    - '大众熟悉概念加分: 幸存者偏差, 概率'
+    - '传播钩子: 本质, 真相, 背后, 防忽悠'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-23/【揭秘】刘谦春晚魔术背后是什么数学原理？.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-23/【揭秘】刘谦春晚魔术背后是什么数学原理？.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-23/【揭秘】刘谦春晚魔术背后是什么数学原理？.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-23/【揭秘】刘谦春晚魔术背后是什么数学原理？.字幕.ai-zh.srt
+    planned_date: '2026-06-23'
+    title: 【揭秘】刘谦春晚魔术背后是什么数学原理？
+    category: 科普类
+    score: 76
+    level: B
+    status: candidate
+    hard_reject: false
+    score_breakdown:
+      hook: 24
+      familiarity: 6
+      whiteboard_fit: 11
+      platform_fit: 15
+      freshness: 10
+      production_cost: 10
+      penalty: 0
+    signals:
+      popular_concepts: []
+      hook_keywords:
+      - 为什么
+      - 秘密
+      - 背后
+      whiteboard_keywords:
+      - 原理
+      hard_keywords:
+        exam: []
+        deep_math: []
+        weak_whiteboard: []
+    reasons:
+    - 可做但不自动生产，建议作为候补或人工复核
+    - '传播钩子: 为什么, 秘密, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-24/【漫士】把组合数学学明白是一种什么体验？.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-24/【漫士】把组合数学学明白是一种什么体验？.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-24/【漫士】把组合数学学明白是一种什么体验？.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-24/【漫士】把组合数学学明白是一种什么体验？.字幕.ai-zh.srt
+    planned_date: '2026-06-24'
+    title: 【漫士】把组合数学学明白是一种什么体验？
+    category: 科普类
+    score: 64
+    level: C
+    status: rejected
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 18
+      whiteboard_fit: 20
+      platform_fit: 15
+      freshness: 10
+      production_cost: 7
+      penalty: 10
+    signals:
+      popular_concepts:
+      - 斐波那契
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 背后
+      whiteboard_keywords:
+      - 原理
+      - 本质
+      - 视角
+      - 流程
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 组合数学
+        - 证明
+        weak_whiteboard: []
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - '深数学/推导倾向: 组合数学, 证明'
+    - '大众熟悉概念加分: 斐波那契'
+    - '传播钩子: 为什么, 本质, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-25/【漫士】当心！这些人类未解难题看起来都很简单.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-25/【漫士】当心！这些人类未解难题看起来都很简单.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-25/【漫士】当心！这些人类未解难题看起来都很简单.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-25/【漫士】当心！这些人类未解难题看起来都很简单.字幕.ai-zh.srt
+    planned_date: '2026-06-25'
+    title: 【漫士】当心！这些人类未解难题看起来都很简单
+    category: 科普类
+    score: 51
+    level: C
+    status: archived_rejected
+    hard_reject: true
+    score_breakdown:
+      hook: 20
+      familiarity: 6
+      whiteboard_fit: 14
+      platform_fit: 15
+      freshness: 10
+      production_cost: 4
+      penalty: 18
+    signals:
+      popular_concepts: []
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 背后
+      whiteboard_keywords:
+      - 本质
+      - 哲学
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 数论
+        - 证明
+        weak_whiteboard: []
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - 命中硬淘汰词且不属于大众熟悉概念
+    - '深数学/推导倾向: 数论, 证明'
+    - '传播钩子: 为什么, 本质, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: true
+    archive_moves:
+    - from: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-25/【漫士】当心！这些人类未解难题看起来都很简单.mp4
+      to: /Volumes/juanshen/github/ai-video/raw_inputs/_rejected/2026-06-25/too-deep/【漫士】当心！这些人类未解难题看起来都很简单/【漫士】当心！这些人类未解难题看起来都很简单.mp4
+    - from: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-25/【漫士】当心！这些人类未解难题看起来都很简单.字幕.ai-zh.srt
+      to: /Volumes/juanshen/github/ai-video/raw_inputs/_rejected/2026-06-25/too-deep/【漫士】当心！这些人类未解难题看起来都很简单/【漫士】当心！这些人类未解难题看起来都很简单.字幕.ai-zh.srt
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-26/【漫士】倒反天罡！用物理法解数学题，还更快？.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-26/【漫士】倒反天罡！用物理法解数学题，还更快？.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-26/【漫士】倒反天罡！用物理法解数学题，还更快？.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-26/【漫士】倒反天罡！用物理法解数学题，还更快？.字幕.ai-zh.srt
+    planned_date: '2026-06-26'
+    title: 【漫士】倒反天罡！用物理法解数学题，还更快？
+    category: 科普类
+    score: 24
+    level: C
+    status: archived_rejected
+    hard_reject: true
+    score_breakdown:
+      hook: 20
+      familiarity: 6
+      whiteboard_fit: 17
+      platform_fit: 15
+      freshness: 10
+      production_cost: 2
+      penalty: 46
+    signals:
+      popular_concepts: []
+      hook_keywords:
+      - 为什么
+      - 背后
+      whiteboard_keywords:
+      - 原理
+      - 视角
+      - 思维
+      hard_keywords:
+        exam:
+        - 竞赛
+        deep_math:
+        - 偏微分
+        - 证明
+        - 推导
+        weak_whiteboard:
+        - 手算
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - 命中硬淘汰词且不属于大众熟悉概念
+    - '考试/解题倾向: 竞赛'
+    - '深数学/推导倾向: 偏微分, 证明, 推导'
+    - '传播钩子: 为什么, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: true
+    archive_moves:
+    - from: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-26/【漫士】倒反天罡！用物理法解数学题，还更快？.mp4
+      to: /Volumes/juanshen/github/ai-video/raw_inputs/_rejected/2026-06-26/exam-or-problem-solving/【漫士】倒反天罡！用物理法解数学题，还更快？/【漫士】倒反天罡！用物理法解数学题，还更快？.mp4
+    - from: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-26/【漫士】倒反天罡！用物理法解数学题，还更快？.字幕.ai-zh.srt
+      to: /Volumes/juanshen/github/ai-video/raw_inputs/_rejected/2026-06-26/exam-or-problem-solving/【漫士】倒反天罡！用物理法解数学题，还更快？/【漫士】倒反天罡！用物理法解数学题，还更快？.字幕.ai-zh.srt
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-27/【漫士】动听的音乐背后，藏着怎样的数学密码？.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-27/【漫士】动听的音乐背后，藏着怎样的数学密码？.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-27/【漫士】动听的音乐背后，藏着怎样的数学密码？.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-27/【漫士】动听的音乐背后，藏着怎样的数学密码？.字幕.ai-zh.srt
+    planned_date: '2026-06-27'
+    title: 【漫士】动听的音乐背后，藏着怎样的数学密码？
+    category: 科普类
+    score: 79
+    level: B
+    status: candidate
+    hard_reject: false
+    score_breakdown:
+      hook: 24
+      familiarity: 6
+      whiteboard_fit: 14
+      platform_fit: 15
+      freshness: 10
+      production_cost: 10
+      penalty: 0
+    signals:
+      popular_concepts: []
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 背后
+      whiteboard_keywords:
+      - 原理
+      - 本质
+      hard_keywords:
+        exam: []
+        deep_math: []
+        weak_whiteboard: []
+    reasons:
+    - 可做但不自动生产，建议作为候补或人工复核
+    - '传播钩子: 为什么, 本质, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-28/分而治之：编程算法背后的哲学智慧.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-28/分而治之：编程算法背后的哲学智慧.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-28/分而治之：编程算法背后的哲学智慧.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-28/分而治之：编程算法背后的哲学智慧.字幕.ai-zh.srt
+    planned_date: '2026-06-28'
+    title: 分而治之：编程算法背后的哲学智慧
+    category: AI相关
+    score: 80
+    level: A
+    status: approved_for_production
+    hard_reject: false
+    score_breakdown:
+      hook: 21
+      familiarity: 10
+      whiteboard_fit: 14
+      platform_fit: 15
+      freshness: 10
+      production_cost: 10
+      penalty: 0
+    signals:
+      popular_concepts: []
+      hook_keywords:
+      - 为什么
+      - 背后
+      whiteboard_keywords:
+      - 哲学
+      - 流程
+      hard_keywords:
+        exam: []
+        deep_math: []
+        weak_whiteboard: []
+    reasons:
+    - 传播潜力强，适合进入任务1生产
+    - '传播钩子: 为什么, 背后'
+    target_platforms:
+    - xiaohongshu
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-29/【漫士】游戏背后的数学：如何在游戏中必胜？.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-29/【漫士】游戏背后的数学：如何在游戏中必胜？.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-29/【漫士】游戏背后的数学：如何在游戏中必胜？.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-29/【漫士】游戏背后的数学：如何在游戏中必胜？.字幕.ai-zh.srt
+    planned_date: '2026-06-29'
+    title: 【漫士】游戏背后的数学：如何在游戏中必胜？
+    category: 科普类
+    score: 56
+    level: C
+    status: archived_rejected
+    hard_reject: true
+    score_breakdown:
+      hook: 25
+      familiarity: 6
+      whiteboard_fit: 14
+      platform_fit: 15
+      freshness: 10
+      production_cost: 4
+      penalty: 18
+    signals:
+      popular_concepts: []
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 真相
+      - 背后
+      whiteboard_keywords:
+      - 本质
+      - 拆解
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 证明
+        - 推导
+        weak_whiteboard: []
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - 命中硬淘汰词且不属于大众熟悉概念
+    - '深数学/推导倾向: 证明, 推导'
+    - '传播钩子: 为什么, 本质, 真相, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: true
+    archive_moves:
+    - from: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-29/【漫士】游戏背后的数学：如何在游戏中必胜？.mp4
+      to: /Volumes/juanshen/github/ai-video/raw_inputs/_rejected/2026-06-29/too-deep/【漫士】游戏背后的数学：如何在游戏中必胜？/【漫士】游戏背后的数学：如何在游戏中必胜？.mp4
+    - from: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-29/【漫士】游戏背后的数学：如何在游戏中必胜？.字幕.ai-zh.srt
+      to: /Volumes/juanshen/github/ai-video/raw_inputs/_rejected/2026-06-29/too-deep/【漫士】游戏背后的数学：如何在游戏中必胜？/【漫士】游戏背后的数学：如何在游戏中必胜？.字幕.ai-zh.srt
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-30/站在树林前，就能一眼看透有理数的奥秘？.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-30/站在树林前，就能一眼看透有理数的奥秘？.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-30/站在树林前，就能一眼看透有理数的奥秘？.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-30/站在树林前，就能一眼看透有理数的奥秘？.字幕.ai-zh.srt
+    planned_date: '2026-06-30'
+    title: 站在树林前，就能一眼看透有理数的奥秘？
+    category: 科普类
+    score: 45
+    level: C
+    status: archived_rejected
+    hard_reject: true
+    score_breakdown:
+      hook: 20
+      familiarity: 6
+      whiteboard_fit: 8
+      platform_fit: 15
+      freshness: 10
+      production_cost: 4
+      penalty: 18
+    signals:
+      popular_concepts: []
+      hook_keywords:
+      - 为什么
+      - 看透
+      whiteboard_keywords: []
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 推导
+        weak_whiteboard: []
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - 命中硬淘汰词且不属于大众熟悉概念
+    - '深数学/推导倾向: 推导'
+    - '传播钩子: 为什么, 看透'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: true
+    archive_moves:
+    - from: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-30/站在树林前，就能一眼看透有理数的奥秘？.mp4
+      to: /Volumes/juanshen/github/ai-video/raw_inputs/_rejected/2026-06-30/too-deep/站在树林前，就能一眼看透有理数的奥秘？/站在树林前，就能一眼看透有理数的奥秘？.mp4
+    - from: /Volumes/juanshen/github/ai-video/raw_inputs/2026-06-30/站在树林前，就能一眼看透有理数的奥秘？.字幕.ai-zh.srt
+      to: /Volumes/juanshen/github/ai-video/raw_inputs/_rejected/2026-06-30/too-deep/站在树林前，就能一眼看透有理数的奥秘？/站在树林前，就能一眼看透有理数的奥秘？.字幕.ai-zh.srt
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-01/【漫士】闰的哲学：连分数与黄金分割的真正密码.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-01/【漫士】闰的哲学：连分数与黄金分割的真正密码.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-01/【漫士】闰的哲学：连分数与黄金分割的真正密码.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-01/【漫士】闰的哲学：连分数与黄金分割的真正密码.字幕.ai-zh.srt
+    planned_date: '2026-07-01'
+    title: 【漫士】闰的哲学：连分数与黄金分割的真正密码
+    category: 科普类
+    score: 84
+    level: A
+    status: approved_for_production
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 18
+      whiteboard_fit: 19
+      platform_fit: 15
+      freshness: 10
+      production_cost: 7
+      penalty: 10
+    signals:
+      popular_concepts:
+      - 概率
+      - 黄金分割
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 背后
+      whiteboard_keywords:
+      - 本质
+      - 哲学
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 推导
+        weak_whiteboard: []
+    reasons:
+    - 传播潜力强，适合进入任务1生产
+    - '深数学/推导倾向: 推导'
+    - '大众熟悉概念加分: 概率, 黄金分割'
+    - '传播钩子: 为什么, 本质, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-02/【漫士】一个数学脑筋急转弯的诅咒，造就了有性生殖.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-02/【漫士】一个数学脑筋急转弯的诅咒，造就了有性生殖.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-02/【漫士】一个数学脑筋急转弯的诅咒，造就了有性生殖.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-02/【漫士】一个数学脑筋急转弯的诅咒，造就了有性生殖.字幕.ai-zh.srt
+    planned_date: '2026-07-02'
+    title: 【漫士】一个数学脑筋急转弯的诅咒，造就了有性生殖
+    category: 科普类
+    score: 84
+    level: A
+    status: approved_for_production
+    hard_reject: false
+    score_breakdown:
+      hook: 18
+      familiarity: 18
+      whiteboard_fit: 13
+      platform_fit: 15
+      freshness: 10
+      production_cost: 10
+      penalty: 0
+    signals:
+      popular_concepts:
+      - 概率
+      hook_keywords:
+      - 为什么
+      whiteboard_keywords: []
+      hard_keywords:
+        exam: []
+        deep_math: []
+        weak_whiteboard: []
+    reasons:
+    - 传播潜力强，适合进入任务1生产
+    - '大众熟悉概念加分: 概率'
+    - '传播钩子: 为什么'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-03/【漫士】怎么把疯狂的想法变成严谨的数学.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-03/【漫士】怎么把疯狂的想法变成严谨的数学.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-03/【漫士】怎么把疯狂的想法变成严谨的数学.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-03/【漫士】怎么把疯狂的想法变成严谨的数学.字幕.ai-zh.srt
+    planned_date: '2026-07-03'
+    title: 【漫士】怎么把疯狂的想法变成严谨的数学
+    category: 科普类
+    score: 64
+    level: C
+    status: rejected
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 18
+      whiteboard_fit: 19
+      platform_fit: 15
+      freshness: 10
+      production_cost: 7
+      penalty: 10
+    signals:
+      popular_concepts:
+      - 虚数
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 秘密
+      whiteboard_keywords:
+      - 本质
+      - 视角
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 数论
+        - 证明
+        weak_whiteboard: []
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - '深数学/推导倾向: 数论, 证明'
+    - '大众熟悉概念加分: 虚数'
+    - '传播钩子: 为什么, 本质, 秘密'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-04/【漫士科普】不是，这帮数学大佬都是怎么注意到的？.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-04/【漫士科普】不是，这帮数学大佬都是怎么注意到的？.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-04/【漫士科普】不是，这帮数学大佬都是怎么注意到的？.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-04/【漫士科普】不是，这帮数学大佬都是怎么注意到的？.字幕.ai-zh.srt
+    planned_date: '2026-07-04'
+    title: 【漫士科普】不是，这帮数学大佬都是怎么注意到的？
+    category: 科普类
+    score: 45
+    level: C
+    status: rejected
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 18
+      whiteboard_fit: 20
+      platform_fit: 15
+      freshness: 10
+      production_cost: 2
+      penalty: 32
+    signals:
+      popular_concepts:
+      - 概率
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 秘密
+      - 背后
+      whiteboard_keywords:
+      - 本质
+      - 拆解
+      - 思维
+      hard_keywords:
+        exam:
+        - 竞赛
+        deep_math:
+        - 证明
+        - 推导
+        weak_whiteboard: []
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - '考试/解题倾向: 竞赛'
+    - '深数学/推导倾向: 证明, 推导'
+    - '大众熟悉概念加分: 概率'
+    - '传播钩子: 为什么, 本质, 秘密, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-05/【漫士科普】如何最简单且本质地理解欧拉公式？.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-05/【漫士科普】如何最简单且本质地理解欧拉公式？.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-05/【漫士科普】如何最简单且本质地理解欧拉公式？.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-05/【漫士科普】如何最简单且本质地理解欧拉公式？.字幕.ai-zh.srt
+    planned_date: '2026-07-05'
+    title: 【漫士科普】如何最简单且本质地理解欧拉公式？
+    category: 科普类
+    score: 86
+    level: A
+    status: approved_for_production
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 20
+      whiteboard_fit: 19
+      platform_fit: 15
+      freshness: 10
+      production_cost: 7
+      penalty: 10
+    signals:
+      popular_concepts:
+      - 欧拉公式
+      - 虚数
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 背后
+      whiteboard_keywords:
+      - 原理
+      - 本质
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 证明
+        - 推导
+        weak_whiteboard: []
+    reasons:
+    - 传播潜力强，适合进入任务1生产
+    - '深数学/推导倾向: 证明, 推导'
+    - '大众熟悉概念加分: 欧拉公式, 虚数'
+    - '传播钩子: 为什么, 本质, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-06/【漫士科普】为什么1_89的小数部分藏着斐波那契数列？.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-06/【漫士科普】为什么1_89的小数部分藏着斐波那契数列？.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-06/【漫士科普】为什么1_89的小数部分藏着斐波那契数列？.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-06/【漫士科普】为什么1_89的小数部分藏着斐波那契数列？.字幕.ai-zh.srt
+    planned_date: '2026-07-06'
+    title: 【漫士科普】为什么1_89的小数部分藏着斐波那契数列？
+    category: 科普类
+    score: 87
+    level: A
+    status: approved_for_production
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 20
+      whiteboard_fit: 20
+      platform_fit: 15
+      freshness: 10
+      production_cost: 7
+      penalty: 10
+    signals:
+      popular_concepts:
+      - 斐波那契
+      - 黄金分割
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 背后
+      whiteboard_keywords:
+      - 原理
+      - 本质
+      - 思维
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 证明
+        weak_whiteboard: []
+    reasons:
+    - 传播潜力强，适合进入任务1生产
+    - '深数学/推导倾向: 证明'
+    - '大众熟悉概念加分: 斐波那契, 黄金分割'
+    - '传播钩子: 为什么, 本质, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-07/【漫士科普】为什么数学不允许除以0，却定义了根号-1？.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-07/【漫士科普】为什么数学不允许除以0，却定义了根号-1？.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-07/【漫士科普】为什么数学不允许除以0，却定义了根号-1？.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-07/【漫士科普】为什么数学不允许除以0，却定义了根号-1？.字幕.ai-zh.srt
+    planned_date: '2026-07-07'
+    title: 【漫士科普】为什么数学不允许除以0，却定义了根号-1？
+    category: 科普类
+    score: 83
+    level: A
+    status: approved_for_production
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 20
+      whiteboard_fit: 16
+      platform_fit: 15
+      freshness: 10
+      production_cost: 7
+      penalty: 10
+    signals:
+      popular_concepts:
+      - 欧拉公式
+      - 根号-1
+      - 虚数
+      hook_keywords:
+      - 为什么
+      - 背后
+      whiteboard_keywords:
+      - 原理
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 证明
+        weak_whiteboard: []
+    reasons:
+    - 传播潜力强，适合进入任务1生产
+    - '深数学/推导倾向: 证明'
+    - '大众熟悉概念加分: 欧拉公式, 根号-1, 虚数'
+    - '传播钩子: 为什么, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-08/【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-08/【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-08/【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-08/【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘.字幕.ai-zh.srt
+    planned_date: '2026-07-08'
+    title: 【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘
+    category: 科普类
+    score: 28
+    level: C
+    status: archived_rejected
+    hard_reject: true
+    score_breakdown:
+      hook: 24
+      familiarity: 6
+      whiteboard_fit: 11
+      platform_fit: 15
+      freshness: 10
+      production_cost: 2
+      penalty: 40
+    signals:
+      popular_concepts: []
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 秘密
+      - 背后
+      whiteboard_keywords:
+      - 本质
+      hard_keywords:
+        exam:
+        - 竞赛
+        deep_math:
+        - 数论
+        - 证明
+        weak_whiteboard: []
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - 命中硬淘汰词且不属于大众熟悉概念
+    - '考试/解题倾向: 竞赛'
+    - '深数学/推导倾向: 数论, 证明'
+    - '传播钩子: 为什么, 本质, 秘密, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: true
+    archive_moves:
+    - from: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-08/【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘.mp4
+      to: /Volumes/juanshen/github/ai-video/raw_inputs/_rejected/2026-07-08/exam-or-problem-solving/【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘/【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘.mp4
+    - from: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-08/【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘.字幕.ai-zh.srt
+      to: /Volumes/juanshen/github/ai-video/raw_inputs/_rejected/2026-07-08/exam-or-problem-solving/【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘/【漫士科普】杨辉三角中隐藏的分形：自相似分形的奥秘.字幕.ai-zh.srt
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-09/【漫士科普】这是最大的质数，不服来战.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-09/【漫士科普】这是最大的质数，不服来战.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-09/【漫士科普】这是最大的质数，不服来战.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-09/【漫士科普】这是最大的质数，不服来战.字幕.ai-zh.srt
+    planned_date: '2026-07-09'
+    title: 【漫士科普】这是最大的质数，不服来战
+    category: 科普类
+    score: 43
+    level: C
+    status: archived_rejected
+    hard_reject: true
+    score_breakdown:
+      hook: 12
+      familiarity: 6
+      whiteboard_fit: 14
+      platform_fit: 15
+      freshness: 10
+      production_cost: 4
+      penalty: 18
+    signals:
+      popular_concepts: []
+      hook_keywords:
+      - 为什么
+      whiteboard_keywords:
+      - 原理
+      - 流程
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 证明
+        weak_whiteboard: []
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - 命中硬淘汰词且不属于大众熟悉概念
+    - '深数学/推导倾向: 证明'
+    - '传播钩子: 为什么'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: true
+    archive_moves:
+    - from: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-09/【漫士科普】这是最大的质数，不服来战.mp4
+      to: /Volumes/juanshen/github/ai-video/raw_inputs/_rejected/2026-07-09/too-deep/【漫士科普】这是最大的质数，不服来战/【漫士科普】这是最大的质数，不服来战.mp4
+    - from: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-09/【漫士科普】这是最大的质数，不服来战.字幕.ai-zh.srt
+      to: /Volumes/juanshen/github/ai-video/raw_inputs/_rejected/2026-07-09/too-deep/【漫士科普】这是最大的质数，不服来战/【漫士科普】这是最大的质数，不服来战.字幕.ai-zh.srt
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-10/解密相变：水结冰的背后，藏着量变引起质变的秘密.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-10/解密相变：水结冰的背后，藏着量变引起质变的秘密.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-10/解密相变：水结冰的背后，藏着量变引起质变的秘密.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-10/解密相变：水结冰的背后，藏着量变引起质变的秘密.字幕.ai-zh.srt
+    planned_date: '2026-07-10'
+    title: 解密相变：水结冰的背后，藏着量变引起质变的秘密
+    category: 科普类
+    score: 98
+    level: A
+    status: approved_for_production
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 18
+      whiteboard_fit: 20
+      platform_fit: 15
+      freshness: 10
+      production_cost: 10
+      penalty: 0
+    signals:
+      popular_concepts:
+      - 概率
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 秘密
+      - 背后
+      whiteboard_keywords:
+      - 原理
+      - 本质
+      - 哲学
+      - 思维
+      hard_keywords:
+        exam: []
+        deep_math: []
+        weak_whiteboard: []
+    reasons:
+    - 传播潜力强，适合进入任务1生产
+    - '大众熟悉概念加分: 概率'
+    - '传播钩子: 为什么, 本质, 秘密, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-11/看完它，再也没有数论压轴题能难倒你.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-11/看完它，再也没有数论压轴题能难倒你.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-11/看完它，再也没有数论压轴题能难倒你.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-11/看完它，再也没有数论压轴题能难倒你.字幕.ai-zh.srt
+    planned_date: '2026-07-11'
+    title: 看完它，再也没有数论压轴题能难倒你
+    category: 科普类
+    score: 45
+    level: C
+    status: rejected
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 18
+      whiteboard_fit: 19
+      platform_fit: 15
+      freshness: 10
+      production_cost: 2
+      penalty: 38
+    signals:
+      popular_concepts:
+      - 概率
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 背后
+      whiteboard_keywords:
+      - 本质
+      - 拆解
+      hard_keywords:
+        exam:
+        - 压轴题
+        deep_math:
+        - 数论
+        - 证明
+        weak_whiteboard:
+        - 手算
+        - 计算题
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - '考试/解题倾向: 压轴题'
+    - '深数学/推导倾向: 数论, 证明'
+    - '大众熟悉概念加分: 概率'
+    - '传播钩子: 为什么, 本质, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-12/清华学长详解2024新高考数学压轴题，如何打开思维？.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-12/清华学长详解2024新高考数学压轴题，如何打开思维？.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-12/清华学长详解2024新高考数学压轴题，如何打开思维？.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-12/清华学长详解2024新高考数学压轴题，如何打开思维？.字幕.ai-zh.srt
+    planned_date: '2026-07-12'
+    title: 清华学长详解2024新高考数学压轴题，如何打开思维？
+    category: 科普类
+    score: 45
+    level: C
+    status: rejected
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 18
+      whiteboard_fit: 19
+      platform_fit: 15
+      freshness: 10
+      production_cost: 2
+      penalty: 38
+    signals:
+      popular_concepts:
+      - 概率
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 背后
+      whiteboard_keywords:
+      - 本质
+      - 思维
+      hard_keywords:
+        exam:
+        - 压轴题
+        - 高考
+        - 竞赛
+        - 解题
+        deep_math:
+        - 证明
+        weak_whiteboard:
+        - 手算
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - '考试/解题倾向: 压轴题, 高考, 竞赛, 解题'
+    - '深数学/推导倾向: 证明'
+    - '大众熟悉概念加分: 概率'
+    - '传播钩子: 为什么, 本质, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-13/全体自然数之和等于-1_12？真相远没有那么简单！.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-13/全体自然数之和等于-1_12？真相远没有那么简单！.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-13/全体自然数之和等于-1_12？真相远没有那么简单！.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-13/全体自然数之和等于-1_12？真相远没有那么简单！.字幕.ai-zh.srt
+    planned_date: '2026-07-13'
+    title: 全体自然数之和等于-1_12？真相远没有那么简单！
+    category: 科普类
+    score: 64
+    level: C
+    status: rejected
+    hard_reject: false
+    score_breakdown:
+      hook: 25
+      familiarity: 20
+      whiteboard_fit: 20
+      platform_fit: 15
+      freshness: 10
+      production_cost: 7
+      penalty: 10
+    signals:
+      popular_concepts:
+      - 概率
+      hook_keywords:
+      - 为什么
+      - 本质
+      - 真相
+      - 背后
+      whiteboard_keywords:
+      - 本质
+      - 视角
+      - 哲学
+      hard_keywords:
+        exam: []
+        deep_math:
+        - 证明
+        - 推导
+        weak_whiteboard: []
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - '深数学/推导倾向: 证明, 推导'
+    - '大众熟悉概念加分: 概率'
+    - '传播钩子: 为什么, 本质, 真相, 背后'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []
+  /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-14/手算根号g会发现什么惊人的巧合.mp4:
+    key: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-14/手算根号g会发现什么惊人的巧合.mp4
+    source_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-14/手算根号g会发现什么惊人的巧合.mp4
+    subtitle_path: /Volumes/juanshen/github/ai-video/raw_inputs/2026-07-14/手算根号g会发现什么惊人的巧合.字幕.ai-zh.srt
+    planned_date: '2026-07-14'
+    title: 手算根号g会发现什么惊人的巧合
+    category: 科普类
+    score: 45
+    level: C
+    status: rejected
+    hard_reject: false
+    score_breakdown:
+      hook: 22
+      familiarity: 18
+      whiteboard_fit: 20
+      platform_fit: 15
+      freshness: 10
+      production_cost: 4
+      penalty: 20
+    signals:
+      popular_concepts:
+      - 概率
+      hook_keywords:
+      - 为什么
+      - 本质
+      whiteboard_keywords:
+      - 原理
+      - 本质
+      - 视角
+      - 思维
+      hard_keywords:
+        exam:
+        - 竞赛
+        - 解题
+        deep_math: []
+        weak_whiteboard:
+        - 手算
+    reasons:
+    - 综合评分偏低，不适合第一批自动生产
+    - '考试/解题倾向: 竞赛, 解题'
+    - '大众熟悉概念加分: 概率'
+    - '传播钩子: 为什么, 本质'
+    target_platforms:
+    - douyin
+    - bilibili
+    updated_at: '2026-06-20 07:00:54'
+    archived: false
+    archive_moves: []

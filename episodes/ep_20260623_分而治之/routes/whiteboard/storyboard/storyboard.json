@@ -1,0 +1,1052 @@
+{
+  "totalDuration": 458800,
+  "timelineStart": 0,
+  "timelineEnd": 458800,
+  "sceneCount": 18,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 0,
+      "duration": 21200,
+      "segments": [
+        {
+          "text": "你有没有这样的经历？",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "面对一个杂乱无章的房间，",
+          "relativeStart": 2000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "不知道从哪儿开始收拾？",
+          "relativeStart": 4400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "东一件西一件，越整越乱。",
+          "relativeStart": 6800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "其实，有一种思维方式能帮你。",
+          "relativeStart": 9200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "它叫分治。",
+          "relativeStart": 11600,
+          "relativeDuration": 1800
+        },
+        {
+          "text": "分而治之。",
+          "relativeStart": 13400,
+          "relativeDuration": 1800
+        },
+        {
+          "text": "这个听起来很学术的名字，",
+          "relativeStart": 15200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "其实藏着一个超级实用的生活智慧。",
+          "relativeStart": 17600,
+          "relativeDuration": 3000
+        }
+      ],
+      "visualHint": "杂乱房间画面，散落的衣物和物品，问号图标，分治二字逐渐显现"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 21200,
+      "duration": 20400,
+      "segments": [
+        {
+          "text": "分治的核心思想很简单。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "面对一个大问题，",
+          "relativeStart": 2400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "先把它拆成几个小问题。",
+          "relativeStart": 4800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "分别解决这些小问题，",
+          "relativeStart": 7200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "最后把结果合起来。",
+          "relativeStart": 9600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "大问题就解决了。",
+          "relativeStart": 12000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "听起来像废话？",
+          "relativeStart": 15000,
+          "relativeDuration": 1800
+        },
+        {
+          "text": "别急，我们用一个真实场景来理解。",
+          "relativeStart": 16800,
+          "relativeDuration": 3000
+        }
+      ],
+      "visualHint": "大问题盒子拆开成三个小问题盒子，分别打勾后合并成大勾"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 41600,
+      "duration": 13800,
+      "segments": [
+        {
+          "text": "想象你是一个图书馆管理员。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "现在还书处堆了100本书，",
+          "relativeStart": 2400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "需要按照索书号放回书架。",
+          "relativeStart": 4800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "一本一本找位置，",
+          "relativeStart": 7200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "效率太低了。",
+          "relativeStart": 9600,
+          "relativeDuration": 1800
+        },
+        {
+          "text": "怎么办？",
+          "relativeStart": 11400,
+          "relativeDuration": 1800
+        }
+      ],
+      "visualHint": "图书馆管理员站在堆满书的还书处，困惑表情，100本书堆成小山"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 55400,
+      "duration": 17400,
+      "segments": [
+        {
+          "text": "聪明的管理员会这样做。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "先把这100本书分成几摞。",
+          "relativeStart": 2400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "比如，按学科分。",
+          "relativeStart": 4800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "文学类一堆，科技类一堆，",
+          "relativeStart": 7200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "历史类一堆，艺术类一堆。",
+          "relativeStart": 9600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "这样，每一堆只有二三十本，",
+          "relativeStart": 12000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "找位置就轻松多了。",
+          "relativeStart": 14400,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "100本书分成4摞：文学、科技、历史、艺术，每摞25本，箭头指向书架"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 72800,
+      "duration": 25800,
+      "segments": [
+        {
+          "text": "但这还不是最巧妙的。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "最巧妙的是接下来这一步。",
+          "relativeStart": 2400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "对于文学类这30本书，",
+          "relativeStart": 4800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "你可以继续分。",
+          "relativeStart": 7200,
+          "relativeDuration": 1800
+        },
+        {
+          "text": "按作者姓氏分。",
+          "relativeStart": 9000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "A到F一堆，G到L一堆，",
+          "relativeStart": 11400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "M到R一堆，S到Z一堆。",
+          "relativeStart": 13800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "每一堆又只有七八本了。",
+          "relativeStart": 16200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "再往下分，",
+          "relativeStart": 18600,
+          "relativeDuration": 1800
+        },
+        {
+          "text": "每一堆里找具体位置，",
+          "relativeStart": 20400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "是不是就简单多了？",
+          "relativeStart": 22800,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "文学类30本书继续分成4小堆：A-F、G-L、M-R、S-Z，每堆7-8本"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 98600,
+      "duration": 18600,
+      "segments": [
+        {
+          "text": "这就是分治的第一个秘密。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "层层分解，直到问题小到可以直接解决。",
+          "relativeStart": 2400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "就像拆快递包裹。",
+          "relativeStart": 5600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "一个大箱子里面套着小箱子，",
+          "relativeStart": 8000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "小箱子里面才是你要的东西。",
+          "relativeStart": 10400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "你不需要一次性处理整个大箱子，",
+          "relativeStart": 12800,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "只需要一层一层拆开就好。",
+          "relativeStart": 15600,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "快递包裹层层拆解：大箱→中箱→小箱→礼物，逐层打开"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 117200,
+      "duration": 37800,
+      "segments": [
+        {
+          "text": "现在，我们来看分治的第二个秘密。",
+          "relativeStart": 0,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "合并。",
+          "relativeStart": 2800,
+          "relativeDuration": 1800
+        },
+        {
+          "text": "假设你已经把文学类的书，",
+          "relativeStart": 5200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "按照索书号排好了。",
+          "relativeStart": 7600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "科技类的也排好了。",
+          "relativeStart": 10000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "历史类的也排好了。",
+          "relativeStart": 12400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "现在要放回书架。",
+          "relativeStart": 14800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "你不需要重新排序。",
+          "relativeStart": 17200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "只需要把这几摞书，",
+          "relativeStart": 19600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "按学科顺序放在一起就行。",
+          "relativeStart": 22000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "文学在左边，科技在右边，",
+          "relativeStart": 24400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "历史在后面，艺术在前面。",
+          "relativeStart": 26800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "合起来，整个书架就整齐了。",
+          "relativeStart": 29200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "这个\"分别处理，最后合并\"的思路，",
+          "relativeStart": 32200,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "就是分治算法的灵魂。",
+          "relativeStart": 34800,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "4摞排好序的书（文学、科技、历史、艺术）合并到书架，书架整齐排列"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 155000,
+      "duration": 28400,
+      "segments": [
+        {
+          "text": "让我们再用一个经典的智力题",
+          "relativeStart": 0,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "来感受分治的魅力。",
+          "relativeStart": 2600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "假设你有一个8×8的棋盘，",
+          "relativeStart": 5600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "总共64个格子。",
+          "relativeStart": 8000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "现在，你随便拿掉一个格子，",
+          "relativeStart": 10400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "比如右下角。",
+          "relativeStart": 12800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "剩下63个格子。",
+          "relativeStart": 15200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "你有一种特殊的骨牌，",
+          "relativeStart": 17600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "每张骨牌能覆盖两个相邻的格子。",
+          "relativeStart": 20000,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "问题是：你能不能用31张骨牌，",
+          "relativeStart": 22800,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "恰好覆盖剩下的63个格子？",
+          "relativeStart": 25400,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "8×8棋盘，右下角缺一格，31张骨牌，问号覆盖63格"
+    },
+    {
+      "id": "scene_009",
+      "startTime": 183400,
+      "duration": 17400,
+      "segments": [
+        {
+          "text": "乍一看，好像可以试试。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "但仔细想想，又觉得不对劲。",
+          "relativeStart": 2400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "63是奇数啊！",
+          "relativeStart": 4800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "每张骨牌覆盖2个格子，",
+          "relativeStart": 7200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "31张骨牌覆盖62个格子，",
+          "relativeStart": 9600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "还剩1个格子怎么办？",
+          "relativeStart": 12000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "所以，答案是：不可能。",
+          "relativeStart": 14400,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "数字63分解为31×2+1，骨牌无法覆盖，红叉标记"
+    },
+    {
+      "id": "scene_010",
+      "startTime": 200800,
+      "duration": 40600,
+      "segments": [
+        {
+          "text": "但是，如果我们换一种思考方式。",
+          "relativeStart": 0,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "用分治的眼光看这个问题。",
+          "relativeStart": 2600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "把8×8的棋盘分成4个4×4的小棋盘。",
+          "relativeStart": 5600,
+          "relativeDuration": 3600
+        },
+        {
+          "text": "其中一个4×4的小棋盘，",
+          "relativeStart": 9200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "恰好包含那个被拿掉的格子。",
+          "relativeStart": 11600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "另外三个4×4的小棋盘是完整的。",
+          "relativeStart": 14000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "现在，关键来了。",
+          "relativeStart": 17600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "在四个小棋盘的交汇处，",
+          "relativeStart": 20000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "放一张特殊的L型骨牌。",
+          "relativeStart": 22400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "这张L型骨牌能覆盖三个格子，",
+          "relativeStart": 24800,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "每个格子分别来自三个完整的小棋盘。",
+          "relativeStart": 27400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "这样一来，每个小棋盘都缺了一个格子。",
+          "relativeStart": 30600,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "问题就变成了：",
+          "relativeStart": 33800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "如何用骨牌覆盖缺了一个格子的4×4棋盘？",
+          "relativeStart": 36200,
+          "relativeDuration": 3800
+        }
+      ],
+      "visualHint": "棋盘分成4个4×4象限，中心放L型骨牌，每个象限缺一格"
+    },
+    {
+      "id": "scene_011",
+      "startTime": 241400,
+      "duration": 22200,
+      "segments": [
+        {
+          "text": "这和原来的问题，",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "是不是完全一样？",
+          "relativeStart": 2400,
+          "relativeDuration": 1800
+        },
+        {
+          "text": "只是规模变小了。",
+          "relativeStart": 4200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "继续分下去。",
+          "relativeStart": 7200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "4×4分成4个2×2。",
+          "relativeStart": 9600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "2×2分成4个1×1。",
+          "relativeStart": 12000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "分到最小规模时，",
+          "relativeStart": 14400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "问题变得非常简单。",
+          "relativeStart": 16800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "然后，再一层一层合并回去。",
+          "relativeStart": 19200,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "4×4继续分成2×2再分成1×1，递归树状结构，最终合并完成棋盘"
+    },
+    {
+      "id": "scene_012",
+      "startTime": 263600,
+      "duration": 15200,
+      "segments": [
+        {
+          "text": "这就是分治的威力。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "它把一个复杂的问题，",
+          "relativeStart": 2400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "变成一系列简单的问题。",
+          "relativeStart": 4800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "简单到可以直接解决。",
+          "relativeStart": 7200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "然后再把简单的答案组合起来，",
+          "relativeStart": 9600,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "就得到了复杂问题的答案。",
+          "relativeStart": 12200,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "复杂问题（大问号）分解成多个简单问题（小问号），逐个打勾后合并成大勾"
+    },
+    {
+      "id": "scene_013",
+      "startTime": 278800,
+      "duration": 37800,
+      "segments": [
+        {
+          "text": "分治思想在计算机科学里无处不在。",
+          "relativeStart": 0,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "快速排序、归并排序、二分查找，",
+          "relativeStart": 3000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "这些经典的算法，",
+          "relativeStart": 5400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "都用到了分治。",
+          "relativeStart": 7800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "它们的共同特点是：",
+          "relativeStart": 10200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "把大问题拆成小问题，",
+          "relativeStart": 12600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "分别解决，最后合并。",
+          "relativeStart": 15000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "效率提升得非常明显。",
+          "relativeStart": 17400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "比如，对1000个数字排序。",
+          "relativeStart": 20400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "如果用最笨的方法，",
+          "relativeStart": 22800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "一个一个比较，",
+          "relativeStart": 25200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "大概需要50万次操作。",
+          "relativeStart": 27600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "但如果用分治的快速排序，",
+          "relativeStart": 30000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "只需要1万次左右。",
+          "relativeStart": 32400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "快了50倍！",
+          "relativeStart": 34800,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "计算机图标，快速排序、归并排序、二分查找图标，1000数字排序对比：50万次vs1万次"
+    },
+    {
+      "id": "scene_014",
+      "startTime": 316600,
+      "duration": 35800,
+      "segments": [
+        {
+          "text": "分治不只是编程技巧。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "它是一种思维方式。",
+          "relativeStart": 2400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "当你面对复杂问题时，",
+          "relativeStart": 4800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "可以问自己三个问题。",
+          "relativeStart": 7200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "第一个问题：这个问题能不能拆开？",
+          "relativeStart": 10200,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "如果能，拆成哪几个部分？",
+          "relativeStart": 13000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "第二个问题：每个小问题能不能独立解决？",
+          "relativeStart": 15400,
+          "relativeDuration": 3400
+        },
+        {
+          "text": "如果能，分别解决它们。",
+          "relativeStart": 18800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "第三个问题：小问题的答案能不能合并？",
+          "relativeStart": 21200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "如果能，合并起来就是大问题的答案。",
+          "relativeStart": 24400,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "这三个问题，",
+          "relativeStart": 28000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "能帮你把\"不可能\"变成\"可能\"，",
+          "relativeStart": 30400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "把\"太复杂\"变成\"可以做\"。",
+          "relativeStart": 32800,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "三个问题气泡：1.能拆开吗？2.能独立解决吗？3.能合并吗？箭头连接"
+    },
+    {
+      "id": "scene_015",
+      "startTime": 352400,
+      "duration": 20800,
+      "segments": [
+        {
+          "text": "当然，分治也不是万能的。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "有些问题拆不开。",
+          "relativeStart": 2400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "或者拆开之后，",
+          "relativeStart": 4800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "小问题之间相互影响，",
+          "relativeStart": 7200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "没法独立解决。",
+          "relativeStart": 9600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "这时候，分治就不适用了。",
+          "relativeStart": 12000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "所以，使用分治之前，",
+          "relativeStart": 14400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "要先判断问题是否满足\"可分可合\"的条件。",
+          "relativeStart": 16800,
+          "relativeDuration": 3400
+        }
+      ],
+      "visualHint": "问题拆不开的示意图，小问题相互影响的连接线，警告图标"
+    },
+    {
+      "id": "scene_016",
+      "startTime": 373200,
+      "duration": 30800,
+      "segments": [
+        {
+          "text": "最后，给你留一道思考题。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "假设你要组织一场100人的淘汰赛。",
+          "relativeStart": 2400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "每场比赛淘汰一个人，",
+          "relativeStart": 5600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "最终决出冠军。",
+          "relativeStart": 8000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "请问，总共需要多少场比赛？",
+          "relativeStart": 10400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "用分治的思路想一想。",
+          "relativeStart": 13400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "把100人分成两组，",
+          "relativeStart": 15800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "每组50人。",
+          "relativeStart": 18200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "每组分别比赛，",
+          "relativeStart": 20600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "各决出一个冠军。",
+          "relativeStart": 23000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "然后，两个冠军再比一场，",
+          "relativeStart": 25400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "决出总冠军。",
+          "relativeStart": 27800,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "100人淘汰赛树状图：100人→50人→25人...→冠军，比赛场次标注"
+    },
+    {
+      "id": "scene_017",
+      "startTime": 404000,
+      "duration": 37200,
+      "segments": [
+        {
+          "text": "但是，等等。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "每组50人，",
+          "relativeStart": 2400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "需要多少场比赛？",
+          "relativeStart": 4800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "还是用分治。",
+          "relativeStart": 7200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "50人分成25人和25人，",
+          "relativeStart": 9600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "每组需要24场比赛。",
+          "relativeStart": 12000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "所以，50人需要49场比赛。",
+          "relativeStart": 14400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "两组就是98场。",
+          "relativeStart": 16800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "加上最后的决赛，",
+          "relativeStart": 19200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "总共99场比赛。",
+          "relativeStart": 21600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "或者，更简单地想。",
+          "relativeStart": 24600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "每场比赛淘汰一个人，",
+          "relativeStart": 27000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "从100人淘汰到1人，",
+          "relativeStart": 29400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "需要淘汰99人。",
+          "relativeStart": 31800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "所以，需要99场比赛。",
+          "relativeStart": 34200,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "100人淘汰到1人需要99场比赛的简单示意图，淘汰箭头"
+    },
+    {
+      "id": "scene_018",
+      "startTime": 441200,
+      "duration": 17600,
+      "segments": [
+        {
+          "text": "你看，分治的思路，",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "让复杂的问题变得清晰。",
+          "relativeStart": 2400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "下次遇到难题，",
+          "relativeStart": 4800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "试试把它拆开看看。",
+          "relativeStart": 7200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "也许，答案就藏在那些小问题里。",
+          "relativeStart": 9600,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "我是你的思维教练。",
+          "relativeStart": 12800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "我们下期再见。",
+          "relativeStart": 15200,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "思维教练形象，下期再见文字，思考气泡"
+    }
+  ]
+}

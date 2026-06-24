@@ -1,0 +1,37 @@
+episode: monty-hall-problem
+title: 三门问题：为什么换门胜率更高
+created_at: 2026-06-15
+route: whiteboard
+source:
+  reference_video: /Volumes/juanshen/bilibili-download/视频复刻/科普知识/经典概率论“三门问题”！90%的人都答错了！.mp4
+  reference_srt: /Volumes/juanshen/bilibili-download/视频复刻/科普知识/三门问题.srt
+rewrite:
+  narration: /Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/rewrite/narration.md
+  srt: /Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/rewrite/rewrite.srt
+  validation: /Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/rewrite/srt-validation.json
+whiteboard:
+  image_mode: teaching-board
+  image_provider: jimeng-api
+  image_model: jimeng-5.0
+  storyboard: /Volumes/juanshen/github/ai-video/episodes/monty-hall-problem/routes/whiteboard/master/storyboard/storyboard.json
+  scene_count: 15
+outputs:
+  platforms:
+    douyin:
+      status: generated
+      aspect_ratio: 3:4
+      video: /Volumes/juanshen/github/ai-video/dist/2026-06-15/douyin/三门问题/三门问题-抖音-3x4-v01.mp4
+      srt: /Volumes/juanshen/github/ai-video/dist/2026-06-15/douyin/三门问题/三门问题-抖音-3x4-v01.srt
+      cover: /Volumes/juanshen/github/ai-video/dist/2026-06-15/douyin/三门问题/三门问题-封面.jpg
+    bilibili:
+      status: generated
+      aspect_ratio: 16:9
+      video: /Volumes/juanshen/github/ai-video/dist/2026-06-15/bilibili/三门问题/三门问题-B站-16x9-v01.mp4
+      srt: /Volumes/juanshen/github/ai-video/dist/2026-06-15/bilibili/三门问题/三门问题-B站-16x9-v01.srt
+      cover: /Volumes/juanshen/github/ai-video/dist/2026-06-15/bilibili/三门问题/三门问题-封面.jpg
+    xiaohongshu:
+      status: generated
+      aspect_ratio: 9:16
+      video: /Volumes/juanshen/github/ai-video/dist/2026-06-18/xiaohongshu/三门问题/三门问题-小红书-9x16-v01.mp4
+      srt: /Volumes/juanshen/github/ai-video/dist/2026-06-18/xiaohongshu/三门问题/三门问题-小红书-9x16-v01.srt
+      cover: /Volumes/juanshen/github/ai-video/dist/2026-06-18/xiaohongshu/三门问题/三门问题-封面.jpg

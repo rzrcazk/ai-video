@@ -1,0 +1,807 @@
+{
+  "totalDuration": 266500,
+  "timelineStart": 500,
+  "timelineEnd": 267000,
+  "sceneCount": 22,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 500,
+      "duration": 18300,
+      "segments": [
+        {
+          "text": "天气预报说今天六成会下雨，",
+          "relativeStart": 0,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "你看了一眼窗外，",
+          "relativeStart": 2000,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "决定带伞出门。",
+          "relativeStart": 4000,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "晚上真的下了。",
+          "relativeStart": 6000,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "你心里大概会想：",
+          "relativeStart": 8000,
+          "relativeDuration": 2300
+        },
+        {
+          "text": "那六成真的挺准。",
+          "relativeStart": 10400,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "可问题是，",
+          "relativeStart": 13000,
+          "relativeDuration": 2300
+        },
+        {
+          "text": "你真的相信那个六成吗？",
+          "relativeStart": 15400,
+          "relativeDuration": 2600
+        }
+      ],
+      "semanticTags": [
+        "hook",
+        "weather"
+      ],
+      "visualHint": "白板左侧画乌云与伞，右侧写大数字 60%，下面一行小字“准吗？”配一个问号。"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 18800,
+      "duration": 16000,
+      "segments": [
+        {
+          "text": "我们每天都在用概率，",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "说什么大概率，有可能，差不多。",
+          "relativeStart": 2600,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "这些词听起来稀松平常，",
+          "relativeStart": 5200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "背后却藏着两种完全不同的世界观。",
+          "relativeStart": 7700,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "一个多世纪以来，",
+          "relativeStart": 10600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "统计学家们为这件事争论不休。",
+          "relativeStart": 13100,
+          "relativeDuration": 2600
+        }
+      ],
+      "semanticTags": [
+        "intro",
+        "why"
+      ],
+      "visualHint": "白板中央写“大概率 / 有可能 / 差不多”三个并列短词，词下方各画一条短横线，底下写“两个完全不同的世界观”。"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 34800,
+      "duration": 17000,
+      "segments": [
+        {
+          "text": "他们把概率分成两种理解。",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "频率派认为：",
+          "relativeStart": 2600,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "概率是客观存在的规律，",
+          "relativeStart": 5400,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "像质量，像光速，",
+          "relativeStart": 8100,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "是世界本身的属性。",
+          "relativeStart": 10100,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "我们能做的，",
+          "relativeStart": 12100,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "是用大量实验去逼近它。",
+          "relativeStart": 14100,
+          "relativeDuration": 2700
+        }
+      ],
+      "semanticTags": [
+        "freq-definition"
+      ],
+      "visualHint": "白板左侧写“频率派”，右侧写公式 θ=真实参数，画一条数轴，数轴上方用箭头指向 1/2，写“用大量实验逼近”。"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 51800,
+      "duration": 10700,
+      "segments": [
+        {
+          "text": "贝叶斯派则认为：",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "概率是主观信念的度量，",
+          "relativeStart": 2600,
+          "relativeDuration": 2900
+        },
+        {
+          "text": "是当下对某件事的判断，",
+          "relativeStart": 5600,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "它会随着新证据不断修正。",
+          "relativeStart": 7700,
+          "relativeDuration": 2800
+        }
+      ],
+      "semanticTags": [
+        "bayes-definition"
+      ],
+      "visualHint": "白板左侧写“贝叶斯派”，右侧画一个脑袋轮廓，脑中写“主观信念”，从外面画三条带箭头的线指向脑袋，标注“证据”。"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 62500,
+      "duration": 13900,
+      "segments": [
+        {
+          "text": "打个比方，",
+          "relativeStart": 0,
+          "relativeDuration": 1700
+        },
+        {
+          "text": "你和朋友准备去一座陌生的城市。",
+          "relativeStart": 1800,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "频率派会怎么做？",
+          "relativeStart": 4500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "翻遍攻略，对比评分，",
+          "relativeStart": 6600,
+          "relativeDuration": 2300
+        },
+        {
+          "text": "刷上千条评论。",
+          "relativeStart": 9000,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "最后挑口碑最稳的地方。",
+          "relativeStart": 11000,
+          "relativeDuration": 2700
+        }
+      ],
+      "semanticTags": [
+        "analogy-travel-1"
+      ],
+      "visualHint": "画一座城市天际线，左半边堆满“攻略/评分/评论”纸片配一个放大镜，右半边写“最稳”，下面一个箭头指向最显眼的地标。"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 76400,
+      "duration": 8100,
+      "segments": [
+        {
+          "text": "贝叶斯派不一样，",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "他会先凭一张地图选个起点，",
+          "relativeStart": 2100,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "到了之后根据实际情况调整。",
+          "relativeStart": 4900,
+          "relativeDuration": 3000
+        }
+      ],
+      "semanticTags": [
+        "analogy-travel-2"
+      ],
+      "visualHint": "同一座天际线，左半边只画一张简易地图和一个脚印标记起点，下方写“先出发”，脚印后画虚线箭头表示“边走边调整”。"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 84500,
+      "duration": 21500,
+      "segments": [
+        {
+          "text": "再换个场景。",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "一只刚上市的新股票，",
+          "relativeStart": 2100,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "没有任何历史数据。",
+          "relativeStart": 4600,
+          "relativeDuration": 2300
+        },
+        {
+          "text": "频率派几乎无法下手。",
+          "relativeStart": 7000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "没有重复样本可以依赖。",
+          "relativeStart": 9100,
+          "relativeDuration": 2200
+        },
+        {
+          "text": "贝叶斯派会先给一个初始信念，",
+          "relativeStart": 11400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "也就是先验。",
+          "relativeStart": 13900,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "再根据每天的新闻逐步修正。",
+          "relativeStart": 16400,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "你手里的判断就不再是凭空。",
+          "relativeStart": 19000,
+          "relativeDuration": 2300
+        }
+      ],
+      "semanticTags": [
+        "analogy-stock"
+      ],
+      "visualHint": "画一只 K 线股票图，时间轴左半段写“没有历史”，画一个大问号；右半段画上下起伏的 K 线，下方写“先验 + 新闻修正”。"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 106000,
+      "duration": 17500,
+      "segments": [
+        {
+          "text": "频率派的方法论核心，",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "是大数定律。",
+          "relativeStart": 2500,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "想象你扔一枚均匀的硬币：",
+          "relativeStart": 4500,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "第一次是正面，",
+          "relativeStart": 6500,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "接下来几次都是反面。",
+          "relativeStart": 8500,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "看不出规律。",
+          "relativeStart": 10500,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "但当你扔上成百上千次，",
+          "relativeStart": 12500,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "正反面比例越来越接近二分之一。",
+          "relativeStart": 15300,
+          "relativeDuration": 2100
+        }
+      ],
+      "semanticTags": [
+        "freq-law-large-numbers"
+      ],
+      "visualHint": "白板中央画一枚硬币轮廓，硬币上方写“抛 N 次”，下方画一个柱状图，前几根高低不齐，越往后柱子越接近一条 1/2 的水平参考线。"
+    },
+    {
+      "id": "scene_009",
+      "startTime": 123500,
+      "duration": 11000,
+      "segments": [
+        {
+          "text": "他们用假设检验，",
+          "relativeStart": 0,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "用置信区间，",
+          "relativeStart": 2000,
+          "relativeDuration": 1800
+        },
+        {
+          "text": "用 P 值，",
+          "relativeStart": 3900,
+          "relativeDuration": 1600
+        },
+        {
+          "text": "从数据里反推出真实参数。",
+          "relativeStart": 5600,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "这种思路严谨而稳定。",
+          "relativeStart": 8400,
+          "relativeDuration": 2400
+        }
+      ],
+      "semanticTags": [
+        "freq-tools"
+      ],
+      "visualHint": "白板上并列三个标签“假设检验 / 置信区间 / P 值”，每个标签下画一条短横线表示指标，最下方写一行“从数据反推真实参数”。"
+    },
+    {
+      "id": "scene_010",
+      "startTime": 134500,
+      "duration": 9600,
+      "segments": [
+        {
+          "text": "贝叶斯派则完全不同。",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "他们的工具是贝叶斯定理。",
+          "relativeStart": 2100,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "出门前看到预报：降水概率三成。",
+          "relativeStart": 4700,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "这就是你的先验。",
+          "relativeStart": 7600,
+          "relativeDuration": 1900
+        }
+      ],
+      "semanticTags": [
+        "bayes-prior"
+      ],
+      "visualHint": "白板左侧写“先验 P(A)=30%”，右侧画一个云朵，云朵下画三滴雨滴，雨滴下方写一个向上的小箭头指向“先验”。"
+    },
+    {
+      "id": "scene_011",
+      "startTime": 144100,
+      "duration": 12200,
+      "segments": [
+        {
+          "text": "中午乌云压顶。",
+          "relativeStart": 0,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "这是新证据。",
+          "relativeStart": 2000,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "你会问：如果真的下雨，",
+          "relativeStart": 4000,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "那么看到这种乌云的概率有多大？",
+          "relativeStart": 6800,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "这就是条件概率。",
+          "relativeStart": 9500,
+          "relativeDuration": 2600
+        }
+      ],
+      "semanticTags": [
+        "bayes-evidence"
+      ],
+      "visualHint": "白板上画一大片乌云，乌云旁边标注“新证据 B”，下方向左画一个箭头指向“条件概率 P(B|A)”。"
+    },
+    {
+      "id": "scene_012",
+      "startTime": 156300,
+      "duration": 12300,
+      "segments": [
+        {
+          "text": "把先验和这个条件概率相乘，",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "再除以乌云本身出现的概率，",
+          "relativeStart": 2600,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "就得到新的判断。",
+          "relativeStart": 5100,
+          "relativeDuration": 2100
+        },
+        {
+          "text": "也就是后验。",
+          "relativeStart": 7300,
+          "relativeDuration": 2200
+        },
+        {
+          "text": "一个不断自我修正的认知循环。",
+          "relativeStart": 9600,
+          "relativeDuration": 2500
+        }
+      ],
+      "semanticTags": [
+        "bayes-posterior"
+      ],
+      "visualHint": "白板中央画贝叶斯公式 P(A|B) = P(B|A)P(A)/P(B)，每个变量用框圈起来，框之间用箭头连接，最右侧写“后验”。"
+    },
+    {
+      "id": "scene_013",
+      "startTime": 168600,
+      "duration": 9900,
+      "segments": [
+        {
+          "text": "两种方法各有用武之地。",
+          "relativeStart": 0,
+          "relativeDuration": 1800
+        },
+        {
+          "text": "频率派适合能反复实验的场景。",
+          "relativeStart": 1900,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "比如工厂质检。",
+          "relativeStart": 4700,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "比如临床试验。",
+          "relativeStart": 6300,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "比如 A B 测试。",
+          "relativeStart": 7900,
+          "relativeDuration": 1900
+        }
+      ],
+      "semanticTags": [
+        "freq-uses"
+      ],
+      "visualHint": "白板上并列画三个图标：齿轮代表工厂质检、人形代表临床试验、A/B 字母代表 A/B 测试，三个图标下方一条线，写“频率派擅长”。"
+    },
+    {
+      "id": "scene_014",
+      "startTime": 178500,
+      "duration": 7700,
+      "segments": [
+        {
+          "text": "贝叶斯派更适合小样本。",
+          "relativeStart": 0,
+          "relativeDuration": 2300
+        },
+        {
+          "text": "罕见病诊断，疫情趋势预测。",
+          "relativeStart": 2400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "个性化推荐也都靠它。",
+          "relativeStart": 5000,
+          "relativeDuration": 2500
+        }
+      ],
+      "semanticTags": [
+        "bayes-uses"
+      ],
+      "visualHint": "白板左侧写“罕见病”，画一个显微镜图标；中间写“疫情”，画一条上升折线；右侧写“个性化推荐”，画三个不同用户的头像剪影。"
+    },
+    {
+      "id": "scene_015",
+      "startTime": 186200,
+      "duration": 14200,
+      "segments": [
+        {
+          "text": "但两种方法也都有自己的边界。",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "频率派没法回答一次性的问题。",
+          "relativeStart": 2100,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "一颗小行星撞地球的概率是多少？",
+          "relativeStart": 4900,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "下一场战争会不会爆发？",
+          "relativeStart": 7700,
+          "relativeDuration": 2100
+        },
+        {
+          "text": "没有重复实验可做，",
+          "relativeStart": 9900,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "频率派只能沉默。",
+          "relativeStart": 11900,
+          "relativeDuration": 2100
+        }
+      ],
+      "semanticTags": [
+        "freq-limit"
+      ],
+      "visualHint": "白板左侧写“一次性问题”，右侧画一颗小行星撞击地球的简笔图，再画一个火柴人按住按钮问“会不会爆发？”，底部画一个大大的“×”。"
+    },
+    {
+      "id": "scene_016",
+      "startTime": 200400,
+      "duration": 7600,
+      "segments": [
+        {
+          "text": "贝叶斯派则强依赖先验。",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "如果你一开始就偏向极端，",
+          "relativeStart": 2100,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "那后验也会被带偏。",
+          "relativeStart": 4900,
+          "relativeDuration": 2500
+        }
+      ],
+      "semanticTags": [
+        "bayes-limit"
+      ],
+      "visualHint": "白板上画一条弯曲的轨迹，左端标“先验偏”，右端标“后验也偏”，中间画几个圈表示“证据不断涌入”，但轨迹仍然向右偏。"
+    },
+    {
+      "id": "scene_017",
+      "startTime": 208000,
+      "duration": 12900,
+      "segments": [
+        {
+          "text": "但更值得玩味的是：",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "哪怕最严谨的频率派，",
+          "relativeStart": 2100,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "他们的实验设计本身也藏着一个先验。",
+          "relativeStart": 4900,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "那就是：世界是可重复的，是稳定的。",
+          "relativeStart": 7600,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "这个前提其实也是被假设出来的。",
+          "relativeStart": 10300,
+          "relativeDuration": 2500
+        }
+      ],
+      "semanticTags": [
+        "hidden-prior"
+      ],
+      "visualHint": "白板左侧写“频率派实验设计”，中间画一个隐藏的虚线方框，里面写“世界可重复、稳定”，右侧画一只眼睛看着这个方框。"
+    },
+    {
+      "id": "scene_018",
+      "startTime": 220900,
+      "duration": 7100,
+      "segments": [
+        {
+          "text": "所以无论哪个学派，",
+          "relativeStart": 0,
+          "relativeDuration": 2100
+        },
+        {
+          "text": "统计学从来没有真正摆脱主观性。",
+          "relativeStart": 2200,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "它只是把主观性藏在不同的地方。",
+          "relativeStart": 5000,
+          "relativeDuration": 1900
+        }
+      ],
+      "semanticTags": [
+        "subjectivity"
+      ],
+      "visualHint": "白板中央画两扇门，每扇门后各画一个感叹号符号，门上方写“主观性”，两扇门分别标“频率派”“贝叶斯派”。"
+    },
+    {
+      "id": "scene_019",
+      "startTime": 228000,
+      "duration": 14500,
+      "segments": [
+        {
+          "text": "于是问题变成了更根本的追问。",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "拉普拉斯曾设想一种全知智能：",
+          "relativeStart": 2600,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "如果它掌握每个粒子的初始位置和动量，",
+          "relativeStart": 5300,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "便能预测宇宙中的一切。",
+          "relativeStart": 8100,
+          "relativeDuration": 2300
+        },
+        {
+          "text": "在那个世界里没有真正的偶然。",
+          "relativeStart": 10500,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "概率只是无知的度量。",
+          "relativeStart": 12500,
+          "relativeDuration": 1900
+        }
+      ],
+      "semanticTags": [
+        "laplace"
+      ],
+      "visualHint": "白板左侧写“拉普拉斯”，右侧画一只巨大的眼睛/全知符号，眼睛下方画许多小圆点代表粒子，圆点之间用线连接表示“决定一切”。"
+    },
+    {
+      "id": "scene_020",
+      "startTime": 242500,
+      "duration": 6500,
+      "segments": [
+        {
+          "text": "你今天点击这个视频，",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "到底是你的主动选择，",
+          "relativeStart": 2100,
+          "relativeDuration": 2200
+        },
+        {
+          "text": "还是早已被决定？",
+          "relativeStart": 4400,
+          "relativeDuration": 1900
+        }
+      ],
+      "semanticTags": [
+        "free-will"
+      ],
+      "visualHint": "白板中央画一只点击的手指，手指下方画两个分支：左边写“主动选择”，右边写“早已被决定”，中间画一个问号。"
+    },
+    {
+      "id": "scene_021",
+      "startTime": 249000,
+      "duration": 10600,
+      "segments": [
+        {
+          "text": "贝叶斯哲学给了一个不同的答案。",
+          "relativeStart": 0,
+          "relativeDuration": 2200
+        },
+        {
+          "text": "它承认我们永远只能掌握有限信息。",
+          "relativeStart": 2300,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "也承认初始信念难免带偏见。",
+          "relativeStart": 5100,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "但它强调：你永远可以在行动中修正。",
+          "relativeStart": 7900,
+          "relativeDuration": 2600
+        }
+      ],
+      "semanticTags": [
+        "bayes-answer"
+      ],
+      "visualHint": "白板左侧写“我们只能掌握有限信息”，右侧画一个不断被擦写重画的圆形（认知），下面写“你可以一直修正”。"
+    },
+    {
+      "id": "scene_022",
+      "startTime": 259600,
+      "duration": 7400,
+      "segments": [
+        {
+          "text": "我们的选择也许正处在决定与随机之间。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "一种有限的自由。",
+          "relativeStart": 2500,
+          "relativeDuration": 1900
+        },
+        {
+          "text": "却足以让我们对自己的命运负责。",
+          "relativeStart": 4500,
+          "relativeDuration": 2900
+        }
+      ],
+      "semanticTags": [
+        "close"
+      ],
+      "visualHint": "白板中央画一条水平线，线左端写“决定”，右端写“随机”，线上画一只脚踩在线中央，下方写“有限的自由”。"
+    }
+  ]
+}

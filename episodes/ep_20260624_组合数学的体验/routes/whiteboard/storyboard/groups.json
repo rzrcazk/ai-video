@@ -1,0 +1,106 @@
+{
+  "groups": [
+    {
+      "sceneId": "scene_001",
+      "fromIndex": 1,
+      "toIndex": 5,
+      "visualHint": "画面展示格点图+路径动画，标题'组合数学的思想方法'渐显"
+    },
+    {
+      "sceneId": "scene_002",
+      "fromIndex": 6,
+      "toIndex": 13,
+      "visualHint": "格点图+坐标系，展示从(0,0)到(m,n)的路径问题，标注'单行道：只能向右或向上'"
+    },
+    {
+      "sceneId": "scene_003",
+      "fromIndex": 14,
+      "toIndex": 21,
+      "visualHint": "格点图+递推箭头，展示上一步只能来自(m-1,n)或(m,n-1)，标注递推关系"
+    },
+    {
+      "sceneId": "scene_004",
+      "fromIndex": 22,
+      "toIndex": 29,
+      "visualHint": "格点图+数字标注，展示边界条件f(0,n)=1, f(m,0)=1，标注'动态规划的核心思想'"
+    },
+    {
+      "sceneId": "scene_005",
+      "fromIndex": 30,
+      "toIndex": 37,
+      "visualHint": "格点图+逐层计算，展示从边界开始一层一层计算，标注'最终答案：f(m,n) = C(m+n, m)'"
+    },
+    {
+      "sceneId": "scene_006",
+      "fromIndex": 38,
+      "toIndex": 42,
+      "visualHint": "动态规划标准套路：定义状态、转移方程、边界条件、计算顺序"
+    },
+    {
+      "sceneId": "scene_007",
+      "fromIndex": 43,
+      "toIndex": 53,
+      "visualHint": "排列组合公式推导：P(n,m) = n!/(n-m)!，展示选择过程"
+    },
+    {
+      "sceneId": "scene_008",
+      "fromIndex": 54,
+      "toIndex": 62,
+      "visualHint": "组合数公式：C(n,m) = n!/(m!×(n-m)!)，对比排列与组合的区别"
+    },
+    {
+      "sceneId": "scene_009",
+      "fromIndex": 63,
+      "toIndex": 69,
+      "visualHint": "韦恩图+格点图，展示容斥原理|A∪B| = |A| + |B| - |A∩B|"
+    },
+    {
+      "sceneId": "scene_010",
+      "fromIndex": 70,
+      "toIndex": 77,
+      "visualHint": "三个集合的韦恩图，展示容斥原理的扩展公式"
+    },
+    {
+      "sceneId": "scene_011",
+      "fromIndex": 78,
+      "toIndex": 87,
+      "visualHint": "二项式定理展开图，展示(a+b)^n的展开过程，系数为组合数C(n,k)"
+    },
+    {
+      "sceneId": "scene_012",
+      "fromIndex": 88,
+      "toIndex": 97,
+      "visualHint": "爬楼梯问题示意图，展示斐波那契数列f(n) = f(n-1) + f(n-2)"
+    },
+    {
+      "sceneId": "scene_013",
+      "fromIndex": 98,
+      "toIndex": 102,
+      "visualHint": "硬币找零问题示意图，展示动态规划公式f(n) = f(n-1) + f(n-2) + f(n-5)"
+    },
+    {
+      "sceneId": "scene_014",
+      "fromIndex": 103,
+      "toIndex": 108,
+      "visualHint": "杨辉三角图，展示组合数递推关系C(n,k) = C(n-1,k-1) + C(n-1,k)"
+    },
+    {
+      "sceneId": "scene_015",
+      "fromIndex": 109,
+      "toIndex": 116,
+      "visualHint": "总结图：格点图→动态规划→排列组合→容斥原理→二项式定理，标注'思想方法相通'"
+    },
+    {
+      "sceneId": "scene_016",
+      "fromIndex": 117,
+      "toIndex": 121,
+      "visualHint": "总结升华：组合数学的魅力在于将复杂问题转化为易于理解的形式"
+    },
+    {
+      "sceneId": "scene_017",
+      "fromIndex": 122,
+      "toIndex": 127,
+      "visualHint": "结尾引导：点赞关注，下期再会"
+    }
+  ]
+}

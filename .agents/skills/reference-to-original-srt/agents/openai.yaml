@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考视频转原创SRT"
+  short_description: "将参考视频和原字幕改写为路线无关的原创口播稿与SRT"
+  default_prompt: "Use $reference-to-original-srt with this reference video and subtitle to create an original rewrite.srt for Remotion or whiteboard video generation."

@@ -1,0 +1,779 @@
+{
+  "totalDuration": 311000,
+  "timelineStart": 0,
+  "timelineEnd": 311000,
+  "sceneCount": 12,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 0,
+      "duration": 11000,
+      "segments": [
+        {
+          "text": "你可能天天听到",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "MCP、Skill、Agent",
+          "relativeStart": 2500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "还有 LM",
+          "relativeStart": 5000,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "你真的懂它们吗",
+          "relativeStart": 6500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "今天讲四分多钟",
+          "relativeStart": 9000,
+          "relativeDuration": 2000
+        }
+      ],
+      "visualHint": "白板中央画一个大的问号，问号周围散落四个被红圈圈出的关键词：MCP、Skill、Agent、LM。下方大标题：'你真的懂它们怎么工作吗？'手写体大号字。整体白板手绘风，留白。"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 11000,
+      "duration": 17000,
+      "segments": [
+        {
+          "text": "一切从 LM 说起",
+          "relativeStart": 0,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "大模型就是成语接龙",
+          "relativeStart": 3000,
+          "relativeDuration": 3500
+        },
+        {
+          "text": "给它上文",
+          "relativeStart": 6500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "它猜下一个字",
+          "relativeStart": 8500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "问今天星期几",
+          "relativeStart": 10500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "它答不上来",
+          "relativeStart": 12500,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "知识停在训练那天",
+          "relativeStart": 14000,
+          "relativeDuration": 3000
+        }
+      ],
+      "visualHint": "左侧画一个'成语接龙'的小游戏示意图（四个字连成环），用箭头指向右侧一个大大脑，脑中显示一个问号代表'预测下一个字'。底部画一条时间线标注'2022 训练截止'。"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 28000,
+      "duration": 37000,
+      "segments": [
+        {
+          "text": "关键认知",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "这几个词不是同时蹦出来的",
+          "relativeStart": 2000,
+          "relativeDuration": 3500
+        },
+        {
+          "text": "是一代一代演化",
+          "relativeStart": 5500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "LM 解决",
+          "relativeStart": 8000,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "怎么让 AI 说人话",
+          "relativeStart": 9500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "LM 解决不了",
+          "relativeStart": 12000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "怎么让 AI 干活",
+          "relativeStart": 14000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "所以有 Agent",
+          "relativeStart": 16000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "给大模型装手脚",
+          "relativeStart": 18000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "Agent 手脚是写死的",
+          "relativeStart": 20000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "所以有 MCP",
+          "relativeStart": 22500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "外部系统按标准接进来",
+          "relativeStart": 24500,
+          "relativeDuration": 3500
+        },
+        {
+          "text": "MCP 解决了",
+          "relativeStart": 28000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "手脚多的问题",
+          "relativeStart": 30000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "但冒出新的",
+          "relativeStart": 32000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "该用哪个 按什么顺序",
+          "relativeStart": 34000,
+          "relativeDuration": 3000
+        }
+      ],
+      "visualHint": "画一条横向'AI 能力进化时间线'，4 个圆形节点用箭头从左到右连接：节点1 写'LM 2022 说人话'；节点2 写'Agent 2024 长出手脚'；节点3 写'MCP 2024末 手脚可扩展'；节点4 写'Skill 2025 有了脑子手册'。每个节点下方画一个对号小图标代表'解决了什么问题'。"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 65000,
+      "duration": 27000,
+      "segments": [
+        {
+          "text": "所以有 Skill",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "给 AI 写操作手册",
+          "relativeStart": 2000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "Agent 怎么让 AI 干活",
+          "relativeStart": 5000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "本质是给大模型装手脚",
+          "relativeStart": 8000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "Agent 不自己思考",
+          "relativeStart": 11000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "只做三件事 然后循环",
+          "relativeStart": 13500,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "第一 收集信息",
+          "relativeStart": 16500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "发给大模型",
+          "relativeStart": 18500,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "第二 解析指令",
+          "relativeStart": 20000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "拿执行步骤",
+          "relativeStart": 22000,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "第三 去执行",
+          "relativeStart": 23500,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "然后再循环",
+          "relativeStart": 25000,
+          "relativeDuration": 2000
+        }
+      ],
+      "visualHint": "中央画一个圆圈代表'大模型'，圆圈外伸出三只手，分别标注：①收集信息 ②解析指令 ③执行操作。三只手之间画一个大循环箭头。旁边写'Agent 智能体'和'Manus / Claude Code'两个标签。"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 92000,
+      "duration": 24500,
+      "segments": [
+        {
+          "text": "Manus Claude Code",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "都是这个循环",
+          "relativeStart": 2000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "怎么理解 Agent",
+          "relativeStart": 4500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "把它想成医生",
+          "relativeStart": 7000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "你描述症状",
+          "relativeStart": 9000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "医生不自己跑检查",
+          "relativeStart": 11000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "他先问诊",
+          "relativeStart": 13500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "再开检查单",
+          "relativeStart": 15500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "护士抽血拍片",
+          "relativeStart": 17500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "报告回来再判断",
+          "relativeStart": 19500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "不够就再开一项",
+          "relativeStart": 22000,
+          "relativeDuration": 2500
+        }
+      ],
+      "visualHint": "左侧画一个医生+病人的简笔画，右侧画流程图：问诊 → 开检查 → 抽血拍片 → 拿报告 → 再判断 → 确诊。流程用方框+箭头串起来，每个方框里写 4 个字以内的关键词。底部大字：'大模型就是那位医生'。"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 116500,
+      "duration": 18500,
+      "segments": [
+        {
+          "text": "直到能确诊",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "大模型就是那位医生",
+          "relativeStart": 2000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "新问题来了",
+          "relativeStart": 5000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "智能体工具是写死的",
+          "relativeStart": 7500,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "内置约 17 个",
+          "relativeStart": 10500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "读 搜 改文件",
+          "relativeStart": 12500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "就这些",
+          "relativeStart": 14500,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "想订机票 查天气",
+          "relativeStart": 16000,
+          "relativeDuration": 2500
+        }
+      ],
+      "visualHint": "画一个工具箱，里面整齐排列 17 把小工具（不画具体名字，用统一的小图标表示），旁边画一个红色叉号 ❌。右侧画三个问号：'订机票？查天气？读内网？' 配合红色叉号。"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 135000,
+      "duration": 25000,
+      "segments": [
+        {
+          "text": "读公司内网",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "工具箱里没有",
+          "relativeStart": 2000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "怎么破",
+          "relativeStart": 4500,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "MCP 出现了",
+          "relativeStart": 6000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "模型上下文协议",
+          "relativeStart": 8500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "AI 时代的 USB-C",
+          "relativeStart": 11000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "以前每个外设",
+          "relativeStart": 14000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "要自己写驱动",
+          "relativeStart": 16000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "现在符合标准",
+          "relativeStart": 18000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "插上就能用",
+          "relativeStart": 20500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "机票 天气 内网",
+          "relativeStart": 22500,
+          "relativeDuration": 2500
+        }
+      ],
+      "visualHint": "中央画一个大大的三孔插座（标注'MCP'），左边一排小插头（机票系统、天气、内网、企业微信的简化图标），每个插头对准一个孔。底部大字：'AI 时代的 USB-C 接口'。"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 160000,
+      "duration": 36000,
+      "segments": [
+        {
+          "text": "都能接进来",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "智能体就能调用",
+          "relativeStart": 2000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "MCP 会不会被淘汰",
+          "relativeStart": 5000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "答案是短期不会",
+          "relativeStart": 8000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "它解决标准问题",
+          "relativeStart": 10500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "以前接外部能力",
+          "relativeStart": 13000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "开发者重复写适配",
+          "relativeStart": 15500,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "累且乱",
+          "relativeStart": 18500,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "MCP 之后",
+          "relativeStart": 20000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "所有人按一个标准",
+          "relativeStart": 22000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "就像 USB-C",
+          "relativeStart": 25000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "换厂商 换设备",
+          "relativeStart": 27000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "接口都不变",
+          "relativeStart": 29500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "MCP 不是功能",
+          "relativeStart": 31500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "是通用语",
+          "relativeStart": 34000,
+          "relativeDuration": 2000
+        }
+      ],
+      "visualHint": "对比图：左侧画一个'乱成一团'的线缆（每个外设 = 一根专属线），打一个大红叉；右侧画一个清爽的 USB-C 标准接口（一个标准 + N 个插头），被绿圈圈出。底部大字：'MCP = 通用标准。这是它不可替代的原因'。"
+    },
+    {
+      "id": "scene_009",
+      "startTime": 196000,
+      "duration": 31000,
+      "segments": [
+        {
+          "text": "AI 还要接外部世界",
+          "relativeStart": 0,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "它就有用",
+          "relativeStart": 3000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "重点来了",
+          "relativeStart": 5000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "MCP 和 Skill 啥关系",
+          "relativeStart": 7000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "不是替代",
+          "relativeStart": 10000,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "是配合",
+          "relativeStart": 11500,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "MCP 解决",
+          "relativeStart": 13000,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "有什么工具",
+          "relativeStart": 14500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "Skill 解决",
+          "relativeStart": 16500,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "什么时候用 怎么用",
+          "relativeStart": 18000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "打个比方",
+          "relativeStart": 20500,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "MCP 是配齐厨具",
+          "relativeStart": 22000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "Skill 是菜谱",
+          "relativeStart": 24500,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "告诉你今天做川菜",
+          "relativeStart": 26000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "该用哪几样",
+          "relativeStart": 29000,
+          "relativeDuration": 2000
+        }
+      ],
+      "visualHint": "画一个机器人：头（大脑）= Agent；手里拿着一个工具箱 = MCP 接入的工具；另一只手拿着翻开的菜谱 = Skill。三个部分用不同颜色（红/蓝/黑）和连线标明'互相配合'。底部大字：'不是替代，是配合'。"
+    },
+    {
+      "id": "scene_010",
+      "startTime": 227000,
+      "duration": 30500,
+      "segments": [
+        {
+          "text": "按什么顺序",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "缺一不可",
+          "relativeStart": 2000,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "Skill 是干什么的",
+          "relativeStart": 3500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "给智能体写操作手册",
+          "relativeStart": 6000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "遇到订机票",
+          "relativeStart": 9000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "先查航班",
+          "relativeStart": 11000,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "再比价 再下单",
+          "relativeStart": 12500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "像不像厨师照菜谱",
+          "relativeStart": 15000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "手册写得好",
+          "relativeStart": 18000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "智能体就靠谱",
+          "relativeStart": 20000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "手册写得烂",
+          "relativeStart": 22500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "再好的工具也白搭",
+          "relativeStart": 24500,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "Skill 这两年才火",
+          "relativeStart": 27500,
+          "relativeDuration": 3000
+        }
+      ],
+      "visualHint": "左侧画一本翻开的'操作手册'，手册上画几行步骤编号（订机票：①查航班 ②比价 ③下单），右侧画一个厨师看菜谱做菜的简笔画。底部大字：'Skill = 操作手册'。"
+    },
+    {
+      "id": "scene_011",
+      "startTime": 257500,
+      "duration": 19500,
+      "segments": [
+        {
+          "text": "MCP 准备好了工具",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "才发现要教 AI 用工具",
+          "relativeStart": 2500,
+          "relativeDuration": 3500
+        },
+        {
+          "text": "一句话收束",
+          "relativeStart": 6000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "Agent 是大脑",
+          "relativeStart": 8000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "负责想",
+          "relativeStart": 10000,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "MCP 是手脚",
+          "relativeStart": 11500,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "负责做",
+          "relativeStart": 13500,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "Skill 是手册",
+          "relativeStart": 15000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "告诉大脑怎么用",
+          "relativeStart": 17000,
+          "relativeDuration": 2500
+        }
+      ],
+      "visualHint": "画一个简单的'三层结构'图：顶层（红色）= Agent + Skill（手册）；底层（蓝色）= MCP（接入的工具）；中间用粗箭头连起来。底部大字：'Agent = 大脑，Skill = 手册，MCP = 手脚'。"
+    },
+    {
+      "id": "scene_012",
+      "startTime": 277000,
+      "duration": 34000,
+      "segments": [
+        {
+          "text": "三个凑一起",
+          "relativeStart": 0,
+          "relativeDuration": 1500
+        },
+        {
+          "text": "才能既会想又善做",
+          "relativeStart": 1500,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "最后说句实在的",
+          "relativeStart": 4500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "看完可能还是有点晕",
+          "relativeStart": 7000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "这太正常了",
+          "relativeStart": 10000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "我自己也晕过",
+          "relativeStart": 12000,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "看了三遍才有感觉",
+          "relativeStart": 14000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "不需要一次全记住",
+          "relativeStart": 17000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "多看几次 实际用一下",
+          "relativeStart": 20000,
+          "relativeDuration": 3500
+        },
+        {
+          "text": "慢慢就有感觉了",
+          "relativeStart": 23500,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "今天先种个种子",
+          "relativeStart": 26000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "喜欢的话点个收藏",
+          "relativeStart": 28500,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "方便以后回顾",
+          "relativeStart": 31500,
+          "relativeDuration": 2500
+        }
+      ],
+      "visualHint": "白板画一个温和的微笑表情😊，旁边写两行小字：'看懂了点个收藏 / 没看懂也别急，慢慢来就有感觉'。整体风格轻松温暖，不施压。"
+    }
+  ]
+}

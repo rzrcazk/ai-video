@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频拉片复刻"
+  short_description: "拆解教程视频生成拉片报告和可执行复现SOP"
+  default_prompt: "Use $video-lapian-recreator to analyze this tutorial video and produce a lapian report plus recreation SOP."

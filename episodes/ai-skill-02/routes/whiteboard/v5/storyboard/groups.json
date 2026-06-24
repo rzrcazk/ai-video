@@ -1,0 +1,106 @@
+{
+  "groups": [
+    {
+      "sceneId": "scene_001",
+      "fromIndex": 1,
+      "toIndex": 5,
+      "visualHint": "画面中央一个被一摞纸压得直不起腰的小人，旁边散落着问号。小机器人从画外伸手拿走一张纸，小人眼睛一亮。"
+    },
+    {
+      "sceneId": "scene_002",
+      "fromIndex": 6,
+      "toIndex": 8,
+      "visualHint": "小机器人站在舞台中央，胸口亮起一颗新模块，模块化、一次一块、可插拔。"
+    },
+    {
+      "sceneId": "scene_003",
+      "fromIndex": 9,
+      "toIndex": 14,
+      "visualHint": "三个小图标（对话气泡/画笔/闹钟）从模块上飞出，环绕机器人。底部出现插座+插头图形。"
+    },
+    {
+      "sceneId": "scene_004",
+      "fromIndex": 15,
+      "toIndex": 16,
+      "visualHint": "一扇大木门（技能小屋）被推开，门内露出5个空位（光晕轮廓）。"
+    },
+    {
+      "sceneId": "scene_005",
+      "fromIndex": 17,
+      "toIndex": 18,
+      "visualHint": "第一个空位填入带挂钩的小卡牌（亮蓝色），像工牌挂在门口。"
+    },
+    {
+      "sceneId": "scene_006",
+      "fromIndex": 19,
+      "toIndex": 20,
+      "visualHint": "第二个空位填入翻开的书（亮红色），书页翻开露出内容。"
+    },
+    {
+      "sceneId": "scene_007",
+      "fromIndex": 21,
+      "toIndex": 22,
+      "visualHint": "第三个空位填入齿轮工具箱（亮黄色），工具箱打开露出工具。"
+    },
+    {
+      "sceneId": "scene_008",
+      "fromIndex": 23,
+      "toIndex": 24,
+      "visualHint": "第四个空位填入卷起的纸卷（亮绿色），纸卷展开一角。"
+    },
+    {
+      "sceneId": "scene_009",
+      "fromIndex": 25,
+      "toIndex": 27,
+      "visualHint": "第五个空位填入胶卷（亮紫色），5个图标围着小机器人转一圈后归位。"
+    },
+    {
+      "sceneId": "scene_010",
+      "fromIndex": 28,
+      "toIndex": 31,
+      "visualHint": "岔路口全貌——底部一条主路向上分出三条岔路，每条岔路尽头一扇不同颜色的门。"
+    },
+    {
+      "sceneId": "scene_011",
+      "fromIndex": 32,
+      "toIndex": 34,
+      "visualHint": "中间蓝门，门上画一个问号气泡，代表写作助手路径。"
+    },
+    {
+      "sceneId": "scene_012",
+      "fromIndex": 35,
+      "toIndex": 39,
+      "visualHint": "最右绿门最大最宽，门上画一个对话气泡，代表直接对话路径。三条路汇合到小机器人脚下。"
+    },
+    {
+      "sceneId": "scene_013",
+      "fromIndex": 40,
+      "toIndex": 42,
+      "visualHint": "小机器人捧着一个刚造好的小模块，准备放置。"
+    },
+    {
+      "sceneId": "scene_014",
+      "fromIndex": 43,
+      "toIndex": 45,
+      "visualHint": "画面左侧一个小方盒子，小模块被放进盒子里，盒子盖子咔哒合上。只有这个项目能召唤它。"
+    },
+    {
+      "sceneId": "scene_015",
+      "fromIndex": 46,
+      "toIndex": 49,
+      "visualHint": "画面右侧一个大屋顶屋子，小模块被举起放进屋子中央，屋子里所有小项目叮一下都亮了。"
+    },
+    {
+      "sceneId": "scene_016",
+      "fromIndex": 50,
+      "toIndex": 54,
+      "visualHint": "一个发光的宝箱盖子打开，光从里面射出来，几个小图标散落到小机器人周围。"
+    },
+    {
+      "sceneId": "scene_017",
+      "fromIndex": 55,
+      "toIndex": 61,
+      "visualHint": "小机器人站在画面中央，被一整套工具环绕，表情满足，抬手挥一挥，画面渐出。"
+    }
+  ]
+}

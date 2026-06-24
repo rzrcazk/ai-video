@@ -1,0 +1,111 @@
+version: 1
+strategy: 爆款优先
+description: >
+  任务0选题编辑闸门。优先保留听过但没真正懂、怕难但想了解、适合白板浅讲的选题。
+  数学、物理、公式、定律本身不降级；只有内容变成深推导、考试解题或专业课堂时才降级。
+
+weights:
+  hook: 25
+  familiarity: 20
+  whiteboard_fit: 20
+  platform_fit: 15
+  freshness: 10
+  production_cost: 10
+
+levels:
+  A:
+    min_score: 80
+    status: approved_for_production
+  B:
+    min_score: 65
+    status: candidate
+  C:
+    min_score: 0
+    status: rejected
+  D:
+    status: needs_review
+
+platform_defaults:
+  科普类:
+    platforms:
+      - douyin
+      - bilibili
+  AI相关:
+    platforms:
+      - xiaohongshu
+  default:
+    platforms:
+      - douyin
+      - bilibili
+
+popular_concepts:
+  - 欧拉公式
+  - 欧拉定律
+  - 伯努利
+  - 熵增
+  - 熵增原理
+  - 薛定谔的猫
+  - 墨菲定律
+  - 纳什均衡
+  - 蝴蝶效应
+  - 辛普森悖论
+  - 幸存者偏差
+  - 帕累托法则
+  - 二八定律
+  - 生日悖论
+  - 概率
+  - 贝叶斯
+  - 斐波那契
+  - 黄金分割
+  - 根号-1
+  - 虚数
+
+hard_reject_keywords:
+  exam:
+    - 压轴题
+    - 高考
+    - 中考
+    - 竞赛
+    - 奥数
+    - 真题
+    - 解题
+  deep_math:
+    - 数论
+    - 组合数学
+    - 复变
+    - 泛函
+    - 拓扑
+    - 偏微分
+    - 证明
+    - 推导
+  weak_whiteboard:
+    - 手算
+    - 计算题
+
+boost_keywords:
+  hook:
+    - 为什么
+    - 本质
+    - 真相
+    - 反直觉
+    - 悖论
+    - 秘密
+    - 背后
+    - 搞懂
+    - 看透
+    - 防忽悠
+  whiteboard:
+    - 原理
+    - 本质
+    - 视角
+    - 拆解
+    - 哲学
+    - 思维
+    - 流程
+  ai:
+    - AI
+    - Claude
+    - Codex
+    - 编程
+    - 大模型
+    - Agent

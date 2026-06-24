@@ -1,0 +1,531 @@
+{
+  "totalDuration": 276400,
+  "timelineStart": 1000,
+  "timelineEnd": 277400,
+  "sceneCount": 11,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 1000,
+      "duration": 22800,
+      "segments": [
+        {
+          "text": "刘谦2025年春晚的",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "纸牌魔术刷屏了",
+          "relativeStart": 3200,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "那段四张牌的表演",
+          "relativeStart": 6600,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "让全网都在问同一个问题",
+          "relativeStart": 9200,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "背后到底是什么数学原理",
+          "relativeStart": 12000,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "但今天我们不聊刘谦本人",
+          "relativeStart": 16000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "我们只聊这道数学题",
+          "relativeStart": 19000,
+          "relativeDuration": 2800
+        }
+      ],
+      "visualHint": "左侧舞台幕布+顶部聚光灯打下光柱,中央是一个抽象的魔术师剪影(西装礼帽,无面部特征),右手高举四张纸牌呈扇形散开,右上角小字'2025春晚',底部大字'刷屏了!',周围散落弹幕气泡"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 23800,
+      "duration": 24400,
+      "segments": [
+        {
+          "text": "先说这个魔术的前半部分",
+          "relativeStart": 0,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "四张牌洗乱从中间撕开",
+          "relativeStart": 3200,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "叠在一起变成八张半牌",
+          "relativeStart": 6000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "看似杂乱无章",
+          "relativeStart": 8800,
+          "relativeDuration": 2200
+        },
+        {
+          "text": "但如果你给背面涂上颜色标记",
+          "relativeStart": 11000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "就会发现一个关键规律",
+          "relativeStart": 14400,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "八张牌的颜色序列",
+          "relativeStart": 17400,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "是以四张为周期重复两遍的",
+          "relativeStart": 20400,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "四张纸牌排成一排,中央对折线用虚线标注,对折后撕开变成八张半牌,板书'4张→8张半'箭头连接"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 48200,
+      "duration": 20800,
+      "segments": [
+        {
+          "text": "这意味着什么",
+          "relativeStart": 0,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "从上往下数第四张和最底下那张",
+          "relativeStart": 2800,
+          "relativeDuration": 3400
+        },
+        {
+          "text": "一定是同一张牌的两半",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "魔术师把上面三张插到中间",
+          "relativeStart": 10200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "第四张就变成了新的顶牌",
+          "relativeStart": 13600,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "顶牌和底牌刚好能拼在一起",
+          "relativeStart": 17000,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "八张半牌背面用红蓝标记颜色,显示序列ABCD-ABCD,顶部标注'周期=4',第1张和第5张、第4张和第8张用虚线连接,底牌用五角星高亮"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 69000,
+      "duration": 14800,
+      "segments": [
+        {
+          "text": "而你后面做的所有选择",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "搬牌、选方向、丢牌",
+          "relativeStart": 2400,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "全是往中间插的操作",
+          "relativeStart": 5400,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "压在最底下的关键牌纹丝不动",
+          "relativeStart": 8200,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "这是秘密的第一层",
+          "relativeStart": 11600,
+          "relativeDuration": 2200
+        }
+      ],
+      "visualHint": "牌堆侧面示意图,顶上三张用弯曲箭头插入中间,标注'第4张→新顶牌',顶牌和底牌用弧线连接,中央写'配对=成功'"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 83800,
+      "duration": 21200,
+      "segments": [
+        {
+          "text": "但真正厉害的是后半段",
+          "relativeStart": 0,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "魔术师让你念七个字",
+          "relativeStart": 3400,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "见证奇迹的时刻",
+          "relativeStart": 6400,
+          "relativeDuration": 2200
+        },
+        {
+          "text": "每念一个字把顶牌翻到最底下",
+          "relativeStart": 8800,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "然后烦恼丢出去好运留下来",
+          "relativeStart": 12400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "翻一张到下面丢掉上面一张",
+          "relativeStart": 15800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "直到手里只剩一张",
+          "relativeStart": 18400,
+          "relativeDuration": 2200
+        }
+      ],
+      "visualHint": "左侧七个大字'见证奇迹的时刻'竖排,每个字旁边画箭头把顶牌翻到底部,右侧牌堆'烦恼丢出去/好运留下来'循环示意图,翻→丢箭头循环"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 105000,
+      "duration": 22400,
+      "segments": [
+        {
+          "text": "问题是手里可能是五张六张",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "七张甚至八张牌",
+          "relativeStart": 3200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "不同牌数不同循环次数",
+          "relativeStart": 6000,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "最后都能留下那张关键牌",
+          "relativeStart": 9000,
+          "relativeDuration": 3400
+        },
+        {
+          "text": "这不是巧合",
+          "relativeStart": 12800,
+          "relativeDuration": 1800
+        },
+        {
+          "text": "背后是一个近两千年的数学问题",
+          "relativeStart": 14800,
+          "relativeDuration": 3400
+        },
+        {
+          "text": "叫做约瑟夫问题",
+          "relativeStart": 18600,
+          "relativeDuration": 2800
+        }
+      ],
+      "visualHint": "三个牌堆分别标注5张、6张、7张,每个都指向同一张关键牌(用五角星标记),底部大字'约瑟夫问题',旁边小字'近2000年'"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 127400,
+      "duration": 34200,
+      "segments": [
+        {
+          "text": "核心机制是这样的",
+          "relativeStart": 0,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "手里有四张牌",
+          "relativeStart": 3200,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "关键牌恰好在最顶上",
+          "relativeStart": 6200,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "你执行翻一张丢一张的操作",
+          "relativeStart": 9200,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "被丢掉的永远是偶数位置的牌",
+          "relativeStart": 12400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "关键牌在位置一",
+          "relativeStart": 16000,
+          "relativeDuration": 2200
+        },
+        {
+          "text": "是奇数每一轮都不会被丢",
+          "relativeStart": 18200,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "它就是最后的幸存者",
+          "relativeStart": 21200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "这就是顶四法则",
+          "relativeStart": 24200,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "四张牌关键牌在顶部",
+          "relativeStart": 27200,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "留一丢一它必留",
+          "relativeStart": 30400,
+          "relativeDuration": 2800
+        }
+      ],
+      "visualHint": "四张牌编号1234,位置1高亮(关键牌),操作过程:翻1→丢2→翻3→丢4,关键牌幸存,板书大字'顶四法则',右边'奇数=幸存'提示"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 161600,
+      "duration": 31600,
+      "segments": [
+        {
+          "text": "那魔术师怎么保证",
+          "relativeStart": 0,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "关键牌刚好在四张牌的顶部呢",
+          "relativeStart": 3000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "答案是一层一层的数学回推",
+          "relativeStart": 6400,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "假设手里有七张牌",
+          "relativeStart": 10200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "底牌是关键牌",
+          "relativeStart": 12800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "念完七个字的循环底牌纹丝不动",
+          "relativeStart": 15400,
+          "relativeDuration": 3400
+        },
+        {
+          "text": "做一轮留一丢一",
+          "relativeStart": 19200,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "关键牌落到五张里的第三张",
+          "relativeStart": 22000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "再做一轮落到四张里的第一张",
+          "relativeStart": 25400,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "也就是顶部",
+          "relativeStart": 28600,
+          "relativeDuration": 2600
+        }
+      ],
+      "visualHint": "左侧7张牌堆标注'底牌=关键牌(★)',箭头链:7张→七字循环→5张(位置3)→留一丢一→4张(位置1=顶部),每步小箭头连接"
+    },
+    {
+      "id": "scene_009",
+      "startTime": 193200,
+      "duration": 26200,
+      "segments": [
+        {
+          "text": "如果是六张牌呢",
+          "relativeStart": 0,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "经过操作关键牌同样会到达顶部",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "五张六张七张",
+          "relativeStart": 6800,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "无论起点是什么",
+          "relativeStart": 9400,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "经过固定步骤后",
+          "relativeStart": 12600,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "关键牌都被传送到四张的顶部",
+          "relativeStart": 15600,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "然后顶四法则接管",
+          "relativeStart": 19200,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "确保它是最终的幸存者",
+          "relativeStart": 22400,
+          "relativeDuration": 2800
+        }
+      ],
+      "visualHint": "三个分支箭头从6张、5张、7张都汇入同一个'4张顶部(★)'终点,标注'无论起点→同一终点',顶四法则图标接管"
+    },
+    {
+      "id": "scene_010",
+      "startTime": 219400,
+      "duration": 18800,
+      "segments": [
+        {
+          "text": "而七字真言的长度",
+          "relativeStart": 0,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "恰好是实现这个传送的关键参数",
+          "relativeStart": 3000,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "数字4、7、8这些看起来随意的数字",
+          "relativeStart": 6400,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "都和二的幂次有关",
+          "relativeStart": 9600,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "约瑟夫问题在二的幂次下",
+          "relativeStart": 12400,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "有特别简洁的解",
+          "relativeStart": 15400,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "中央数字4、7、8大字高亮,旁边写2²=4、2³=8,箭头连接,底部板书'二的幂次→约瑟夫简洁解',周围散落二进制符号"
+    },
+    {
+      "id": "scene_011",
+      "startTime": 238200,
+      "duration": 39200,
+      "segments": [
+        {
+          "text": "整个魔术的本质是",
+          "relativeStart": 0,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "先通过撕牌的对称性",
+          "relativeStart": 3000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "把一对匹配的牌控制到顶和底",
+          "relativeStart": 6200,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "再通过精心设计的操作次数",
+          "relativeStart": 9600,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "把关键牌传送到必然幸存的位置",
+          "relativeStart": 13000,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "看似是你的选择",
+          "relativeStart": 17000,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "实则是数学的必然",
+          "relativeStart": 19800,
+          "relativeDuration": 2200
+        },
+        {
+          "text": "每一个看似随机的步骤",
+          "relativeStart": 22400,
+          "relativeDuration": 3400
+        },
+        {
+          "text": "背后都有精确的数字保驾护航",
+          "relativeStart": 26000,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "下次再看魔术表演",
+          "relativeStart": 30000,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "别只盯着手法",
+          "relativeStart": 33000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "最厉害的手法有时写在数学课本里",
+          "relativeStart": 35600,
+          "relativeDuration": 3600
+        }
+      ],
+      "visualHint": "左侧撕牌对称性图示(8张牌周期排列),中间操作次数箭头链(7→5→4),右侧关键牌到达幸存位置(★),底部总结大字'看似你的选择=数学的必然',右下角一本翻开写着'约瑟夫问题'的数学课本"
+    }
+  ]
+}

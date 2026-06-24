@@ -1,0 +1,61 @@
+title: "AI 编程里的 Skill、MCP、Agent 到底是什么"
+slug: "ai-coding-concepts"
+status: generated
+
+source:
+  reference_video: "reference/reference.mp4"
+  reference_subtitle: "reference/original.srt"
+  notes: "拉片报告见 reference/lapian-report.md"
+
+rewrite:
+  script: "rewrite/rewrite.md"
+  srt: "rewrite/rewrite.srt"
+  notes: "rewrite/rewrite-notes.md"
+  structure_comparison: "rewrite/structure-comparison.md"
+
+route:
+  selected: "whiteboard"
+  selected_at: "2026-06-22"
+  reason: "白板手绘适合科普概念讲解；用户明确要求去掉抓包/请求层细节，用原理代替。v02 在 v01 基础上补历史演进/MCP 不淘汰/MCP-Skill 配合/鼓励式收尾。"
+
+outputs:
+  primary_schema: "outputs.platforms"
+  version: 2
+  platforms:
+    xiaohongshu:
+      platform: "xiaohongshu"
+      aspect_ratio: "9:16"
+      date: "2026-06-22"
+      status: "generated"
+      video: "../../dist/2026-06-22/xiaohongshu/AI编程里的Skill-MCP-Agent到底是什么/AI编程里的Skill-MCP-Agent到底是什么-小红书-9x16-v02.mp4"
+      subtitle: "../../dist/2026-06-22/xiaohongshu/AI编程里的Skill-MCP-Agent到底是什么/AI编程里的Skill-MCP-Agent到底是什么-小红书-9x16-v02.srt"
+      cover: "../../dist/2026-06-22/xiaohongshu/AI编程里的Skill-MCP-Agent到底是什么/AI编程里的Skill-MCP-Agent到底是什么-封面-v02.png"
+      notes: "v02 白板 9:16 竖屏，时长 5:11，12 个分镜（v01 是 9 镜头 3:01）。v01 已归档 archive/ai-coding-concepts/<时间戳>/。"
+    douyin:
+      platform: "douyin"
+      aspect_ratio: "3:4"
+      date: ""
+      status: "skipped"
+      notes: "本次只生成小红书 9:16，未生成抖音版本。"
+    bilibili:
+      platform: "bilibili"
+      aspect_ratio: "16:9"
+      date: ""
+      status: "skipped"
+      notes: "本次只生成小红书 9:16，未生成 B 站版本。"
+
+production:
+  master:
+    review_url: ""
+    status: "completed"
+    notes: "用户指示跳过审核门禁直接生成最终视频；图片审核走 REVIEW_MODE=auto-pass。"
+  review:
+    status: "skipped"
+    reviewer: ""
+    notes: "用户指示本集不设审核环节，直接出片。"
+    approved_platforms:
+      - xiaohongshu
+
+archive:
+  latest_archive: "archive/ai-coding-concepts/20260622-2149/"
+  policy: "Archive old dist before replacing current formal deliverables."

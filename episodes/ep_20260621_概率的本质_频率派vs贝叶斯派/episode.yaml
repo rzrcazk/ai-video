@@ -1,0 +1,96 @@
+status: platforms_generated
+created_at: 2026-06-21
+updated_at: '2026-06-22'
+episode: ep_20260621_概率的本质_频率派vs贝叶斯派
+title: 当我们在说"概率"时，说的到底是什么？
+route: whiteboard
+srt_audio_overlap_fix:
+  applied_at: '2026-06-22'
+  reason: 抖音 v01 字幕导入剪映 TTS 配音时出现前后两条字幕音频重叠（42/111 cue 窗口不够读完），最严重处为 cue 109 "我们的选择也许正处在决定与随机之间" 等。
+  method: 拉长溢出 cue 窗口至字数/4.5字秒+200ms，后续 cue 顺延，强制 100ms gap。
+  before: {duration_ms: 267000, overflow_cues: 42, overflow_total_ms: 28036}
+  after:  {duration_ms: 294932, overflow_cues: 0,  overflow_total_ms: 0}
+  affected_files:
+    - dist/2026-06-22/douyin/频率派vs贝叶斯派/频率派vs贝叶斯派-抖音-3x4-v01.srt
+    - dist/2026-06-22/bilibili/频率派vs贝叶斯派/频率派vs贝叶斯派-B站-16x9-v01.srt
+  backups:
+    - dist/2026-06-22/douyin/频率派vs贝叶斯派/频率派vs贝叶斯派-抖音-3x4-v01.srt.bak-v01-overlap
+    - dist/2026-06-22/bilibili/频率派vs贝叶斯派/频率派vs贝叶斯派-B站-16x9-v01.srt.bak-v01-overlap
+  video_status_note: MP4 仍是 16:9 母板（266s），新 SRT 4:55，超出部分需在剪映中拉伸视频或保留黑场；视频文件本身未变。
+source:
+  reference_video: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/reference/概率的本质是什么？频率派 vs 贝叶斯派视角：两种应对不确定性的哲学.mp4
+  reference_srt: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/reference/概率的本质是什么？频率派 vs 贝叶斯派视角：两种应对不确定性的哲学.字幕.ai-zh.srt
+  raw_video_sha256: 065467b13dd88018acf271b222807903a0d1881e674f9db9803143c45dbd1e74
+rewrite:
+  narration: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/rewrite/narration.md
+  srt: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/rewrite/rewrite.srt
+  validation: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/rewrite/srt-validation.json
+  notes: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/rewrite/rewrite-notes.md
+  originality_checklist: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/rewrite/originality_checklist.md
+  cue_count: 111
+  duration_ms: 267000
+whiteboard:
+  image_mode: teaching-board
+  image_provider: jimeng
+  image_model: jimeng-5.0
+  aspect_ratio: '16:9'
+  target_width: 1920
+  target_height: 1080
+  storyboard: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/storyboard/storyboard.json
+  groups: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/storyboard/groups.json
+  prompts: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/storyboard/prompts.json
+  prompt_manifest: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/storyboard/prompt-manifest.json
+  image_dir: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image
+  video_segments: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/video_segments.json
+  scene_count: 22
+  douyin_image_dir: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/douyin/image
+  douyin_video_segments: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/douyin/video/video_segments.json
+  douyin_storyboard: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/douyin/storyboard/prompts.json
+production:
+  master:
+    video: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/master_whiteboard.mp4
+    video_size_bytes: 91897992
+    duration_ms: 266083
+    width: 1920
+    height: 1080
+    codec: h264
+    frame_rate: 60
+    review_url: http://127.0.0.1:8765/episode/ep_20260621_概率的本质_频率派vs贝叶斯派
+  review:
+    status: approved
+    submitted_at: '2026-06-22 21:36:00'
+    approved_platforms:
+    - bilibili
+    - douyin
+    rejected_scene_ids: []
+    notes: 用户确认跳过审核，直接生成 B 站 + 抖音两平台
+outputs:
+  platforms:
+    douyin:
+      status: generated
+      aspect_ratio: '3:4'
+      video: /Volumes/juanshen/github/ai-video/dist/2026-06-22/douyin/频率派vs贝叶斯派/频率派vs贝叶斯派-抖音-3x4-v01.mp4
+      srt: /Volumes/juanshen/github/ai-video/dist/2026-06-22/douyin/频率派vs贝叶斯派/频率派vs贝叶斯派-抖音-3x4-v01.srt
+      cover: /Volumes/juanshen/github/ai-video/dist/2026-06-22/douyin/频率派vs贝叶斯派/频率派vs贝叶斯派-封面.jpg
+      release_date: '2026-06-22'
+      topic: 频率派vs贝叶斯派
+    bilibili:
+      status: generated
+      aspect_ratio: '16:9'
+      video: /Volumes/juanshen/github/ai-video/dist/2026-06-22/bilibili/频率派vs贝叶斯派/频率派vs贝叶斯派-B站-16x9-v01.mp4
+      srt: /Volumes/juanshen/github/ai-video/dist/2026-06-22/bilibili/频率派vs贝叶斯派/频率派vs贝叶斯派-B站-16x9-v01.srt
+      cover: /Volumes/juanshen/github/ai-video/dist/2026-06-22/bilibili/频率派vs贝叶斯派/频率派vs贝叶斯派-封面.jpg
+      release_date: '2026-06-22'
+      topic: 频率派vs贝叶斯派
+    xiaohongshu:
+      status: skipped
+      aspect_ratio: '9:16'
+      not_generated_reason: 用户确认本轮不需要小红书版本（dist/2026-06-22/xiaohongshu 已被 AI编程里的Skill-MCP-Agent到底是什么 占用，下次发布可顺延到 2026-06-23）
+  source_rewrite_synced: true
+  source_rewrite_srt_fix:
+    applied_at: '2026-06-22'
+    file: episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/rewrite/rewrite.srt
+    before: {duration_ms: 267000, overflow_cues: 26}
+    after:  {duration_ms: 273606, overflow_cues: 0}
+    backup: episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/rewrite/rewrite.srt.bak
+    note: 与 dist/ 同步修复此源稿。两种修复结果总时长不同：dist/ 用 4.5cps 给发布版更松，源稿用 5.5cps 标准阈值。

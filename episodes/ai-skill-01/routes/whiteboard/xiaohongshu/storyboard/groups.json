@@ -1,0 +1,118 @@
+{
+  "groups": [
+    {
+      "sceneId": "scene_001",
+      "fromIndex": 1,
+      "toIndex": 5,
+      "visualHint": "竖屏白板开场，画出一个 AI 助手和两条对比路径：自动化工厂与反复解释，板书关键词：Skill"
+    },
+    {
+      "sceneId": "scene_002",
+      "fromIndex": 6,
+      "toIndex": 9,
+      "visualHint": "画出一本写着 Skill 的操作手册，旁边是 AI 助手图标，表示可调用的小工具包"
+    },
+    {
+      "sceneId": "scene_003",
+      "fromIndex": 10,
+      "toIndex": 13,
+      "visualHint": "白板上分出规则、脚本、素材三块，底部写问题：为什么需要 Skill"
+    },
+    {
+      "sceneId": "scene_004",
+      "fromIndex": 14,
+      "toIndex": 18,
+      "visualHint": "写文章任务流程图，包含主题、受众、结构、语气、字数、限制条件等短关键词"
+    },
+    {
+      "sceneId": "scene_005",
+      "fromIndex": 19,
+      "toIndex": 23,
+      "visualHint": "从普通提示词任务扩展到封面制作，画出文章卡片、标题、图片素材和生图接口"
+    },
+    {
+      "sceneId": "scene_006",
+      "fromIndex": 24,
+      "toIndex": 26,
+      "visualHint": "封面制作流程继续展开，强调代码、文件、素材三个元素被加入任务"
+    },
+    {
+      "sceneId": "scene_007",
+      "fromIndex": 27,
+      "toIndex": 30,
+      "visualHint": "自动发布文章场景，画出平台接口、发布字段、封面路径连接到发布按钮"
+    },
+    {
+      "sceneId": "scene_008",
+      "fromIndex": 31,
+      "toIndex": 34,
+      "visualHint": "完整工作流图：写文章、做封面、自动发布、失败重试形成闭环"
+    },
+    {
+      "sceneId": "scene_009",
+      "fromIndex": 35,
+      "toIndex": 38,
+      "visualHint": "画出重复劳动的场景，一堆重复说明箭头指向 AI，然后用 Skill 作为解决方案"
+    },
+    {
+      "sceneId": "scene_010",
+      "fromIndex": 39,
+      "toIndex": 42,
+      "visualHint": "Skill 说明书打开，里面写协作规则，AI 在合适任务时读取说明书"
+    },
+    {
+      "sceneId": "scene_011",
+      "fromIndex": 43,
+      "toIndex": 47,
+      "visualHint": "工作流说明书四象限：判断任务、执行顺序、读取文件、错误处理"
+    },
+    {
+      "sceneId": "scene_012",
+      "fromIndex": 48,
+      "toIndex": 51,
+      "visualHint": "画出 SKILL.md 文件卡片，突出 name 与 description 两个字段"
+    },
+    {
+      "sceneId": "scene_013",
+      "fromIndex": 52,
+      "toIndex": 55,
+      "visualHint": "解释 name 是名字，description 是触发条件，箭头指向使用场景"
+    },
+    {
+      "sceneId": "scene_014",
+      "fromIndex": 56,
+      "toIndex": 59,
+      "visualHint": "成熟 Skill 的目录结构开始展开，强调不是一篇很长的说明文"
+    },
+    {
+      "sceneId": "scene_015",
+      "fromIndex": 60,
+      "toIndex": 63,
+      "visualHint": "目录树包含 scripts、assets、references，分别连接脚本、模板素材、详细规范"
+    },
+    {
+      "sceneId": "scene_016",
+      "fromIndex": 64,
+      "toIndex": 66,
+      "visualHint": "好处一：AI 执行更稳定，画出稳定流程线和减少重复理解的标记"
+    },
+    {
+      "sceneId": "scene_017",
+      "fromIndex": 67,
+      "toIndex": 69,
+      "visualHint": "好处二：节省 token，画出只先读取 name 与 description，需要时再读细节"
+    },
+    {
+      "sceneId": "scene_018",
+      "fromIndex": 70,
+      "toIndex": 74,
+      "visualHint": "三次原则：同类任务做过三次，重复说明步骤，就沉淀成 Skill"
+    },
+    {
+      "sceneId": "scene_019",
+      "fromIndex": 75,
+      "toIndex": 81,
+      "visualHint": "总结页，对比临时提示词和长期操作手册，最后画出稳定 AI 助手"
+    }
+  ]
+}

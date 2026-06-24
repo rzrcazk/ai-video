@@ -1,0 +1,94 @@
+{
+  "groups": [
+    {
+      "sceneId": "scene_001",
+      "fromIndex": 1,
+      "toIndex": 6,
+      "visualHint": "开场白板：标题“三门问题”，两扇门之间的问号，旁边写“直觉会骗人”。"
+    },
+    {
+      "sceneId": "scene_002",
+      "fromIndex": 7,
+      "toIndex": 12,
+      "visualHint": "画三扇编号门，门后用小图标表示一辆车和两只羊，观众手指向一号门。"
+    },
+    {
+      "sceneId": "scene_003",
+      "fromIndex": 13,
+      "toIndex": 20,
+      "visualHint": "主持人站在三扇门旁，打开一扇羊门，剩下两扇门高亮，出现“换不换？”"
+    },
+    {
+      "sceneId": "scene_004",
+      "fromIndex": 21,
+      "toIndex": 28,
+      "visualHint": "左右对比板书：直觉“五五开？”与正确结论“换门=2/3”。"
+    },
+    {
+      "sceneId": "scene_005",
+      "fromIndex": 29,
+      "toIndex": 34,
+      "visualHint": "主持人带着答案开门的信息流图，羊门被排除，概率箭头指向未开门。"
+    },
+    {
+      "sceneId": "scene_006",
+      "fromIndex": 35,
+      "toIndex": 45,
+      "visualHint": "三种情况表格第一行：车在一号，换门从车到羊，标注“换会输”。"
+    },
+    {
+      "sceneId": "scene_007",
+      "fromIndex": 46,
+      "toIndex": 52,
+      "visualHint": "三种情况表格第二行：车在二号，主持人开三号羊门，换到二号赢。"
+    },
+    {
+      "sceneId": "scene_008",
+      "fromIndex": 53,
+      "toIndex": 59,
+      "visualHint": "三种情况表格第三行：车在三号，主持人开二号羊门，换到三号赢。"
+    },
+    {
+      "sceneId": "scene_009",
+      "fromIndex": 60,
+      "toIndex": 67,
+      "visualHint": "完整三行胜负表，换门一输两赢，不换一赢两输，标出1/3和2/3。"
+    },
+    {
+      "sceneId": "scene_010",
+      "fromIndex": 68,
+      "toIndex": 75,
+      "visualHint": "概率分组图：你选的门占1/3，另外两门合计2/3，开羊门后箭头转移到唯一未开门。"
+    },
+    {
+      "sceneId": "scene_011",
+      "fromIndex": 76,
+      "toIndex": 84,
+      "visualHint": "二十扇门放大示意，观众先选一扇，剩余十九扇作为一个大概率区域。"
+    },
+    {
+      "sceneId": "scene_012",
+      "fromIndex": 85,
+      "toIndex": 92,
+      "visualHint": "主持人连续打开十八扇羊门，剩下一扇未开门承接19/20概率，标注约95%。"
+    },
+    {
+      "sceneId": "scene_013",
+      "fromIndex": 93,
+      "toIndex": 99,
+      "visualHint": "一百扇门极简矩阵，手中门标1%，另一扇未开门标99%。"
+    },
+    {
+      "sceneId": "scene_014",
+      "fromIndex": 100,
+      "toIndex": 108,
+      "visualHint": "规则条件卡片：知道答案、一定开羊门、给换门机会，三条打勾。"
+    },
+    {
+      "sceneId": "scene_015",
+      "fromIndex": 109,
+      "toIndex": 116,
+      "visualHint": "结尾总结板书：不换=押第一次蒙中，换=押第一次没蒙中；最终大字“换”。"
+    }
+  ]
+}

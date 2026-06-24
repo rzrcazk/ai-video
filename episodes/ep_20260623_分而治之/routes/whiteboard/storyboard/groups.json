@@ -1,0 +1,112 @@
+{
+  "groups": [
+    {
+      "sceneId": "scene_001",
+      "fromIndex": 1,
+      "toIndex": 9,
+      "visualHint": "杂乱房间画面，散落的衣物和物品，问号图标，分治二字逐渐显现"
+    },
+    {
+      "sceneId": "scene_002",
+      "fromIndex": 10,
+      "toIndex": 17,
+      "visualHint": "大问题盒子拆开成三个小问题盒子，分别打勾后合并成大勾"
+    },
+    {
+      "sceneId": "scene_003",
+      "fromIndex": 18,
+      "toIndex": 23,
+      "visualHint": "图书馆管理员站在堆满书的还书处，困惑表情，100本书堆成小山"
+    },
+    {
+      "sceneId": "scene_004",
+      "fromIndex": 24,
+      "toIndex": 30,
+      "visualHint": "100本书分成4摞：文学、科技、历史、艺术，每摞25本，箭头指向书架"
+    },
+    {
+      "sceneId": "scene_005",
+      "fromIndex": 31,
+      "toIndex": 41,
+      "visualHint": "文学类30本书继续分成4小堆：A-F、G-L、M-R、S-Z，每堆7-8本"
+    },
+    {
+      "sceneId": "scene_006",
+      "fromIndex": 42,
+      "toIndex": 48,
+      "visualHint": "快递包裹层层拆解：大箱→中箱→小箱→礼物，逐层打开"
+    },
+    {
+      "sceneId": "scene_007",
+      "fromIndex": 49,
+      "toIndex": 63,
+      "visualHint": "4摞排好序的书（文学、科技、历史、艺术）合并到书架，书架整齐排列"
+    },
+    {
+      "sceneId": "scene_008",
+      "fromIndex": 64,
+      "toIndex": 74,
+      "visualHint": "8×8棋盘，右下角缺一格，31张骨牌，问号覆盖63格"
+    },
+    {
+      "sceneId": "scene_009",
+      "fromIndex": 75,
+      "toIndex": 81,
+      "visualHint": "数字63分解为31×2+1，骨牌无法覆盖，红叉标记"
+    },
+    {
+      "sceneId": "scene_010",
+      "fromIndex": 82,
+      "toIndex": 95,
+      "visualHint": "棋盘分成4个4×4象限，中心放L型骨牌，每个象限缺一格"
+    },
+    {
+      "sceneId": "scene_011",
+      "fromIndex": 96,
+      "toIndex": 104,
+      "visualHint": "4×4继续分成2×2再分成1×1，递归树状结构，最终合并完成棋盘"
+    },
+    {
+      "sceneId": "scene_012",
+      "fromIndex": 105,
+      "toIndex": 110,
+      "visualHint": "复杂问题（大问号）分解成多个简单问题（小问号），逐个打勾后合并成大勾"
+    },
+    {
+      "sceneId": "scene_013",
+      "fromIndex": 111,
+      "toIndex": 125,
+      "visualHint": "计算机图标，快速排序、归并排序、二分查找图标，1000数字排序对比：50万次vs1万次"
+    },
+    {
+      "sceneId": "scene_014",
+      "fromIndex": 126,
+      "toIndex": 138,
+      "visualHint": "三个问题气泡：1.能拆开吗？2.能独立解决吗？3.能合并吗？箭头连接"
+    },
+    {
+      "sceneId": "scene_015",
+      "fromIndex": 139,
+      "toIndex": 146,
+      "visualHint": "问题拆不开的示意图，小问题相互影响的连接线，警告图标"
+    },
+    {
+      "sceneId": "scene_016",
+      "fromIndex": 147,
+      "toIndex": 158,
+      "visualHint": "100人淘汰赛树状图：100人→50人→25人...→冠军，比赛场次标注"
+    },
+    {
+      "sceneId": "scene_017",
+      "fromIndex": 159,
+      "toIndex": 173,
+      "visualHint": "100人淘汰到1人需要99场比赛的简单示意图，淘汰箭头"
+    },
+    {
+      "sceneId": "scene_018",
+      "fromIndex": 174,
+      "toIndex": 180,
+      "visualHint": "思维教练形象，下期再见文字，思考气泡"
+    }
+  ]
+}

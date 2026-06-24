@@ -1,0 +1,2106 @@
+objc[9694]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1081443a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x110a6c3a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9694]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1081443f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x110a6c3f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406047628_01.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2632 个格子, 11 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 24440ms (24.440s) = 1467帧
+  动画: 21.450s (1287帧), 停留: 3.000s (180帧)
+  线稿: 858帧, 上色: 429帧 (2:1)
+  skip_rate=4, 线稿格子数: 3432, 上色格子数: 1716
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2632, 目标帧: 858
+  进度: 3% (100/2632)
+  进度: 7% (200/2632)
+  进度: 11% (300/2632)
+  进度: 15% (400/2632)
+  进度: 18% (500/2632)
+  进度: 22% (600/2632)
+  进度: 26% (700/2632)
+  进度: 30% (800/2632)
+  进度: 34% (900/2632)
+  进度: 37% (1000/2632)
+  进度: 41% (1100/2632)
+  进度: 45% (1200/2632)
+  进度: 49% (1300/2632)
+  进度: 53% (1400/2632)
+  进度: 56% (1500/2632)
+  进度: 60% (1600/2632)
+  进度: 64% (1700/2632)
+  进度: 68% (1800/2632)
+  进度: 72% (1900/2632)
+  进度: 75% (2000/2632)
+  进度: 79% (2100/2632)
+  进度: 83% (2200/2632)
+  进度: 87% (2300/2632)
+  进度: 91% (2400/2632)
+  进度: 94% (2500/2632)
+  进度: 98% (2600/2632)
+  绘制完成，共 2632 步, 写入 858 帧
+
+开始上色阶段...
+  上色格子数: 2632 (笔刷半径: 50px, 目标帧: 429)
+  上色进度: 3%
+  上色进度: 7%
+  上色进度: 11%
+  上色进度: 15%
+  上色进度: 18%
+  上色进度: 22%
+  上色进度: 26%
+  上色进度: 30%
+  上色进度: 34%
+  上色进度: 37%
+  上色进度: 41%
+  上色进度: 45%
+  上色进度: 49%
+  上色进度: 53%
+  上色进度: 56%
+  上色进度: 60%
+  上色进度: 64%
+  上色进度: 68%
+  上色进度: 72%
+  上色进度: 75%
+  上色进度: 79%
+  上色进度: 83%
+  上色进度: 87%
+  上色进度: 91%
+  上色进度: 94%
+  上色进度: 98%
+  上色完成，共 2632 步, 写入 429 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110412.mp4
+  耗时: 5.5秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110412_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110412_h264.mp4
+  文件大小: 9.3 MB
+==================================================
+完成!
+objc[9701]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x107d9c3a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1100583a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9701]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x107d9c3f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1100583f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406047630_02.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2038 个格子, 9 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 31234ms (31.234s) = 1874帧
+  动画: 28.233s (1694帧), 停留: 3.000s (180帧)
+  线稿: 1129帧, 上色: 565帧 (2:1)
+  skip_rate=4, 线稿格子数: 4516, 上色格子数: 2260
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2038, 目标帧: 1129
+  进度: 4% (100/2038)
+  进度: 9% (200/2038)
+  进度: 14% (300/2038)
+  进度: 19% (400/2038)
+  进度: 24% (500/2038)
+  进度: 29% (600/2038)
+  进度: 34% (700/2038)
+  进度: 39% (800/2038)
+  进度: 44% (900/2038)
+  进度: 49% (1000/2038)
+  进度: 53% (1100/2038)
+  进度: 58% (1200/2038)
+  进度: 63% (1300/2038)
+  进度: 68% (1400/2038)
+  进度: 73% (1500/2038)
+  进度: 78% (1600/2038)
+  进度: 83% (1700/2038)
+  进度: 88% (1800/2038)
+  进度: 93% (1900/2038)
+  进度: 98% (2000/2038)
+  绘制完成，共 2038 步, 写入 1129 帧
+
+开始上色阶段...
+  上色格子数: 2038 (笔刷半径: 50px, 目标帧: 565)
+  上色进度: 4%
+  上色进度: 9%
+  上色进度: 14%
+  上色进度: 19%
+  上色进度: 24%
+  上色进度: 29%
+  上色进度: 34%
+  上色进度: 39%
+  上色进度: 44%
+  上色进度: 49%
+  上色进度: 53%
+  上色进度: 58%
+  上色进度: 63%
+  上色进度: 68%
+  上色进度: 73%
+  上色进度: 78%
+  上色进度: 83%
+  上色进度: 88%
+  上色进度: 93%
+  上色进度: 98%
+  上色完成，共 2038 步, 写入 564 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110421.mp4
+  耗时: 5.2秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110421_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110421_h264.mp4
+  文件大小: 9.2 MB
+==================================================
+完成!
+objc[9705]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1032a83a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1109d03a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9705]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1032a83f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1109d03f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406047630_03.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2488 个格子, 6 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 30480ms (30.480s) = 1829帧
+  动画: 27.483s (1649帧), 停留: 3.000s (180帧)
+  线稿: 1099帧, 上色: 550帧 (2:1)
+  skip_rate=4, 线稿格子数: 4396, 上色格子数: 2200
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2488, 目标帧: 1099
+  进度: 4% (100/2488)
+  进度: 8% (200/2488)
+  进度: 12% (300/2488)
+  进度: 16% (400/2488)
+  进度: 20% (500/2488)
+  进度: 24% (600/2488)
+  进度: 28% (700/2488)
+  进度: 32% (800/2488)
+  进度: 36% (900/2488)
+  进度: 40% (1000/2488)
+  进度: 44% (1100/2488)
+  进度: 48% (1200/2488)
+  进度: 52% (1300/2488)
+  进度: 56% (1400/2488)
+  进度: 60% (1500/2488)
+  进度: 64% (1600/2488)
+  进度: 68% (1700/2488)
+  进度: 72% (1800/2488)
+  进度: 76% (1900/2488)
+  进度: 80% (2000/2488)
+  进度: 84% (2100/2488)
+  进度: 88% (2200/2488)
+  进度: 92% (2300/2488)
+  进度: 96% (2400/2488)
+  绘制完成，共 2488 步, 写入 1098 帧
+
+开始上色阶段...
+  上色格子数: 2488 (笔刷半径: 50px, 目标帧: 550)
+  上色进度: 4%
+  上色进度: 8%
+  上色进度: 12%
+  上色进度: 16%
+  上色进度: 20%
+  上色进度: 24%
+  上色进度: 28%
+  上色进度: 32%
+  上色进度: 36%
+  上色进度: 40%
+  上色进度: 44%
+  上色进度: 48%
+  上色进度: 52%
+  上色进度: 56%
+  上色进度: 60%
+  上色进度: 64%
+  上色进度: 68%
+  上色进度: 72%
+  上色进度: 76%
+  上色进度: 80%
+  上色进度: 84%
+  上色进度: 88%
+  上色进度: 92%
+  上色进度: 96%
+  上色完成，共 2488 步, 写入 550 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110429.mp4
+  耗时: 5.7秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110429_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110429_h264.mp4
+  文件大小: 10.5 MB
+==================================================
+完成!
+objc[9707]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1098f03a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1121f03a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9707]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1098f03f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1121f03f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406047631_04.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2080 个格子, 4 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 24180ms (24.180s) = 1451帧
+  动画: 21.183s (1271帧), 停留: 3.000s (180帧)
+  线稿: 847帧, 上色: 424帧 (2:1)
+  skip_rate=4, 线稿格子数: 3388, 上色格子数: 1696
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2080, 目标帧: 847
+  进度: 4% (100/2080)
+  进度: 9% (200/2080)
+  进度: 14% (300/2080)
+  进度: 19% (400/2080)
+  进度: 24% (500/2080)
+  进度: 28% (600/2080)
+  进度: 33% (700/2080)
+  进度: 38% (800/2080)
+  进度: 43% (900/2080)
+  进度: 48% (1000/2080)
+  进度: 52% (1100/2080)
+  进度: 57% (1200/2080)
+  进度: 62% (1300/2080)
+  进度: 67% (1400/2080)
+  进度: 72% (1500/2080)
+  进度: 76% (1600/2080)
+  进度: 81% (1700/2080)
+  进度: 86% (1800/2080)
+  进度: 91% (1900/2080)
+  进度: 96% (2000/2080)
+  绘制完成，共 2080 步, 写入 846 帧
+
+开始上色阶段...
+  上色格子数: 2080 (笔刷半径: 50px, 目标帧: 424)
+  上色进度: 4%
+  上色进度: 9%
+  上色进度: 14%
+  上色进度: 19%
+  上色进度: 24%
+  上色进度: 28%
+  上色进度: 33%
+  上色进度: 38%
+  上色进度: 43%
+  上色进度: 48%
+  上色进度: 52%
+  上色进度: 57%
+  上色进度: 62%
+  上色进度: 67%
+  上色进度: 72%
+  上色进度: 76%
+  上色进度: 81%
+  上色进度: 86%
+  上色进度: 91%
+  上色进度: 96%
+  上色完成，共 2080 步, 写入 423 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110438.mp4
+  耗时: 4.8秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110438_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110438_h264.mp4
+  文件大小: 7.3 MB
+==================================================
+完成!
+objc[9739]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x106a4c3a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x10eb943a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9739]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x106a4c3f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x10eb943f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406047631_05.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2811 个格子, 6 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 27480ms (27.480s) = 1649帧
+  动画: 24.483s (1469帧), 停留: 3.000s (180帧)
+  线稿: 979帧, 上色: 490帧 (2:1)
+  skip_rate=4, 线稿格子数: 3916, 上色格子数: 1960
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2811, 目标帧: 979
+  进度: 3% (100/2811)
+  进度: 7% (200/2811)
+  进度: 10% (300/2811)
+  进度: 14% (400/2811)
+  进度: 17% (500/2811)
+  进度: 21% (600/2811)
+  进度: 24% (700/2811)
+  进度: 28% (800/2811)
+  进度: 32% (900/2811)
+  进度: 35% (1000/2811)
+  进度: 39% (1100/2811)
+  进度: 42% (1200/2811)
+  进度: 46% (1300/2811)
+  进度: 49% (1400/2811)
+  进度: 53% (1500/2811)
+  进度: 56% (1600/2811)
+  进度: 60% (1700/2811)
+  进度: 64% (1800/2811)
+  进度: 67% (1900/2811)
+  进度: 71% (2000/2811)
+  进度: 74% (2100/2811)
+  进度: 78% (2200/2811)
+  进度: 81% (2300/2811)
+  进度: 85% (2400/2811)
+  进度: 88% (2500/2811)
+  进度: 92% (2600/2811)
+  进度: 96% (2700/2811)
+  进度: 99% (2800/2811)
+  绘制完成，共 2811 步, 写入 979 帧
+
+开始上色阶段...
+  上色格子数: 2811 (笔刷半径: 50px, 目标帧: 490)
+  上色进度: 3%
+  上色进度: 7%
+  上色进度: 10%
+  上色进度: 14%
+  上色进度: 17%
+  上色进度: 21%
+  上色进度: 24%
+  上色进度: 28%
+  上色进度: 32%
+  上色进度: 35%
+  上色进度: 39%
+  上色进度: 42%
+  上色进度: 46%
+  上色进度: 49%
+  上色进度: 53%
+  上色进度: 56%
+  上色进度: 60%
+  上色进度: 64%
+  上色进度: 67%
+  上色进度: 71%
+  上色进度: 74%
+  上色进度: 78%
+  上色进度: 81%
+  上色进度: 85%
+  上色进度: 88%
+  上色进度: 92%
+  上色进度: 96%
+  上色进度: 99%
+  上色完成，共 2811 步, 写入 490 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110446.mp4
+  耗时: 6.1秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110446_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110446_h264.mp4
+  文件大小: 10.4 MB
+==================================================
+完成!
+objc[9745]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x100b703a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x10d3ec3a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9745]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x100b703f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x10d3ec3f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406047631_06.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2309 个格子, 15 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 18400ms (18.400s) = 1104帧
+  动画: 15.400s (924帧), 停留: 3.000s (180帧)
+  线稿: 616帧, 上色: 308帧 (2:1)
+  skip_rate=4, 线稿格子数: 2464, 上色格子数: 1232
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2309, 目标帧: 616
+  进度: 4% (100/2309)
+  进度: 8% (200/2309)
+  进度: 12% (300/2309)
+  进度: 17% (400/2309)
+  进度: 21% (500/2309)
+  进度: 25% (600/2309)
+  进度: 30% (700/2309)
+  进度: 34% (800/2309)
+  进度: 38% (900/2309)
+  进度: 43% (1000/2309)
+  进度: 47% (1100/2309)
+  进度: 51% (1200/2309)
+  进度: 56% (1300/2309)
+  进度: 60% (1400/2309)
+  进度: 64% (1500/2309)
+  进度: 69% (1600/2309)
+  进度: 73% (1700/2309)
+  进度: 77% (1800/2309)
+  进度: 82% (1900/2309)
+  进度: 86% (2000/2309)
+  进度: 90% (2100/2309)
+  进度: 95% (2200/2309)
+  进度: 99% (2300/2309)
+  绘制完成，共 2309 步, 写入 615 帧
+
+开始上色阶段...
+  上色格子数: 2309 (笔刷半径: 50px, 目标帧: 308)
+  上色进度: 4%
+  上色进度: 8%
+  上色进度: 12%
+  上色进度: 17%
+  上色进度: 21%
+  上色进度: 25%
+  上色进度: 30%
+  上色进度: 34%
+  上色进度: 38%
+  上色进度: 43%
+  上色进度: 47%
+  上色进度: 51%
+  上色进度: 56%
+  上色进度: 60%
+  上色进度: 64%
+  上色进度: 69%
+  上色进度: 73%
+  上色进度: 77%
+  上色进度: 82%
+  上色进度: 86%
+  上色进度: 90%
+  上色进度: 95%
+  上色进度: 99%
+  上色完成，共 2309 步, 写入 307 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110455.mp4
+  耗时: 4.6秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110455_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110455_h264.mp4
+  文件大小: 5.8 MB
+==================================================
+完成!
+objc[9766]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1067143a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x10f05c3a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9766]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1067143f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x10f05c3f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406047631_07.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 3245 个格子, 4 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 30480ms (30.480s) = 1829帧
+  动画: 27.483s (1649帧), 停留: 3.000s (180帧)
+  线稿: 1099帧, 上色: 550帧 (2:1)
+  skip_rate=4, 线稿格子数: 4396, 上色格子数: 2200
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 3245, 目标帧: 1099
+  进度: 3% (100/3245)
+  进度: 6% (200/3245)
+  进度: 9% (300/3245)
+  进度: 12% (400/3245)
+  进度: 15% (500/3245)
+  进度: 18% (600/3245)
+  进度: 21% (700/3245)
+  进度: 24% (800/3245)
+  进度: 27% (900/3245)
+  进度: 30% (1000/3245)
+  进度: 33% (1100/3245)
+  进度: 36% (1200/3245)
+  进度: 40% (1300/3245)
+  进度: 43% (1400/3245)
+  进度: 46% (1500/3245)
+  进度: 49% (1600/3245)
+  进度: 52% (1700/3245)
+  进度: 55% (1800/3245)
+  进度: 58% (1900/3245)
+  进度: 61% (2000/3245)
+  进度: 64% (2100/3245)
+  进度: 67% (2200/3245)
+  进度: 70% (2300/3245)
+  进度: 73% (2400/3245)
+  进度: 77% (2500/3245)
+  进度: 80% (2600/3245)
+  进度: 83% (2700/3245)
+  进度: 86% (2800/3245)
+  进度: 89% (2900/3245)
+  进度: 92% (3000/3245)
+  进度: 95% (3100/3245)
+  进度: 98% (3200/3245)
+  绘制完成，共 3245 步, 写入 1099 帧
+
+开始上色阶段...
+  上色格子数: 3245 (笔刷半径: 50px, 目标帧: 550)
+  上色进度: 3%
+  上色进度: 6%
+  上色进度: 9%
+  上色进度: 12%
+  上色进度: 15%
+  上色进度: 18%
+  上色进度: 21%
+  上色进度: 24%
+  上色进度: 27%
+  上色进度: 30%
+  上色进度: 33%
+  上色进度: 36%
+  上色进度: 40%
+  上色进度: 43%
+  上色进度: 46%
+  上色进度: 49%
+  上色进度: 52%
+  上色进度: 55%
+  上色进度: 58%
+  上色进度: 61%
+  上色进度: 64%
+  上色进度: 67%
+  上色进度: 70%
+  上色进度: 73%
+  上色进度: 77%
+  上色进度: 80%
+  上色进度: 83%
+  上色进度: 86%
+  上色进度: 89%
+  上色进度: 92%
+  上色进度: 95%
+  上色进度: 98%
+  上色完成，共 3245 步, 写入 549 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110501.mp4
+  耗时: 6.9秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110501_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110501_h264.mp4
+  文件大小: 12.1 MB
+==================================================
+完成!
+objc[9779]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1069c83a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x10f0083a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9779]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1069c83f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x10f0083f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406047631_08.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2955 个格子, 2 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 18120ms (18.120s) = 1087帧
+  动画: 15.117s (907帧), 停留: 3.000s (180帧)
+  线稿: 605帧, 上色: 302帧 (2:1)
+  skip_rate=4, 线稿格子数: 2420, 上色格子数: 1208
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2955, 目标帧: 605
+  进度: 3% (100/2955)
+  进度: 6% (200/2955)
+  进度: 10% (300/2955)
+  进度: 13% (400/2955)
+  进度: 16% (500/2955)
+  进度: 20% (600/2955)
+  进度: 23% (700/2955)
+  进度: 27% (800/2955)
+  进度: 30% (900/2955)
+  进度: 33% (1000/2955)
+  进度: 37% (1100/2955)
+  进度: 40% (1200/2955)
+  进度: 43% (1300/2955)
+  进度: 47% (1400/2955)
+  进度: 50% (1500/2955)
+  进度: 54% (1600/2955)
+  进度: 57% (1700/2955)
+  进度: 60% (1800/2955)
+  进度: 64% (1900/2955)
+  进度: 67% (2000/2955)
+  进度: 71% (2100/2955)
+  进度: 74% (2200/2955)
+  进度: 77% (2300/2955)
+  进度: 81% (2400/2955)
+  进度: 84% (2500/2955)
+  进度: 87% (2600/2955)
+  进度: 91% (2700/2955)
+  进度: 94% (2800/2955)
+  进度: 98% (2900/2955)
+  绘制完成，共 2955 步, 写入 605 帧
+
+开始上色阶段...
+  上色格子数: 2955 (笔刷半径: 50px, 目标帧: 302)
+  上色进度: 3%
+  上色进度: 6%
+  上色进度: 10%
+  上色进度: 13%
+  上色进度: 16%
+  上色进度: 20%
+  上色进度: 23%
+  上色进度: 27%
+  上色进度: 30%
+  上色进度: 33%
+  上色进度: 37%
+  上色进度: 40%
+  上色进度: 43%
+  上色进度: 47%
+  上色进度: 50%
+  上色进度: 54%
+  上色进度: 57%
+  上色进度: 60%
+  上色进度: 64%
+  上色进度: 67%
+  上色进度: 71%
+  上色进度: 74%
+  上色进度: 77%
+  上色进度: 81%
+  上色进度: 84%
+  上色进度: 87%
+  上色进度: 91%
+  上色进度: 94%
+  上色进度: 98%
+  上色完成，共 2955 步, 写入 302 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110512.mp4
+  耗时: 5.6秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110512_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110512_h264.mp4
+  文件大小: 7.6 MB
+==================================================
+完成!
+objc[9781]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x107cf03a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1106343a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9781]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x107cf03f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1106343f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406047631_09.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2376 个格子, 10 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 18400ms (18.400s) = 1104帧
+  动画: 15.400s (924帧), 停留: 3.000s (180帧)
+  线稿: 616帧, 上色: 308帧 (2:1)
+  skip_rate=4, 线稿格子数: 2464, 上色格子数: 1232
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2376, 目标帧: 616
+  进度: 4% (100/2376)
+  进度: 8% (200/2376)
+  进度: 12% (300/2376)
+  进度: 16% (400/2376)
+  进度: 21% (500/2376)
+  进度: 25% (600/2376)
+  进度: 29% (700/2376)
+  进度: 33% (800/2376)
+  进度: 37% (900/2376)
+  进度: 42% (1000/2376)
+  进度: 46% (1100/2376)
+  进度: 50% (1200/2376)
+  进度: 54% (1300/2376)
+  进度: 58% (1400/2376)
+  进度: 63% (1500/2376)
+  进度: 67% (1600/2376)
+  进度: 71% (1700/2376)
+  进度: 75% (1800/2376)
+  进度: 79% (1900/2376)
+  进度: 84% (2000/2376)
+  进度: 88% (2100/2376)
+  进度: 92% (2200/2376)
+  进度: 96% (2300/2376)
+  绘制完成，共 2376 步, 写入 615 帧
+
+开始上色阶段...
+  上色格子数: 2376 (笔刷半径: 50px, 目标帧: 308)
+  上色进度: 4%
+  上色进度: 8%
+  上色进度: 12%
+  上色进度: 16%
+  上色进度: 21%
+  上色进度: 25%
+  上色进度: 29%
+  上色进度: 33%
+  上色进度: 37%
+  上色进度: 42%
+  上色进度: 46%
+  上色进度: 50%
+  上色进度: 54%
+  上色进度: 58%
+  上色进度: 63%
+  上色进度: 67%
+  上色进度: 71%
+  上色进度: 75%
+  上色进度: 79%
+  上色进度: 84%
+  上色进度: 88%
+  上色进度: 92%
+  上色进度: 96%
+  上色完成，共 2376 步, 写入 307 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110520.mp4
+  耗时: 4.7秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110520_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110520_h264.mp4
+  文件大小: 6.3 MB
+==================================================
+完成!
+objc[9785]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x109dec3a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1121283a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9785]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x109dec3f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1121283f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406047631_10.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2300 个格子, 7 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 18140ms (18.140s) = 1089帧
+  动画: 15.150s (909帧), 停留: 3.000s (180帧)
+  线稿: 606帧, 上色: 303帧 (2:1)
+  skip_rate=4, 线稿格子数: 2424, 上色格子数: 1212
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2300, 目标帧: 606
+  进度: 4% (100/2300)
+  进度: 8% (200/2300)
+  进度: 13% (300/2300)
+  进度: 17% (400/2300)
+  进度: 21% (500/2300)
+  进度: 26% (600/2300)
+  进度: 30% (700/2300)
+  进度: 34% (800/2300)
+  进度: 39% (900/2300)
+  进度: 43% (1000/2300)
+  进度: 47% (1100/2300)
+  进度: 52% (1200/2300)
+  进度: 56% (1300/2300)
+  进度: 60% (1400/2300)
+  进度: 65% (1500/2300)
+  进度: 69% (1600/2300)
+  进度: 73% (1700/2300)
+  进度: 78% (1800/2300)
+  进度: 82% (1900/2300)
+  进度: 86% (2000/2300)
+  进度: 91% (2100/2300)
+  进度: 95% (2200/2300)
+  进度: 100% (2300/2300)
+  绘制完成，共 2300 步, 写入 606 帧
+
+开始上色阶段...
+  上色格子数: 2300 (笔刷半径: 50px, 目标帧: 303)
+  上色进度: 4%
+  上色进度: 8%
+  上色进度: 13%
+  上色进度: 17%
+  上色进度: 21%
+  上色进度: 26%
+  上色进度: 30%
+  上色进度: 34%
+  上色进度: 39%
+  上色进度: 43%
+  上色进度: 47%
+  上色进度: 52%
+  上色进度: 56%
+  上色进度: 60%
+  上色进度: 65%
+  上色进度: 69%
+  上色进度: 73%
+  上色进度: 78%
+  上色进度: 82%
+  上色进度: 86%
+  上色进度: 91%
+  上色进度: 95%
+  上色进度: 100%
+  上色完成，共 2300 步, 写入 303 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110527.mp4
+  耗时: 4.5秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110527_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110527_h264.mp4
+  文件大小: 5.9 MB
+==================================================
+完成!
+objc[9787]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x107f283a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1102643a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9787]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x107f283f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1102643f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406093461_11.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2687 个格子, 6 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 12360ms (12.360s) = 741帧
+  动画: 9.350s (561帧), 停留: 3.000s (180帧)
+  线稿: 374帧, 上色: 187帧 (2:1)
+  skip_rate=4, 线稿格子数: 1496, 上色格子数: 748
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2687, 目标帧: 374
+  进度: 3% (100/2687)
+  进度: 7% (200/2687)
+  进度: 11% (300/2687)
+  进度: 14% (400/2687)
+  进度: 18% (500/2687)
+  进度: 22% (600/2687)
+  进度: 26% (700/2687)
+  进度: 29% (800/2687)
+  进度: 33% (900/2687)
+  进度: 37% (1000/2687)
+  进度: 40% (1100/2687)
+  进度: 44% (1200/2687)
+  进度: 48% (1300/2687)
+  进度: 52% (1400/2687)
+  进度: 55% (1500/2687)
+  进度: 59% (1600/2687)
+  进度: 63% (1700/2687)
+  进度: 66% (1800/2687)
+  进度: 70% (1900/2687)
+  进度: 74% (2000/2687)
+  进度: 78% (2100/2687)
+  进度: 81% (2200/2687)
+  进度: 85% (2300/2687)
+  进度: 89% (2400/2687)
+  进度: 93% (2500/2687)
+  进度: 96% (2600/2687)
+  绘制完成，共 2687 步, 写入 374 帧
+
+开始上色阶段...
+  上色格子数: 2687 (笔刷半径: 50px, 目标帧: 187)
+  上色进度: 3%
+  上色进度: 7%
+  上色进度: 11%
+  上色进度: 14%
+  上色进度: 18%
+  上色进度: 22%
+  上色进度: 26%
+  上色进度: 29%
+  上色进度: 33%
+  上色进度: 37%
+  上色进度: 40%
+  上色进度: 44%
+  上色进度: 48%
+  上色进度: 52%
+  上色进度: 55%
+  上色进度: 59%
+  上色进度: 63%
+  上色进度: 66%
+  上色进度: 70%
+  上色进度: 74%
+  上色进度: 78%
+  上色进度: 81%
+  上色进度: 85%
+  上色进度: 89%
+  上色进度: 93%
+  上色进度: 96%
+  上色完成，共 2687 步, 写入 187 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110533.mp4
+  耗时: 4.8秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110533_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110533_h264.mp4
+  文件大小: 4.7 MB
+==================================================
+完成!
+objc[9788]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1084183a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1110403a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9788]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1084183f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x1110403f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406099344_12.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2049 个格子, 15 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 21140ms (21.140s) = 1269帧
+  动画: 18.150s (1089帧), 停留: 3.000s (180帧)
+  线稿: 726帧, 上色: 363帧 (2:1)
+  skip_rate=4, 线稿格子数: 2904, 上色格子数: 1452
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2049, 目标帧: 726
+  进度: 4% (100/2049)
+  进度: 9% (200/2049)
+  进度: 14% (300/2049)
+  进度: 19% (400/2049)
+  进度: 24% (500/2049)
+  进度: 29% (600/2049)
+  进度: 34% (700/2049)
+  进度: 39% (800/2049)
+  进度: 43% (900/2049)
+  进度: 48% (1000/2049)
+  进度: 53% (1100/2049)
+  进度: 58% (1200/2049)
+  进度: 63% (1300/2049)
+  进度: 68% (1400/2049)
+  进度: 73% (1500/2049)
+  进度: 78% (1600/2049)
+  进度: 82% (1700/2049)
+  进度: 87% (1800/2049)
+  进度: 92% (1900/2049)
+  进度: 97% (2000/2049)
+  绘制完成，共 2049 步, 写入 725 帧
+
+开始上色阶段...
+  上色格子数: 2049 (笔刷半径: 50px, 目标帧: 363)
+  上色进度: 4%
+  上色进度: 9%
+  上色进度: 14%
+  上色进度: 19%
+  上色进度: 24%
+  上色进度: 29%
+  上色进度: 34%
+  上色进度: 39%
+  上色进度: 43%
+  上色进度: 48%
+  上色进度: 53%
+  上色进度: 58%
+  上色进度: 63%
+  上色进度: 68%
+  上色进度: 73%
+  上色进度: 78%
+  上色进度: 82%
+  上色进度: 87%
+  上色进度: 92%
+  上色进度: 97%
+  上色完成，共 2049 步, 写入 362 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110540.mp4
+  耗时: 4.3秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110540_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110540_h264.mp4
+  文件大小: 6.3 MB
+==================================================
+完成!
+objc[9796]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x102fc43a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x10f9403a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9796]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x102fc43f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x10f9403f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406102625_13.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2920 个格子, 3 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 18400ms (18.400s) = 1104帧
+  动画: 15.400s (924帧), 停留: 3.000s (180帧)
+  线稿: 616帧, 上色: 308帧 (2:1)
+  skip_rate=4, 线稿格子数: 2464, 上色格子数: 1232
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2920, 目标帧: 616
+  进度: 3% (100/2920)
+  进度: 6% (200/2920)
+  进度: 10% (300/2920)
+  进度: 13% (400/2920)
+  进度: 17% (500/2920)
+  进度: 20% (600/2920)
+  进度: 23% (700/2920)
+  进度: 27% (800/2920)
+  进度: 30% (900/2920)
+  进度: 34% (1000/2920)
+  进度: 37% (1100/2920)
+  进度: 41% (1200/2920)
+  进度: 44% (1300/2920)
+  进度: 47% (1400/2920)
+  进度: 51% (1500/2920)
+  进度: 54% (1600/2920)
+  进度: 58% (1700/2920)
+  进度: 61% (1800/2920)
+  进度: 65% (1900/2920)
+  进度: 68% (2000/2920)
+  进度: 71% (2100/2920)
+  进度: 75% (2200/2920)
+  进度: 78% (2300/2920)
+  进度: 82% (2400/2920)
+  进度: 85% (2500/2920)
+  进度: 89% (2600/2920)
+  进度: 92% (2700/2920)
+  进度: 95% (2800/2920)
+  进度: 99% (2900/2920)
+  绘制完成，共 2920 步, 写入 615 帧
+
+开始上色阶段...
+  上色格子数: 2920 (笔刷半径: 50px, 目标帧: 308)
+  上色进度: 3%
+  上色进度: 6%
+  上色进度: 10%
+  上色进度: 13%
+  上色进度: 17%
+  上色进度: 20%
+  上色进度: 23%
+  上色进度: 27%
+  上色进度: 30%
+  上色进度: 34%
+  上色进度: 37%
+  上色进度: 41%
+  上色进度: 44%
+  上色进度: 47%
+  上色进度: 51%
+  上色进度: 54%
+  上色进度: 58%
+  上色进度: 61%
+  上色进度: 65%
+  上色进度: 68%
+  上色进度: 71%
+  上色进度: 75%
+  上色进度: 78%
+  上色进度: 82%
+  上色进度: 85%
+  上色进度: 89%
+  上色进度: 92%
+  上色进度: 95%
+  上色进度: 99%
+  上色完成，共 2920 步, 写入 307 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110547.mp4
+  耗时: 5.6秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110547_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110547_h264.mp4
+  文件大小: 7.3 MB
+==================================================
+完成!
+objc[9801]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x108c4c3a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x110f883a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9801]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x108c4c3f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x110f883f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406102628_14.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2970 个格子, 4 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 15100ms (15.100s) = 906帧
+  动画: 12.100s (726帧), 停留: 3.000s (180帧)
+  线稿: 484帧, 上色: 242帧 (2:1)
+  skip_rate=4, 线稿格子数: 1936, 上色格子数: 968
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2970, 目标帧: 484
+  进度: 3% (100/2970)
+  进度: 6% (200/2970)
+  进度: 10% (300/2970)
+  进度: 13% (400/2970)
+  进度: 16% (500/2970)
+  进度: 20% (600/2970)
+  进度: 23% (700/2970)
+  进度: 26% (800/2970)
+  进度: 30% (900/2970)
+  进度: 33% (1000/2970)
+  进度: 37% (1100/2970)
+  进度: 40% (1200/2970)
+  进度: 43% (1300/2970)
+  进度: 47% (1400/2970)
+  进度: 50% (1500/2970)
+  进度: 53% (1600/2970)
+  进度: 57% (1700/2970)
+  进度: 60% (1800/2970)
+  进度: 63% (1900/2970)
+  进度: 67% (2000/2970)
+  进度: 70% (2100/2970)
+  进度: 74% (2200/2970)
+  进度: 77% (2300/2970)
+  进度: 80% (2400/2970)
+  进度: 84% (2500/2970)
+  进度: 87% (2600/2970)
+  进度: 90% (2700/2970)
+  进度: 94% (2800/2970)
+  进度: 97% (2900/2970)
+  绘制完成，共 2970 步, 写入 484 帧
+
+开始上色阶段...
+  上色格子数: 2970 (笔刷半径: 50px, 目标帧: 242)
+  上色进度: 3%
+  上色进度: 6%
+  上色进度: 10%
+  上色进度: 13%
+  上色进度: 16%
+  上色进度: 20%
+  上色进度: 23%
+  上色进度: 26%
+  上色进度: 30%
+  上色进度: 33%
+  上色进度: 37%
+  上色进度: 40%
+  上色进度: 43%
+  上色进度: 47%
+  上色进度: 50%
+  上色进度: 53%
+  上色进度: 57%
+  上色进度: 60%
+  上色进度: 63%
+  上色进度: 67%
+  上色进度: 70%
+  上色进度: 74%
+  上色进度: 77%
+  上色进度: 80%
+  上色进度: 84%
+  上色进度: 87%
+  上色进度: 90%
+  上色进度: 94%
+  上色进度: 97%
+  上色完成，共 2970 步, 写入 242 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110554.mp4
+  耗时: 5.4秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110554_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110554_h264.mp4
+  文件大小: 6.2 MB
+==================================================
+完成!
+objc[9803]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x10a9e43a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x111d2c3a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9803]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x10a9e43f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x111d2c3f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406103709_15.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2448 个格子, 14 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 18400ms (18.400s) = 1104帧
+  动画: 15.400s (924帧), 停留: 3.000s (180帧)
+  线稿: 616帧, 上色: 308帧 (2:1)
+  skip_rate=4, 线稿格子数: 2464, 上色格子数: 1232
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2448, 目标帧: 616
+  进度: 4% (100/2448)
+  进度: 8% (200/2448)
+  进度: 12% (300/2448)
+  进度: 16% (400/2448)
+  进度: 20% (500/2448)
+  进度: 24% (600/2448)
+  进度: 28% (700/2448)
+  进度: 32% (800/2448)
+  进度: 36% (900/2448)
+  进度: 40% (1000/2448)
+  进度: 44% (1100/2448)
+  进度: 49% (1200/2448)
+  进度: 53% (1300/2448)
+  进度: 57% (1400/2448)
+  进度: 61% (1500/2448)
+  进度: 65% (1600/2448)
+  进度: 69% (1700/2448)
+  进度: 73% (1800/2448)
+  进度: 77% (1900/2448)
+  进度: 81% (2000/2448)
+  进度: 85% (2100/2448)
+  进度: 89% (2200/2448)
+  进度: 93% (2300/2448)
+  进度: 98% (2400/2448)
+  绘制完成，共 2448 步, 写入 615 帧
+
+开始上色阶段...
+  上色格子数: 2448 (笔刷半径: 50px, 目标帧: 308)
+  上色进度: 4%
+  上色进度: 8%
+  上色进度: 12%
+  上色进度: 16%
+  上色进度: 20%
+  上色进度: 24%
+  上色进度: 28%
+  上色进度: 32%
+  上色进度: 36%
+  上色进度: 40%
+  上色进度: 44%
+  上色进度: 49%
+  上色进度: 53%
+  上色进度: 57%
+  上色进度: 61%
+  上色进度: 65%
+  上色进度: 69%
+  上色进度: 73%
+  上色进度: 77%
+  上色进度: 81%
+  上色进度: 85%
+  上色进度: 89%
+  上色进度: 93%
+  上色进度: 98%
+  上色完成，共 2448 步, 写入 307 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110602.mp4
+  耗时: 4.9秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110602_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110602_h264.mp4
+  文件大小: 6.4 MB
+==================================================
+完成!
+objc[9806]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x109e2c3a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x111fc03a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9806]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x109e2c3f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x111fc03f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406103711_16.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2482 个格子, 10 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 15616ms (15.616s) = 937帧
+  动画: 12.617s (757帧), 停留: 3.000s (180帧)
+  线稿: 505帧, 上色: 252帧 (2:1)
+  skip_rate=4, 线稿格子数: 2020, 上色格子数: 1008
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2482, 目标帧: 505
+  进度: 4% (100/2482)
+  进度: 8% (200/2482)
+  进度: 12% (300/2482)
+  进度: 16% (400/2482)
+  进度: 20% (500/2482)
+  进度: 24% (600/2482)
+  进度: 28% (700/2482)
+  进度: 32% (800/2482)
+  进度: 36% (900/2482)
+  进度: 40% (1000/2482)
+  进度: 44% (1100/2482)
+  进度: 48% (1200/2482)
+  进度: 52% (1300/2482)
+  进度: 56% (1400/2482)
+  进度: 60% (1500/2482)
+  进度: 64% (1600/2482)
+  进度: 68% (1700/2482)
+  进度: 72% (1800/2482)
+  进度: 76% (1900/2482)
+  进度: 80% (2000/2482)
+  进度: 84% (2100/2482)
+  进度: 88% (2200/2482)
+  进度: 92% (2300/2482)
+  进度: 96% (2400/2482)
+  绘制完成，共 2482 步, 写入 504 帧
+
+开始上色阶段...
+  上色格子数: 2482 (笔刷半径: 50px, 目标帧: 252)
+  上色进度: 4%
+  上色进度: 8%
+  上色进度: 12%
+  上色进度: 16%
+  上色进度: 20%
+  上色进度: 24%
+  上色进度: 28%
+  上色进度: 32%
+  上色进度: 36%
+  上色进度: 40%
+  上色进度: 44%
+  上色进度: 48%
+  上色进度: 52%
+  上色进度: 56%
+  上色进度: 60%
+  上色进度: 64%
+  上色进度: 68%
+  上色进度: 72%
+  上色进度: 76%
+  上色进度: 80%
+  上色进度: 84%
+  上色进度: 88%
+  上色进度: 92%
+  上色进度: 96%
+  上色完成，共 2482 步, 写入 251 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110609.mp4
+  耗时: 4.7秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110609_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110609_h264.mp4
+  文件大小: 5.8 MB
+==================================================
+完成!
+objc[9808]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1038dc3a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x110e983a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9808]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1038dc3f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x110e983f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406105416_17.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2303 个格子, 13 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 12360ms (12.360s) = 741帧
+  动画: 9.350s (561帧), 停留: 3.000s (180帧)
+  线稿: 374帧, 上色: 187帧 (2:1)
+  skip_rate=4, 线稿格子数: 1496, 上色格子数: 748
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2303, 目标帧: 374
+  进度: 4% (100/2303)
+  进度: 8% (200/2303)
+  进度: 13% (300/2303)
+  进度: 17% (400/2303)
+  进度: 21% (500/2303)
+  进度: 26% (600/2303)
+  进度: 30% (700/2303)
+  进度: 34% (800/2303)
+  进度: 39% (900/2303)
+  进度: 43% (1000/2303)
+  进度: 47% (1100/2303)
+  进度: 52% (1200/2303)
+  进度: 56% (1300/2303)
+  进度: 60% (1400/2303)
+  进度: 65% (1500/2303)
+  进度: 69% (1600/2303)
+  进度: 73% (1700/2303)
+  进度: 78% (1800/2303)
+  进度: 82% (1900/2303)
+  进度: 86% (2000/2303)
+  进度: 91% (2100/2303)
+  进度: 95% (2200/2303)
+  进度: 99% (2300/2303)
+  绘制完成，共 2303 步, 写入 373 帧
+
+开始上色阶段...
+  上色格子数: 2303 (笔刷半径: 50px, 目标帧: 187)
+  上色进度: 4%
+  上色进度: 8%
+  上色进度: 13%
+  上色进度: 17%
+  上色进度: 21%
+  上色进度: 26%
+  上色进度: 30%
+  上色进度: 34%
+  上色进度: 39%
+  上色进度: 43%
+  上色进度: 47%
+  上色进度: 52%
+  上色进度: 56%
+  上色进度: 60%
+  上色进度: 65%
+  上色进度: 69%
+  上色进度: 73%
+  上色进度: 78%
+  上色进度: 82%
+  上色进度: 86%
+  上色进度: 91%
+  上色进度: 95%
+  上色进度: 99%
+  上色完成，共 2303 步, 写入 186 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110616.mp4
+  耗时: 4.2秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110616_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110616_h264.mp4
+  文件大小: 4.3 MB
+==================================================
+完成!
+objc[9809]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1050503a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x111dd83a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9809]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1050503f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x111dd83f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406106313_18.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 3436 个格子, 2 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 15100ms (15.100s) = 906帧
+  动画: 12.100s (726帧), 停留: 3.000s (180帧)
+  线稿: 484帧, 上色: 242帧 (2:1)
+  skip_rate=4, 线稿格子数: 1936, 上色格子数: 968
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 3436, 目标帧: 484
+  进度: 2% (100/3436)
+  进度: 5% (200/3436)
+  进度: 8% (300/3436)
+  进度: 11% (400/3436)
+  进度: 14% (500/3436)
+  进度: 17% (600/3436)
+  进度: 20% (700/3436)
+  进度: 23% (800/3436)
+  进度: 26% (900/3436)
+  进度: 29% (1000/3436)
+  进度: 32% (1100/3436)
+  进度: 34% (1200/3436)
+  进度: 37% (1300/3436)
+  进度: 40% (1400/3436)
+  进度: 43% (1500/3436)
+  进度: 46% (1600/3436)
+  进度: 49% (1700/3436)
+  进度: 52% (1800/3436)
+  进度: 55% (1900/3436)
+  进度: 58% (2000/3436)
+  进度: 61% (2100/3436)
+  进度: 64% (2200/3436)
+  进度: 66% (2300/3436)
+  进度: 69% (2400/3436)
+  进度: 72% (2500/3436)
+  进度: 75% (2600/3436)
+  进度: 78% (2700/3436)
+  进度: 81% (2800/3436)
+  进度: 84% (2900/3436)
+  进度: 87% (3000/3436)
+  进度: 90% (3100/3436)
+  进度: 93% (3200/3436)
+  进度: 96% (3300/3436)
+  进度: 98% (3400/3436)
+  绘制完成，共 3436 步, 写入 484 帧
+
+开始上色阶段...
+  上色格子数: 3436 (笔刷半径: 50px, 目标帧: 242)
+  上色进度: 2%
+  上色进度: 5%
+  上色进度: 8%
+  上色进度: 11%
+  上色进度: 14%
+  上色进度: 17%
+  上色进度: 20%
+  上色进度: 23%
+  上色进度: 26%
+  上色进度: 29%
+  上色进度: 32%
+  上色进度: 34%
+  上色进度: 37%
+  上色进度: 40%
+  上色进度: 43%
+  上色进度: 46%
+  上色进度: 49%
+  上色进度: 52%
+  上色进度: 55%
+  上色进度: 58%
+  上色进度: 61%
+  上色进度: 64%
+  上色进度: 66%
+  上色进度: 69%
+  上色进度: 72%
+  上色进度: 75%
+  上色进度: 78%
+  上色进度: 81%
+  上色进度: 84%
+  上色进度: 87%
+  上色进度: 90%
+  上色进度: 93%
+  上色进度: 96%
+  上色进度: 98%
+  上色完成，共 3436 步, 写入 242 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110622.mp4
+  耗时: 6.2秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110622_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110622_h264.mp4
+  文件大小: 7.2 MB
+==================================================
+完成!
+objc[9811]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x10a3543a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x112b383a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9811]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x10a3543f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x112b383f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406107096_19.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2866 个格子, 5 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 12380ms (12.380s) = 743帧
+  动画: 9.383s (563帧), 停留: 3.000s (180帧)
+  线稿: 375帧, 上色: 188帧 (2:1)
+  skip_rate=4, 线稿格子数: 1500, 上色格子数: 752
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2866, 目标帧: 375
+  进度: 3% (100/2866)
+  进度: 6% (200/2866)
+  进度: 10% (300/2866)
+  进度: 13% (400/2866)
+  进度: 17% (500/2866)
+  进度: 20% (600/2866)
+  进度: 24% (700/2866)
+  进度: 27% (800/2866)
+  进度: 31% (900/2866)
+  进度: 34% (1000/2866)
+  进度: 38% (1100/2866)
+  进度: 41% (1200/2866)
+  进度: 45% (1300/2866)
+  进度: 48% (1400/2866)
+  进度: 52% (1500/2866)
+  进度: 55% (1600/2866)
+  进度: 59% (1700/2866)
+  进度: 62% (1800/2866)
+  进度: 66% (1900/2866)
+  进度: 69% (2000/2866)
+  进度: 73% (2100/2866)
+  进度: 76% (2200/2866)
+  进度: 80% (2300/2866)
+  进度: 83% (2400/2866)
+  进度: 87% (2500/2866)
+  进度: 90% (2600/2866)
+  进度: 94% (2700/2866)
+  进度: 97% (2800/2866)
+  绘制完成，共 2866 步, 写入 375 帧
+
+开始上色阶段...
+  上色格子数: 2866 (笔刷半径: 50px, 目标帧: 188)
+  上色进度: 3%
+  上色进度: 6%
+  上色进度: 10%
+  上色进度: 13%
+  上色进度: 17%
+  上色进度: 20%
+  上色进度: 24%
+  上色进度: 27%
+  上色进度: 31%
+  上色进度: 34%
+  上色进度: 38%
+  上色进度: 41%
+  上色进度: 45%
+  上色进度: 48%
+  上色进度: 52%
+  上色进度: 55%
+  上色进度: 59%
+  上色进度: 62%
+  上色进度: 66%
+  上色进度: 69%
+  上色进度: 73%
+  上色进度: 76%
+  上色进度: 80%
+  上色进度: 83%
+  上色进度: 87%
+  上色进度: 90%
+  上色进度: 94%
+  上色进度: 97%
+  上色完成，共 2866 步, 写入 187 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110630.mp4
+  耗时: 5.3秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110630_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110630_h264.mp4
+  文件大小: 5.1 MB
+==================================================
+完成!
+objc[9813]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x10aa483a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x112d843a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9813]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x10aa483f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x112d843f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406114586_20.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2875 个格子, 13 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 18120ms (18.120s) = 1087帧
+  动画: 15.117s (907帧), 停留: 3.000s (180帧)
+  线稿: 605帧, 上色: 302帧 (2:1)
+  skip_rate=4, 线稿格子数: 2420, 上色格子数: 1208
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2875, 目标帧: 605
+  进度: 3% (100/2875)
+  进度: 6% (200/2875)
+  进度: 10% (300/2875)
+  进度: 13% (400/2875)
+  进度: 17% (500/2875)
+  进度: 20% (600/2875)
+  进度: 24% (700/2875)
+  进度: 27% (800/2875)
+  进度: 31% (900/2875)
+  进度: 34% (1000/2875)
+  进度: 38% (1100/2875)
+  进度: 41% (1200/2875)
+  进度: 45% (1300/2875)
+  进度: 48% (1400/2875)
+  进度: 52% (1500/2875)
+  进度: 55% (1600/2875)
+  进度: 59% (1700/2875)
+  进度: 62% (1800/2875)
+  进度: 66% (1900/2875)
+  进度: 69% (2000/2875)
+  进度: 73% (2100/2875)
+  进度: 76% (2200/2875)
+  进度: 80% (2300/2875)
+  进度: 83% (2400/2875)
+  进度: 86% (2500/2875)
+  进度: 90% (2600/2875)
+  进度: 93% (2700/2875)
+  进度: 97% (2800/2875)
+  绘制完成，共 2875 步, 写入 604 帧
+
+开始上色阶段...
+  上色格子数: 2875 (笔刷半径: 50px, 目标帧: 302)
+  上色进度: 3%
+  上色进度: 6%
+  上色进度: 10%
+  上色进度: 13%
+  上色进度: 17%
+  上色进度: 20%
+  上色进度: 24%
+  上色进度: 27%
+  上色进度: 31%
+  上色进度: 34%
+  上色进度: 38%
+  上色进度: 41%
+  上色进度: 45%
+  上色进度: 48%
+  上色进度: 52%
+  上色进度: 55%
+  上色进度: 59%
+  上色进度: 62%
+  上色进度: 66%
+  上色进度: 69%
+  上色进度: 73%
+  上色进度: 76%
+  上色进度: 80%
+  上色进度: 83%
+  上色进度: 86%
+  上色进度: 90%
+  上色进度: 93%
+  上色进度: 97%
+  上色完成，共 2875 步, 写入 302 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110637.mp4
+  耗时: 5.6秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110637_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110637_h264.mp4
+  文件大小: 6.9 MB
+==================================================
+完成!
+objc[9815]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1089043a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x110c343a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9815]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1089043f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x110c343f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406149784_21.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2903 个格子, 3 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 12080ms (12.080s) = 725帧
+  动画: 9.083s (545帧), 停留: 3.000s (180帧)
+  线稿: 363帧, 上色: 182帧 (2:1)
+  skip_rate=4, 线稿格子数: 1452, 上色格子数: 728
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2903, 目标帧: 363
+  进度: 3% (100/2903)
+  进度: 6% (200/2903)
+  进度: 10% (300/2903)
+  进度: 13% (400/2903)
+  进度: 17% (500/2903)
+  进度: 20% (600/2903)
+  进度: 24% (700/2903)
+  进度: 27% (800/2903)
+  进度: 31% (900/2903)
+  进度: 34% (1000/2903)
+  进度: 37% (1100/2903)
+  进度: 41% (1200/2903)
+  进度: 44% (1300/2903)
+  进度: 48% (1400/2903)
+  进度: 51% (1500/2903)
+  进度: 55% (1600/2903)
+  进度: 58% (1700/2903)
+  进度: 62% (1800/2903)
+  进度: 65% (1900/2903)
+  进度: 68% (2000/2903)
+  进度: 72% (2100/2903)
+  进度: 75% (2200/2903)
+  进度: 79% (2300/2903)
+  进度: 82% (2400/2903)
+  进度: 86% (2500/2903)
+  进度: 89% (2600/2903)
+  进度: 93% (2700/2903)
+  进度: 96% (2800/2903)
+  进度: 99% (2900/2903)
+  绘制完成，共 2903 步, 写入 362 帧
+
+开始上色阶段...
+  上色格子数: 2903 (笔刷半径: 50px, 目标帧: 182)
+  上色进度: 3%
+  上色进度: 6%
+  上色进度: 10%
+  上色进度: 13%
+  上色进度: 17%
+  上色进度: 20%
+  上色进度: 24%
+  上色进度: 27%
+  上色进度: 31%
+  上色进度: 34%
+  上色进度: 37%
+  上色进度: 41%
+  上色进度: 44%
+  上色进度: 48%
+  上色进度: 51%
+  上色进度: 55%
+  上色进度: 58%
+  上色进度: 62%
+  上色进度: 65%
+  上色进度: 68%
+  上色进度: 72%
+  上色进度: 75%
+  上色进度: 79%
+  上色进度: 82%
+  上色进度: 86%
+  上色进度: 89%
+  上色进度: 93%
+  上色进度: 96%
+  上色进度: 99%
+  上色完成，共 2903 步, 写入 181 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110645.mp4
+  耗时: 5.3秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110645_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110645_h264.mp4
+  文件大小: 5.3 MB
+==================================================
+完成!
+objc[9938]: Class AVFFrameReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1088e03a8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x110ee03a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[9938]: Class AVFAudioReceiver is implemented in both /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1088e03f8) and /Users/yanjuan/.codex/skills/whiteboard-animation/.venv/lib/python3.14/site-packages/av/.dylibs/libavdevice.62.3.101.dylib (0x110ee03f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/image/gpt_image_2_teaching-board_1781406154917_22.png
+  原始尺寸: 864x1536
+  目标尺寸: 600x1080
+
+预处理图片...
+  绘制顺序已生成: 2262 个格子, 8 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 8660ms (8.660s) = 519帧
+  动画: 5.650s (339帧), 停留: 3.000s (180帧)
+  线稿: 226帧, 上色: 113帧 (2:1)
+  skip_rate=4, 线稿格子数: 904, 上色格子数: 452
+
+开始生成动画 (split_len=10, skip_rate=4)...
+  网格总数: 108x60, 有内容的格子: 2262, 目标帧: 226
+  进度: 4% (100/2262)
+  进度: 8% (200/2262)
+  进度: 13% (300/2262)
+  进度: 17% (400/2262)
+  进度: 22% (500/2262)
+  进度: 26% (600/2262)
+  进度: 30% (700/2262)
+  进度: 35% (800/2262)
+  进度: 39% (900/2262)
+  进度: 44% (1000/2262)
+  进度: 48% (1100/2262)
+  进度: 53% (1200/2262)
+  进度: 57% (1300/2262)
+  进度: 61% (1400/2262)
+  进度: 66% (1500/2262)
+  进度: 70% (1600/2262)
+  进度: 75% (1700/2262)
+  进度: 79% (1800/2262)
+  进度: 83% (1900/2262)
+  进度: 88% (2000/2262)
+  进度: 92% (2100/2262)
+  进度: 97% (2200/2262)
+  绘制完成，共 2262 步, 写入 226 帧
+
+开始上色阶段...
+  上色格子数: 2262 (笔刷半径: 50px, 目标帧: 113)
+  上色进度: 4%
+  上色进度: 8%
+  上色进度: 13%
+  上色进度: 17%
+  上色进度: 22%
+  上色进度: 26%
+  上色进度: 30%
+  上色进度: 35%
+  上色进度: 39%
+  上色进度: 44%
+  上色进度: 48%
+  上色进度: 53%
+  上色进度: 57%
+  上色进度: 61%
+  上色进度: 66%
+  上色进度: 70%
+  上色进度: 75%
+  上色进度: 79%
+  上色进度: 83%
+  上色进度: 88%
+  上色进度: 92%
+  上色进度: 97%
+  上色完成，共 2262 步, 写入 113 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110653.mp4
+  耗时: 4.1秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110653_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video/vid_20260614_110653_h264.mp4
+  文件大小: 3.3 MB
+==================================================
+完成!
+============================================================
+批量白板手绘动画生成器 - 共 22 个任务
+============================================================
+
+============================================================
+[1/22] 处理: gpt_image_2_teaching-board_1781406047628_01.png (时长: 24440ms / 24.440s)
+============================================================
+
+完成: 第 1/22 个任务
+
+============================================================
+[2/22] 处理: gpt_image_2_teaching-board_1781406047630_02.png (时长: 31234ms / 31.234s)
+============================================================
+
+完成: 第 2/22 个任务
+
+============================================================
+[3/22] 处理: gpt_image_2_teaching-board_1781406047630_03.png (时长: 30480ms / 30.480s)
+============================================================
+
+完成: 第 3/22 个任务
+
+============================================================
+[4/22] 处理: gpt_image_2_teaching-board_1781406047631_04.png (时长: 24180ms / 24.180s)
+============================================================
+
+完成: 第 4/22 个任务
+
+============================================================
+[5/22] 处理: gpt_image_2_teaching-board_1781406047631_05.png (时长: 27480ms / 27.480s)
+============================================================
+
+完成: 第 5/22 个任务
+
+============================================================
+[6/22] 处理: gpt_image_2_teaching-board_1781406047631_06.png (时长: 18400ms / 18.400s)
+============================================================
+
+完成: 第 6/22 个任务
+
+============================================================
+[7/22] 处理: gpt_image_2_teaching-board_1781406047631_07.png (时长: 30480ms / 30.480s)
+============================================================
+
+完成: 第 7/22 个任务
+
+============================================================
+[8/22] 处理: gpt_image_2_teaching-board_1781406047631_08.png (时长: 18120ms / 18.120s)
+============================================================
+
+完成: 第 8/22 个任务
+
+============================================================
+[9/22] 处理: gpt_image_2_teaching-board_1781406047631_09.png (时长: 18400ms / 18.400s)
+============================================================
+
+完成: 第 9/22 个任务
+
+============================================================
+[10/22] 处理: gpt_image_2_teaching-board_1781406047631_10.png (时长: 18140ms / 18.140s)
+============================================================
+
+完成: 第 10/22 个任务
+
+============================================================
+[11/22] 处理: gpt_image_2_teaching-board_1781406093461_11.png (时长: 12360ms / 12.360s)
+============================================================
+
+完成: 第 11/22 个任务
+
+============================================================
+[12/22] 处理: gpt_image_2_teaching-board_1781406099344_12.png (时长: 21140ms / 21.140s)
+============================================================
+
+完成: 第 12/22 个任务
+
+============================================================
+[13/22] 处理: gpt_image_2_teaching-board_1781406102625_13.png (时长: 18400ms / 18.400s)
+============================================================
+
+完成: 第 13/22 个任务
+
+============================================================
+[14/22] 处理: gpt_image_2_teaching-board_1781406102628_14.png (时长: 15100ms / 15.100s)
+============================================================
+
+完成: 第 14/22 个任务
+
+============================================================
+[15/22] 处理: gpt_image_2_teaching-board_1781406103709_15.png (时长: 18400ms / 18.400s)
+============================================================
+
+完成: 第 15/22 个任务
+
+============================================================
+[16/22] 处理: gpt_image_2_teaching-board_1781406103711_16.png (时长: 15616ms / 15.616s)
+============================================================
+
+完成: 第 16/22 个任务
+
+============================================================
+[17/22] 处理: gpt_image_2_teaching-board_1781406105416_17.png (时长: 12360ms / 12.360s)
+============================================================
+
+完成: 第 17/22 个任务
+
+============================================================
+[18/22] 处理: gpt_image_2_teaching-board_1781406106313_18.png (时长: 15100ms / 15.100s)
+============================================================
+
+完成: 第 18/22 个任务
+
+============================================================
+[19/22] 处理: gpt_image_2_teaching-board_1781406107096_19.png (时长: 12380ms / 12.380s)
+============================================================
+
+完成: 第 19/22 个任务
+
+============================================================
+[20/22] 处理: gpt_image_2_teaching-board_1781406114586_20.png (时长: 18120ms / 18.120s)
+============================================================
+
+完成: 第 20/22 个任务
+
+============================================================
+[21/22] 处理: gpt_image_2_teaching-board_1781406149784_21.png (时长: 12080ms / 12.080s)
+============================================================
+
+完成: 第 21/22 个任务
+
+============================================================
+[22/22] 处理: gpt_image_2_teaching-board_1781406154917_22.png (时长: 8660ms / 8.660s)
+============================================================
+
+完成: 第 22/22 个任务
+
+============================================================
+批量生成完成 - 汇总
+============================================================
+  成功: 22/22
+
+输出目录: /Volumes/juanshen/github/ai-video/episodes/entropy-increase-law/routes/whiteboard/xiaohongshu-9x16-v02/video

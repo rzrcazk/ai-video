@@ -1,0 +1,120 @@
+{
+  "updated_at": "2026-06-24T20:38:11.310842",
+  "timing_source": "/Volumes/juanshen/github/ai-video/episodes/euler-formula/audio/tts_timing.json",
+  "old_total_duration_ms": 264480,
+  "new_total_duration_ms": 237120,
+  "changes": [
+    {
+      "scene_id": "scene_001",
+      "old_duration": 10720,
+      "new_duration": 8480,
+      "diff_ms": -2240,
+      "diff_pct": -20.9
+    },
+    {
+      "scene_id": "scene_002",
+      "old_duration": 12640,
+      "new_duration": 11520,
+      "diff_ms": -1120,
+      "diff_pct": -8.9
+    },
+    {
+      "scene_id": "scene_003",
+      "old_duration": 21120,
+      "new_duration": 15520,
+      "diff_ms": -5600,
+      "diff_pct": -26.5
+    },
+    {
+      "scene_id": "scene_004",
+      "old_duration": 22400,
+      "new_duration": 12640,
+      "diff_ms": -9760,
+      "diff_pct": -43.6
+    },
+    {
+      "scene_id": "scene_005",
+      "old_duration": 7520,
+      "new_duration": 7360,
+      "diff_ms": -160,
+      "diff_pct": -2.1
+    },
+    {
+      "scene_id": "scene_006",
+      "old_duration": 12160,
+      "new_duration": 12480,
+      "diff_ms": 320,
+      "diff_pct": 2.6
+    },
+    {
+      "scene_id": "scene_007",
+      "old_duration": 15840,
+      "new_duration": 13120,
+      "diff_ms": -2720,
+      "diff_pct": -17.2
+    },
+    {
+      "scene_id": "scene_008",
+      "old_duration": 19360,
+      "new_duration": 19840,
+      "diff_ms": 480,
+      "diff_pct": 2.5
+    },
+    {
+      "scene_id": "scene_009",
+      "old_duration": 13280,
+      "new_duration": 17440,
+      "diff_ms": 4160,
+      "diff_pct": 31.3
+    },
+    {
+      "scene_id": "scene_010",
+      "old_duration": 12640,
+      "new_duration": 13600,
+      "diff_ms": 960,
+      "diff_pct": 7.6
+    },
+    {
+      "scene_id": "scene_011",
+      "old_duration": 23360,
+      "new_duration": 19200,
+      "diff_ms": -4160,
+      "diff_pct": -17.8
+    },
+    {
+      "scene_id": "scene_012",
+      "old_duration": 16320,
+      "new_duration": 17920,
+      "diff_ms": 1600,
+      "diff_pct": 9.8
+    },
+    {
+      "scene_id": "scene_013",
+      "old_duration": 20320,
+      "new_duration": 19360,
+      "diff_ms": -960,
+      "diff_pct": -4.7
+    },
+    {
+      "scene_id": "scene_014",
+      "old_duration": 10720,
+      "new_duration": 8800,
+      "diff_ms": -1920,
+      "diff_pct": -17.9
+    },
+    {
+      "scene_id": "scene_015",
+      "old_duration": 20320,
+      "new_duration": 19520,
+      "diff_ms": -800,
+      "diff_pct": -3.9
+    },
+    {
+      "scene_id": "scene_016",
+      "old_duration": 25760,
+      "new_duration": 20320,
+      "diff_ms": -5440,
+      "diff_pct": -21.1
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "groups": [
+    {
+      "sceneId": "scene_001",
+      "fromIndex": 1,
+      "toIndex": 6,
+      "semanticTags": ["开场", "误区", "钩子"],
+      "visualHint": "竖屏大标题居中，先显示错误输入框，再翻转为核心判断"
+    },
+    {
+      "sceneId": "scene_002",
+      "fromIndex": 7,
+      "toIndex": 11,
+      "semanticTags": ["类比", "AI搭子"],
+      "visualHint": "中部双栏关系图，左侧用户想法，右侧 AI 工程搭子，中间用连接线展开"
+    },
+    {
+      "sceneId": "scene_003",
+      "fromIndex": 12,
+      "toIndex": 16,
+      "semanticTags": ["第一步", "聊清楚"],
+      "visualHint": "顶部步骤编号，三张问题卡依次入场，形成需求澄清清单"
+    },
+    {
+      "sceneId": "scene_004",
+      "fromIndex": 17,
+      "toIndex": 21,
+      "semanticTags": ["第二步", "需求文档"],
+      "visualHint": "文档面板展开，页面、按钮、输入、输出、异常以标签网格出现"
+    },
+    {
+      "sceneId": "scene_005",
+      "fromIndex": 22,
+      "toIndex": 25,
+      "semanticTags": ["第三步", "拆任务"],
+      "visualHint": "一个大需求拆成四个模块卡片，模块沿竖向流程线排列"
+    },
+    {
+      "sceneId": "scene_006",
+      "fromIndex": 26,
+      "toIndex": 29,
+      "semanticTags": ["第四步", "UI"],
+      "visualHint": "手机线框稿居中，颜色、字体、页面顺序、重点信息作为标注浮层出现"
+    },
+    {
+      "sceneId": "scene_007",
+      "fromIndex": 30,
+      "toIndex": 33,
+      "semanticTags": ["第五步", "代码设计"],
+      "visualHint": "前端、后端、数据、接口四块结构图从中轴展开"
+    },
+    {
+      "sceneId": "scene_008",
+      "fromIndex": 34,
+      "toIndex": 40,
+      "semanticTags": ["第六步", "第七步", "写代码", "修bug"],
+      "visualHint": "模块开发和 bug 修复组成循环图，运行、截图、报错、期待结果依次点亮"
+    },
+    {
+      "sceneId": "scene_009",
+      "fromIndex": 41,
+      "toIndex": 47,
+      "semanticTags": ["总结", "金句", "收藏"],
+      "visualHint": "三词核心表达、拆分、验证居中锁定，结尾出现收藏型金句"
+    }
+  ]
+}

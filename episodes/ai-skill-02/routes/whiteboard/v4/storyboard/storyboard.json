@@ -1,0 +1,447 @@
+{
+  "totalDuration": 184000,
+  "sceneCount": 17,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 300,
+      "duration": 20200,
+      "segments": [
+        {
+          "text": "你有没有这种感觉？",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "工具越攒越多，脑子越来越乱。",
+          "relativeStart": 2800,
+          "relativeDuration": 3100
+        },
+        {
+          "text": "让 AI 干活？好像永远只能套模板。",
+          "relativeStart": 6200,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "一次，两次，三次。",
+          "relativeStart": 9500,
+          "relativeDuration": 1800
+        },
+        {
+          "text": "全是同一张纸。",
+          "relativeStart": 11600,
+          "relativeDuration": 2300
+        },
+        {
+          "text": "今天，我请了一位小帮手。",
+          "relativeStart": 14200,
+          "relativeDuration": 2300
+        },
+        {
+          "text": "它不是新工具，是个会\"长本事\"的机器人。",
+          "relativeStart": 16800,
+          "relativeDuration": 3100
+        }
+      ],
+      "visualHint": "白板中央一个被一摞模板纸压得直不起腰的小人，旁边散落问号。镜头一转，一个圆头圆脑的小机器人从画外伸手拿走一张模板纸，小人眼睛一亮。色彩以暖橙、暖黄为主，背景浅米色。"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 20500,
+      "duration": 20700,
+      "segments": [
+        {
+          "text": "它长出来的每一块新本事，就叫一个技能。",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "一个技能，就像一个即插即用的小工具。",
+          "relativeStart": 3000,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "你装上什么，它就多会什么。",
+          "relativeStart": 6000,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "装翻译，它就能翻译。",
+          "relativeStart": 9000,
+          "relativeDuration": 2300
+        },
+        {
+          "text": "装画图，它就能画图。",
+          "relativeStart": 11600,
+          "relativeDuration": 2300
+        },
+        {
+          "text": "装定时提醒，它就能准时叫你。",
+          "relativeStart": 14200,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "完全不用动它的脑子，换换装备就行。",
+          "relativeStart": 17200,
+          "relativeDuration": 3100
+        }
+      ],
+      "visualHint": "小机器人站在舞台中央，胸口'长出'一块可插拔的拼图模块，模块上画一颗亮的小灯泡。三个小图标（对话气泡 / 画笔 / 闹钟）从模块上飞出环绕机器人。模块边缘有卡扣质感。"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 41200,
+      "duration": 6200,
+      "segments": [
+        {
+          "text": "那一个标准的小技能里，到底装了什么？",
+          "relativeStart": 0,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "它有五个最核心的零件。",
+          "relativeStart": 3000,
+          "relativeDuration": 2800
+        }
+      ],
+      "visualHint": "白板左侧一扇大木门（象征技能小屋），小机器人站在门边伸手准备推门。门半开，门内透出暖光。"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 47400,
+      "duration": 6400,
+      "segments": [
+        {
+          "text": "第一个，是一张写着自己名字的卡牌。",
+          "relativeStart": 0,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "就像工牌，挂在门口就是它的身份证。",
+          "relativeStart": 3200,
+          "relativeDuration": 2800
+        }
+      ],
+      "visualHint": "一个带挂钩的小卡牌（亮蓝色），标签上不写字。象征'技能身份证'。小卡牌孤立居中。"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 53800,
+      "duration": 6000,
+      "segments": [
+        {
+          "text": "第二个，是一本厚厚的说明书。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "翻开来，告诉机器人什么时候用、怎么用。",
+          "relativeStart": 2800,
+          "relativeDuration": 2800
+        }
+      ],
+      "visualHint": "一本翻开的厚书/手册（亮红色封面），扉页留白，无任何文字。书页摊开，光从书脊里透出。象征'说明书'。"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 59800,
+      "duration": 6000,
+      "segments": [
+        {
+          "text": "第三个，是一只能干活的工具箱。",
+          "relativeStart": 0,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "里面装着真正去干活的家伙事儿。",
+          "relativeStart": 3000,
+          "relativeDuration": 2600
+        }
+      ],
+      "visualHint": "一只齿轮 / 工具箱（亮黄色），可旋转，单色高饱和。工具箱半开，里面露出几把发光的扳手/钳子。象征'干活的工具'。"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 65800,
+      "duration": 6000,
+      "segments": [
+        {
+          "text": "第四个，是一摞参考用的旧书卷。",
+          "relativeStart": 0,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "临时要查什么，就翻一翻。",
+          "relativeStart": 3000,
+          "relativeDuration": 2600
+        }
+      ],
+      "visualHint": "一摞卷起的纸卷 / 古书（亮绿色），纸卷整齐堆叠，旁边有放大镜。象征'参考文档'。"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 71800,
+      "duration": 9400,
+      "segments": [
+        {
+          "text": "第五个，是一卷彩色胶片。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "装着要用的图片、小图标、背景素材。",
+          "relativeStart": 2800,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "这五样凑齐，一个小技能就齐活了。",
+          "relativeStart": 6000,
+          "relativeDuration": 3000
+        }
+      ],
+      "visualHint": "一卷彩色胶片（亮紫色），胶片带子上印着几个小画框（图片素材）。旁边有画框和调色板。象征'素材库'。5 个图标在前一场景已逐一介绍，此处用收束画面把 5 个元素并排成一行：卡牌/书/工具箱/纸卷/胶片。"
+    },
+    {
+      "id": "scene_009",
+      "startTime": 81200,
+      "duration": 6400,
+      "segments": [
+        {
+          "text": "想自己造一个技能，有三条路可以走。",
+          "relativeStart": 0,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "第一条路：走现成的门。",
+          "relativeStart": 3400,
+          "relativeDuration": 2600
+        }
+      ],
+      "visualHint": "白板底部一条主路，向上分出三条岔路，每条岔路尽头一扇不同颜色的门。岔路口全貌，三扇门同框。"
+    },
+    {
+      "id": "scene_010",
+      "startTime": 87600,
+      "duration": 9000,
+      "segments": [
+        {
+          "text": "别人已经写好了造技能的工具。",
+          "relativeStart": 0,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "你点一下，框架就搭起来了。",
+          "relativeStart": 3200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "第二条路：带上专门的写作助手。",
+          "relativeStart": 6000,
+          "relativeDuration": 2600
+        }
+      ],
+      "visualHint": "三条岔路中的第一条（最左），尽头一扇红色门，门上画'齿轮+扳手'组合。门半开，门内透出框架结构的光。"
+    },
+    {
+      "id": "scene_011",
+      "startTime": 96600,
+      "duration": 9000,
+      "segments": [
+        {
+          "text": "它会一步步问你：要啥功能、啥规则。",
+          "relativeStart": 0,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "你答一句，它填一句。",
+          "relativeStart": 3200,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "第三条路：最省事的一种。",
+          "relativeStart": 6200,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "三条岔路中的第二条（中间），尽头一扇蓝色门，门上画一个'问号气泡'。门边站一个耐心引导的小手。"
+    },
+    {
+      "id": "scene_012",
+      "startTime": 105600,
+      "duration": 13200,
+      "segments": [
+        {
+          "text": "你直接对小机器人喊一句。",
+          "relativeStart": 0,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "帮我造一个能发邮件的技能，规则是……",
+          "relativeStart": 3200,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "它一边听，一边写，整套都帮你搞定。",
+          "relativeStart": 6600,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "三条路，从简到繁，挑顺手的就行。",
+          "relativeStart": 10000,
+          "relativeDuration": 2800
+        }
+      ],
+      "visualHint": "三条岔路中的第三条（最右），绿门最大最显眼，门上画一个'对话气泡'。小机器人站在门边招手，绿门内透出柔和光。三条路汇合到小机器人脚下，机器人竖起大拇指。"
+    },
+    {
+      "id": "scene_013",
+      "startTime": 118800,
+      "duration": 9000,
+      "segments": [
+        {
+          "text": "造好了技能，千万别以为就完事了。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "还要把技能\"放\"到对的地方，才算真的能用。",
+          "relativeStart": 2800,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "放法有两种，效果完全不一样。",
+          "relativeStart": 6000,
+          "relativeDuration": 2600
+        }
+      ],
+      "visualHint": "白板中央小机器人捧着一个刚造好的发光'小模块'。模块有温暖的光晕。机器人歪头端详，准备把它放到一个位置上。"
+    },
+    {
+      "id": "scene_014",
+      "startTime": 127800,
+      "duration": 9000,
+      "segments": [
+        {
+          "text": "第一种，放进小盒子里。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "只有这一个项目能召唤它。",
+          "relativeStart": 2800,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "专门为一个项目量身定做的私有技能。",
+          "relativeStart": 5800,
+          "relativeDuration": 2800
+        }
+      ],
+      "visualHint": "画面左半边：一个小方盒子（项目级），盒子里装着一个迷你小项目。发光小模块被放进盒子里，盒子盖子'咔哒'合上。"
+    },
+    {
+      "id": "scene_015",
+      "startTime": 136800,
+      "duration": 12000,
+      "segments": [
+        {
+          "text": "第二种，放进大屋子里。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "这间屋子里的所有项目，都能用上它。",
+          "relativeStart": 2800,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "一次装好，全员共享。",
+          "relativeStart": 6000,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "放哪儿，看你要不要\"专属\"还是\"通用\"。",
+          "relativeStart": 8800,
+          "relativeDuration": 2800
+        }
+      ],
+      "visualHint": "画面右半边：一个大的屋顶屋子（用户级），屋子里有 4-5 个小项目排排坐。发光小模块被放进大屋子中央，屋子里所有小项目'叮'一下都亮了。小盒子与大屋子同框做尺寸对比，屋子比盒子大至少 3 倍。"
+    },
+    {
+      "id": "scene_016",
+      "startTime": 148800,
+      "duration": 8800,
+      "segments": [
+        {
+          "text": "当然，懒得自己造也没关系。",
+          "relativeStart": 0,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "网上有别人造好的成品宝箱。",
+          "relativeStart": 3000,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "挑一个，装上，直接用。",
+          "relativeStart": 6000,
+          "relativeDuration": 2400
+        }
+      ],
+      "visualHint": "白板中央一个发光的'宝箱'，盖子打开，光从里面射出来。宝箱里飞出几个小图标（卡牌/书/工具箱/纸卷/胶片），散落到小机器人周围。"
+    },
+    {
+      "id": "scene_017",
+      "startTime": 157600,
+      "duration": 26400,
+      "segments": [
+        {
+          "text": "工具这件事，从来不是越多越好。",
+          "relativeStart": 0,
+          "relativeDuration": 2800
+        },
+        {
+          "text": "选对、装对、用对，比啥都强。",
+          "relativeStart": 3200,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "走，去给你的小机器人挑几件趁手装备吧。",
+          "relativeStart": 6000,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "挑好了，记得回来告诉我。",
+          "relativeStart": 9000,
+          "relativeDuration": 2600
+        },
+        {
+          "text": "它会变成什么样，我可太好奇了。",
+          "relativeStart": 11900,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "你只要记住这一件事。",
+          "relativeStart": 14900,
+          "relativeDuration": 2900
+        },
+        {
+          "text": "小帮手不是越多越好。",
+          "relativeStart": 18100,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "挑一件、用对一件，就比啥都值。",
+          "relativeStart": 21100,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "好了，今天就到这儿。",
+          "relativeStart": 23900,
+          "relativeDuration": 2500
+        }
+      ],
+      "visualHint": "小机器人站在画面中央，被一整套工具环绕，表情满足。机器人抬手挥一挥挥手。镜头慢慢拉远，白板画面渐出。温馨收束的插画收尾。"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "groups": [
+    {
+      "sceneId": "scene_001",
+      "fromIndex": 1,
+      "toIndex": 7,
+      "visualHint": "白板中央写“熵增定律”，左侧画自动扩散的混乱线团，右侧画被手维护的整齐方块。"
+    },
+    {
+      "sceneId": "scene_002",
+      "fromIndex": 8,
+      "toIndex": 12,
+      "visualHint": "画一杯热水和温度箭头，旁边写“熵=混乱度/能量不好用”。"
+    },
+    {
+      "sceneId": "scene_003",
+      "fromIndex": 13,
+      "toIndex": 16,
+      "visualHint": "画热量从杯子向空气散开，能量箭头由集中变分散。"
+    },
+    {
+      "sceneId": "scene_004",
+      "fromIndex": 17,
+      "toIndex": 21,
+      "visualHint": "画书桌从整齐到杂乱的对比，纸张、杯子、数据线逐渐散开。"
+    },
+    {
+      "sceneId": "scene_005",
+      "fromIndex": 22,
+      "toIndex": 26,
+      "visualHint": "画“整齐状态少、混乱状态多”的分叉图，箭头自然滑向混乱。"
+    },
+    {
+      "sceneId": "scene_006",
+      "fromIndex": 27,
+      "toIndex": 31,
+      "visualHint": "板书“热力学第二定律”，画孤立系统边界和熵向上箭头。"
+    },
+    {
+      "sceneId": "scene_007",
+      "fromIndex": 32,
+      "toIndex": 36,
+      "visualHint": "画两个关键词卡片：“孤立系统”“自发减少”，用边界和锁头表示封闭。"
+    },
+    {
+      "sceneId": "scene_008",
+      "fromIndex": 37,
+      "toIndex": 42,
+      "visualHint": "画人整理房间，房间变整齐，同时身体热量散到外部环境。"
+    },
+    {
+      "sceneId": "scene_009",
+      "fromIndex": 43,
+      "toIndex": 48,
+      "visualHint": "画集中能量到分散能量的流程，结构从清晰网格变松散线条。"
+    },
+    {
+      "sceneId": "scene_010",
+      "fromIndex": 49,
+      "toIndex": 52,
+      "visualHint": "画一个项目启动板：目标、分工、文件三列清楚排列。"
+    },
+    {
+      "sceneId": "scene_011",
+      "fromIndex": 53,
+      "toIndex": 56,
+      "visualHint": "画需求、沟通、临时方案堆叠成杂乱系统，标注“项目熵增”。"
+    },
+    {
+      "sceneId": "scene_012",
+      "fromIndex": 57,
+      "toIndex": 62,
+      "visualHint": "画人的生活仪表盘积灰：睡眠、复盘、小问题三个指示灯变暗。"
+    },
+    {
+      "sceneId": "scene_013",
+      "fromIndex": 63,
+      "toIndex": 68,
+      "visualHint": "画局部对抗熵增的转折，封闭圆被打开，外部能量进入。"
+    },
+    {
+      "sceneId": "scene_014",
+      "fromIndex": 69,
+      "toIndex": 72,
+      "visualHint": "画第一步“打开系统”，书本、对话、旅行、训练四个输入箭头进入人。"
+    },
+    {
+      "sceneId": "scene_015",
+      "fromIndex": 73,
+      "toIndex": 76,
+      "visualHint": "画封闭旧答案和开放新模型的对比，旧循环变成更新箭头。"
+    },
+    {
+      "sceneId": "scene_016",
+      "fromIndex": 77,
+      "toIndex": 81,
+      "visualHint": "画第二步“持续做功”，手把重要事项推向前方，旁边是主动整理和主动选择。"
+    },
+    {
+      "sceneId": "scene_017",
+      "fromIndex": 82,
+      "toIndex": 87,
+      "visualHint": "画三个不要等：桌面废墟、关系裂缝、身体报警，用提前维护箭头连接。"
+    },
+    {
+      "sceneId": "scene_018",
+      "fromIndex": 88,
+      "toIndex": 92,
+      "visualHint": "画第三步“低成本秩序”，环境设计成轨道，让好行为顺着轨道发生。"
+    },
+    {
+      "sceneId": "scene_019",
+      "fromIndex": 93,
+      "toIndex": 98,
+      "visualHint": "画固定睡眠、整理入口、复盘清单、杂事清空四个大图标。"
+    },
+    {
+      "sceneId": "scene_020",
+      "fromIndex": 99,
+      "toIndex": 103,
+      "visualHint": "画“不是宿命论”的叉号，旁边写“努力为什么必要”。"
+    },
+    {
+      "sceneId": "scene_021",
+      "fromIndex": 104,
+      "toIndex": 107,
+      "visualHint": "画最省力方向和目标方向分叉，省力箭头滑向混乱，目标箭头需要做功。"
+    },
+    {
+      "sceneId": "scene_022",
+      "fromIndex": 108,
+      "toIndex": 112,
+      "visualHint": "画宇宙尺度：恒星燃尽、能量摊平、远处写“热寂”。"
+    },
+    {
+      "sceneId": "scene_023",
+      "fromIndex": 113,
+      "toIndex": 116,
+      "visualHint": "画人的尺度：给混乱命名、给系统开口、给秩序供能三步。"
+    },
+    {
+      "sceneId": "scene_024",
+      "fromIndex": 117,
+      "toIndex": 121,
+      "visualHint": "画一本说明书，标题“熵增不是恐怖预言”，翻到维护页。"
+    },
+    {
+      "sceneId": "scene_025",
+      "fromIndex": 122,
+      "toIndex": 125,
+      "visualHint": "画房间、身体、关系、公司、文明五个维护对象，以同一条能量线连接。"
+    },
+    {
+      "sceneId": "scene_026",
+      "fromIndex": 126,
+      "toIndex": 131,
+      "visualHint": "画结尾金句：混乱免费到来，秩序需要做功；人物持续给秩序充电。"
+    }
+  ]
+}

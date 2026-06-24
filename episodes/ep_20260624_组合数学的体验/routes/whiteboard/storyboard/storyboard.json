@@ -1,0 +1,779 @@
+{
+  "totalDuration": 501600,
+  "timelineStart": 0,
+  "timelineEnd": 501600,
+  "sceneCount": 17,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 0,
+      "duration": 17200,
+      "segments": [
+        {
+          "text": "你知道吗？从你家到公司的最短路线，",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "和 DNA 的排列组合，",
+          "relativeStart": 3200,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "背后用的是同一套数学思想。",
+          "relativeStart": 6400,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "今天，我用一张格点图，",
+          "relativeStart": 9600,
+          "relativeDuration": 3600
+        },
+        {
+          "text": "带你搞明白组合数学中最核心的几个思想方法。",
+          "relativeStart": 13200,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "画面展示格点图+路径动画，标题'组合数学的思想方法'渐显"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 17200,
+      "duration": 30000,
+      "segments": [
+        {
+          "text": "我们先从一个最简单的问题开始：",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "假设你在一个网格城市里，",
+          "relativeStart": 4000,
+          "relativeDuration": 3600
+        },
+        {
+          "text": "从左下角的 (0,0) 点出发，",
+          "relativeStart": 7600,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "要走到右上角的 (m,n) 点。",
+          "relativeStart": 11600,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "规则很简单：你只能向右或向上走，",
+          "relativeStart": 15600,
+          "relativeDuration": 3600
+        },
+        {
+          "text": "每一步只能走一个格子。",
+          "relativeStart": 19200,
+          "relativeDuration": 3600
+        },
+        {
+          "text": "问题来了：从 (0,0) 到 (m,n)，",
+          "relativeStart": 22800,
+          "relativeDuration": 3600
+        },
+        {
+          "text": "一共有多少种不同的走法？",
+          "relativeStart": 26400,
+          "relativeDuration": 3600
+        }
+      ],
+      "visualHint": "格点图+坐标系，展示从(0,0)到(m,n)的路径问题，标注'单行道：只能向右或向上'"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 47200,
+      "duration": 31200,
+      "segments": [
+        {
+          "text": "我们先来观察一下：",
+          "relativeStart": 0,
+          "relativeDuration": 3600
+        },
+        {
+          "text": "要到达 (m,n) 这个点，",
+          "relativeStart": 3600,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "你的上一步只能来自两个地方：",
+          "relativeStart": 7600,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "要么从 (m-1,n) 向右走一步，",
+          "relativeStart": 11600,
+          "relativeDuration": 3600
+        },
+        {
+          "text": "要么从 (m,n-1) 向上走一步。",
+          "relativeStart": 15200,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "所以，到达 (m,n) 的走法数，",
+          "relativeStart": 19200,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "等于到达 (m-1,n) 的走法数，",
+          "relativeStart": 23200,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "加上到达 (m,n-1) 的走法数。",
+          "relativeStart": 27200,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "格点图+递推箭头，展示上一步只能来自(m-1,n)或(m,n-1)，标注递推关系"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 78400,
+      "duration": 31200,
+      "segments": [
+        {
+          "text": "这就是递推关系：",
+          "relativeStart": 0,
+          "relativeDuration": 3600
+        },
+        {
+          "text": "f(m,n) = f(m-1,n) + f(m,n-1)",
+          "relativeStart": 3600,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "边界条件很清楚：",
+          "relativeStart": 7600,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "在 x 轴和 y 轴上，",
+          "relativeStart": 11600,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "所有点都只有 1 种走法",
+          "relativeStart": 15600,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "（只能一直向右或一直向上）。",
+          "relativeStart": 19600,
+          "relativeDuration": 3600
+        },
+        {
+          "text": "这个递推关系，",
+          "relativeStart": 23200,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "其实就是动态规划的核心思想。",
+          "relativeStart": 27200,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "格点图+数字标注，展示边界条件f(0,n)=1, f(m,0)=1，标注'动态规划的核心思想'"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 109600,
+      "duration": 32000,
+      "segments": [
+        {
+          "text": "动态规划的本质是：",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "把大问题分解成小问题，",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "通过解决小问题来解决大问题。",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "在格点图里，我们是这样做的：",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "先确定边界条件：f(0,n) = 1, f(m,0) = 1",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "然后逐层计算：从边界开始，",
+          "relativeStart": 20000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "一层一层往里算。",
+          "relativeStart": 24000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "最终得到答案：f(m,n) = C(m+n, m)",
+          "relativeStart": 28000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "格点图+逐层计算，展示从边界开始一层一层计算，标注'最终答案：f(m,n) = C(m+n, m)'"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 141600,
+      "duration": 20000,
+      "segments": [
+        {
+          "text": "这个过程，就是动态规划的标准套路：",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "定义状态：f(i,j) 表示从 (0,0) 到 (i,j) 的走法数",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "确定转移方程：f(i,j) = f(i-1,j) + f(i,j-1)",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "确定边界条件：f(0,j) = 1, f(i,0) = 1",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "计算顺序：按行或按列依次计算。",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "动态规划标准套路：定义状态、转移方程、边界条件、计算顺序"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 161600,
+      "duration": 44000,
+      "segments": [
+        {
+          "text": "现在我们来看排列组合。",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "排列：从 n 个不同元素中，",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "取出 m 个元素，",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "按照一定的顺序排成一列。",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "排列数公式：P(n,m) = n! / (n-m)!",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "为什么是这个公式？",
+          "relativeStart": 20000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "我们来想：第一个位置有 n 种选择，",
+          "relativeStart": 24000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "第二个位置有 n-1 种选择，",
+          "relativeStart": 28000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "...，第 m 个位置有 n-m+1 种选择。",
+          "relativeStart": 32000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "所以总共有：n × (n-1) × ... × (n-m+1)",
+          "relativeStart": 36000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "= n! / (n-m)! 种排列。",
+          "relativeStart": 40000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "排列组合公式推导：P(n,m) = n!/(n-m)!，展示选择过程"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 205600,
+      "duration": 36000,
+      "segments": [
+        {
+          "text": "组合：从 n 个不同元素中，",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "取出 m 个元素，不考虑顺序。",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "组合数公式：C(n,m) = n! / (m! × (n-m)!)",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "为什么组合数比排列数小？",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "因为组合不考虑顺序，",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "而排列考虑顺序。",
+          "relativeStart": 20000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "对于 m 个元素，有 m! 种排列方式，",
+          "relativeStart": 24000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "所以组合数 = 排列数 / m!",
+          "relativeStart": 28000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "= P(n,m) / m! = n! / (m! × (n-m)!)",
+          "relativeStart": 32000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "组合数公式：C(n,m) = n!/(m!×(n-m)!)，对比排列与组合的区别"
+    },
+    {
+      "id": "scene_009",
+      "startTime": 241600,
+      "duration": 28000,
+      "segments": [
+        {
+          "text": "容斥原理是计数中非常重要的思想。",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "对于两个集合 A 和 B，",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "它们的并集大小等于：",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "|A ∪ B| = |A| + |B| - |A ∩ B|",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "为什么要减去 |A ∩ B|？",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "因为 A 和 B 的交集被计算了两次，",
+          "relativeStart": 20000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "需要减去一次。",
+          "relativeStart": 24000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "韦恩图+格点图，展示容斥原理|A∪B| = |A| + |B| - |A∩B|"
+    },
+    {
+      "id": "scene_010",
+      "startTime": 269600,
+      "duration": 32000,
+      "segments": [
+        {
+          "text": "对于三个集合 A、B、C：",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "|A ∪ B ∪ C| = |A| + |B| + |C|",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "- |A ∩ B| - |A ∩ C| - |B ∩ C|",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "+ |A ∩ B ∩ C|",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "这个公式看起来复杂，",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "但逻辑很简单：加上单个集合，",
+          "relativeStart": 20000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "减去两两交集，加上三三交集，",
+          "relativeStart": 24000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "...，依此类推。",
+          "relativeStart": 28000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "三个集合的韦恩图，展示容斥原理的扩展公式"
+    },
+    {
+      "id": "scene_011",
+      "startTime": 301600,
+      "duration": 40000,
+      "segments": [
+        {
+          "text": "二项式定理是组合数学的另一个核心。",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "(a + b)^n = Σ C(n,k) × a^(n-k) × b^k",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "（k 从 0 到 n）",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "为什么系数是组合数？",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "我们来想：(a + b)^n 展开后，",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "每一项都是从 n 个括号中，",
+          "relativeStart": 20000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "选择 k 个括号取 b，剩下的取 a。",
+          "relativeStart": 24000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "选择 k 个括号的方式数，",
+          "relativeStart": 28000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "就是 C(n,k)。",
+          "relativeStart": 32000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "所以，a^(n-k) × b^k 的系数就是 C(n,k)。",
+          "relativeStart": 36000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "二项式定理展开图，展示(a+b)^n的展开过程，系数为组合数C(n,k)"
+    },
+    {
+      "id": "scene_012",
+      "startTime": 341600,
+      "duration": 40000,
+      "segments": [
+        {
+          "text": "现在我们来看几个应用。",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "应用 1：爬楼梯问题。",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "假设你要爬 n 级台阶，",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "每次可以爬 1 级或 2 级，",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "一共有多少种爬法？",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "这就是斐波那契数列！",
+          "relativeStart": 20000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "f(n) = f(n-1) + f(n-2)",
+          "relativeStart": 24000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "为什么？因为最后一步要么爬 1 级",
+          "relativeStart": 28000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "（从 n-1 级上来），",
+          "relativeStart": 32000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "要么爬 2 级（从 n-2 级上来）。",
+          "relativeStart": 36000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "爬楼梯问题示意图，展示斐波那契数列f(n) = f(n-1) + f(n-2)"
+    },
+    {
+      "id": "scene_013",
+      "startTime": 381600,
+      "duration": 20000,
+      "segments": [
+        {
+          "text": "应用 2：硬币找零问题。",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "假设你有 1 元、2 元、5 元三种硬币，",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "要凑出 n 元，有多少种方法？",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "这也是动态规划问题：",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "f(n) = f(n-1) + f(n-2) + f(n-5)",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "硬币找零问题示意图，展示动态规划公式f(n) = f(n-1) + f(n-2) + f(n-5)"
+    },
+    {
+      "id": "scene_014",
+      "startTime": 401600,
+      "duration": 24000,
+      "segments": [
+        {
+          "text": "应用 3：杨辉三角与组合数。",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "杨辉三角其实就是组合数表：",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "第 n 行第 k 个数就是 C(n,k)",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "每个数等于它上方两个数之和：",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "C(n,k) = C(n-1,k-1) + C(n-1,k)",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "这就是组合数的递推关系！",
+          "relativeStart": 20000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "杨辉三角图，展示组合数递推关系C(n,k) = C(n-1,k-1) + C(n-1,k)"
+    },
+    {
+      "id": "scene_015",
+      "startTime": 425600,
+      "duration": 32000,
+      "segments": [
+        {
+          "text": "组合数学的魅力在于，",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "它用简单的递推关系和组合公式，",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "将看似复杂的问题，",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "转化为易于理解和计算的形式。",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "从格点图的路径问题，",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "到动态规划，到排列组合，",
+          "relativeStart": 20000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "到容斥原理，到二项式定理，",
+          "relativeStart": 24000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "这些思想方法是相通的。",
+          "relativeStart": 28000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "总结图：格点图→动态规划→排列组合→容斥原理→二项式定理，标注'思想方法相通'"
+    },
+    {
+      "id": "scene_016",
+      "startTime": 457600,
+      "duration": 20000,
+      "segments": [
+        {
+          "text": "掌握这些核心思想，",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "你就能解决很多看似复杂的问题。",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "组合数学不是死记硬背公式，",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "而是理解背后的数学思想。",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "希望这期视频对你有启发。",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "总结升华：组合数学的魅力在于将复杂问题转化为易于理解的形式"
+    },
+    {
+      "id": "scene_017",
+      "startTime": 477600,
+      "duration": 24000,
+      "segments": [
+        {
+          "text": "如果你觉得有收获，",
+          "relativeStart": 0,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "还希望你能够点赞支持一下，",
+          "relativeStart": 4000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "点个关注，",
+          "relativeStart": 8000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "以后就再也不会错过这些有意思的内容。",
+          "relativeStart": 12000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "以上就是这期视频的全部内容，",
+          "relativeStart": 16000,
+          "relativeDuration": 4000
+        },
+        {
+          "text": "我们下期再会。",
+          "relativeStart": 20000,
+          "relativeDuration": 4000
+        }
+      ],
+      "visualHint": "结尾引导：点赞关注，下期再会"
+    }
+  ]
+}

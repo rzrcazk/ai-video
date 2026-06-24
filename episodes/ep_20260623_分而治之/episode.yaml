@@ -1,0 +1,55 @@
+episode:
+  name: ep_20260623_分而治之
+  route: whiteboard
+  status: completed
+  title: 化繁为简的智慧——分治算法如何改变你的思维方式
+  topic: 分治算法
+outputs:
+  platforms:
+    xiaohongshu:
+      aspect_ratio: 556
+      cover: null
+      date: 2026-06-23
+      duration: 458800
+      post_info: /Volumes/juanshen/github/ai-video/dist/2026-06-23/xiaohongshu/分而治之算法/发布文案.md
+      route: whiteboard
+      size_mb: 175
+      status: generated
+      subtitle: /Volumes/juanshen/github/ai-video/dist/2026-06-23/xiaohongshu/分而治之算法/分而治之算法-xiaohongshu-9x16-v01-whiteboard.srt
+      video: /Volumes/juanshen/github/ai-video/dist/2026-06-23/xiaohongshu/分而治之算法/分而治之算法-xiaohongshu-9x16-v01-whiteboard.mp4
+production:
+  aspect_ratio: 556
+  images:
+    count: 18
+    image_dir: /Volumes/juanshen/github/ai-video/episodes/ep_20260623_分而治之/routes/whiteboard/image
+    provider: jimeng
+    review_status: pass
+    status: completed
+  platform: xiaohongshu
+  review:
+    review_url: review/index.html#ep_20260623_分而治之
+    status: completed
+  route: whiteboard
+  storyboard:
+    path: /Volumes/juanshen/github/ai-video/episodes/ep_20260623_分而治之/routes/whiteboard/storyboard/storyboard.json
+    scene_count: 18
+    total_duration: 458800
+  video:
+    duration: 458800
+    merged_video: /Volumes/juanshen/github/ai-video/episodes/ep_20260623_分而治之/routes/whiteboard/mergedVideo.mp4
+    segments: 18
+    size_mb: 175
+    status: completed
+    video_dir: /Volumes/juanshen/github/ai-video/episodes/ep_20260623_分而治之/routes/whiteboard/video
+source:
+  original_srt: /Volumes/juanshen/github/ai-video/episodes/ep_20260623_分而治之/rewrite/rewrite.srt
+  reference_subtitle: /Volumes/juanshen/github/ai-video/episodes/ep_20260623_分而治之/reference/reference.srt
+  reference_video: /Volumes/juanshen/github/ai-video/episodes/ep_20260623_分而治之/reference/分而治之：编程算法背后的哲学智慧.mp4
+tts:
+  audio_path: audio/narration.wav
+  cue_count: 180
+  duration_ms: 458800
+  generated_at: '2026-06-23T12:27:22.680181'
+  model: mimo-v2.5-tts-voicedesign
+  provider: mimo
+  voice_style: 活力青年男声，语速适中，吐字清晰

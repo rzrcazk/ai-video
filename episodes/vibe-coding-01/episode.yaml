@@ -1,0 +1,61 @@
+title: "普通人怎么开始 Vibe Coding"
+slug: "vibe-coding-01"
+status: draft
+
+source:
+  reference_video: "reference/vibecoidng-01-reference.mp4"
+  reference_subtitle: "reference/vibe-coding-01-original.srt"
+  notes: "reference/lapian/transcript.txt"
+
+rewrite:
+  script: "rewrite/script.md"
+  srt: "rewrite/rewrite.srt"
+  notes: "rewrite/rewrite-notes.md"
+
+route:
+  selected: "whiteboard"
+  selected_at: "2026-06-13"
+  reason: "用户改为白板笔记模式，参考 whiteboard-video-workflow 思路生成 9:16 竖屏白板动画。"
+
+outputs:
+  current_dist: "../../dist/2026-06-13/xiaohongshu/普通人怎么开始Vibe Coding/"
+  version: 2
+  primary_schema: "outputs.platforms"
+  video: "../../dist/2026-06-13/xiaohongshu/普通人怎么开始Vibe Coding/普通人怎么开始Vibe Coding-小红书-9x16-v01.mp4"
+  audio: ""
+  subtitle: "../../dist/2026-06-13/xiaohongshu/普通人怎么开始Vibe Coding/普通人怎么开始Vibe Coding-小红书-9x16-v01.srt"
+  preview: "../../dist/2026-06-13/xiaohongshu/普通人怎么开始Vibe Coding/普通人怎么开始Vibe Coding-封面.png"
+  platforms:
+    douyin:
+      platform: "douyin"
+      aspect_ratio: "3:4"
+      date: ""
+      status: "pending"
+      video: ""
+      subtitle: ""
+      cover: ""
+      notes: "Legacy episode currently has a single whiteboard output; Douyin 3:4 version has not been generated under the new schema."
+    bilibili:
+      platform: "bilibili"
+      aspect_ratio: "16:9"
+      date: ""
+      status: "pending"
+      video: ""
+      subtitle: ""
+      cover: ""
+      notes: "Legacy episode currently has a single whiteboard output; Bilibili 16:9 version has not been generated under the new schema."
+    xiaohongshu:
+      platform: "xiaohongshu"
+      aspect_ratio: "9:16"
+      date: "2026-06-13"
+      status: "generated"
+      video: "../../dist/2026-06-13/xiaohongshu/普通人怎么开始Vibe Coding/普通人怎么开始Vibe Coding-小红书-9x16-v01.mp4"
+      subtitle: "../../dist/2026-06-13/xiaohongshu/普通人怎么开始Vibe Coding/普通人怎么开始Vibe Coding-小红书-9x16-v01.srt"
+      cover: "../../dist/2026-06-13/xiaohongshu/普通人怎么开始Vibe Coding/普通人怎么开始Vibe Coding-封面.png"
+      notes: "已将旧 dist 根层白板输出迁入正式平台目录，文件名改为中文内容名。发布文案位于同目录的 发布文案.md。"
+  legacy:
+    remotion_old_dir: "routes/remotion/legacy/2026-06-13/"
+
+archive:
+  latest_archive: "../../archive/vibe-coding-01/20260613-131600/"
+  policy: "Archive old dist before replacing current formal deliverables."

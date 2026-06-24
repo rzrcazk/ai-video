@@ -1,0 +1,64 @@
+# === 大型媒体文件 ===
+*.mp4
+*.wav
+*.mp3
+*.mov
+*.mkv
+*.avi
+*.flv
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# === episode 内的媒体产物 ===
+episodes/*/routes/whiteboard/image*/
+episodes/*/routes/whiteboard/video*/
+episodes/*/routes/whiteboard/*.mp4
+episodes/*/routes/whiteboard/*.txt
+episodes/*/reference/*.mp4
+episodes/*/reference/*.mkv
+episodes/*/reference/*.mov
+episodes/*/audio*/
+episodes/*/audio_v*/
+
+# === 拉片帧 ===
+.lapian/
+
+# === 生图临时缓存 ===
+.provider_tmp/
+
+# === 测试和临时 ===
+test/
+
+# === 归档（太大）===
+archive/
+
+# === 正式交付（太大）===
+dist/
+
+# === Node ===
+node_modules/
+package-lock.json
+
+# === Python ===
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# === macOS ===
+.DS_Store
+
+# === 编辑器 ===
+*.swp
+*.swo
+*~
+*.bak
+
+# === 环境变量（含密钥）===
+# 但不忽略 .env.example
+.env
+!.env.example

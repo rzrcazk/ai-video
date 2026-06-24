@@ -1,0 +1,9 @@
+{
+  "video": "episodes/ai-skill-02/reference/skills-02.mp4",
+  "duration_seconds": 336.0,
+  "width": 720,
+  "height": 1280,
+  "frame_rate": "30/1",
+  "ffprobe_available": true,
+  "subtitle": "episodes/ai-skill-02/reference/skill-02.srt"
+}

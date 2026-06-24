@@ -1,0 +1,59 @@
+title: ""
+slug: ""
+status: draft
+
+source:
+  reference_video: ""
+  reference_subtitle: ""
+  notes: ""
+
+rewrite:
+  script: "rewrite/script.md"
+  srt: "rewrite/rewrite.srt"
+  notes: "rewrite/rewrite-notes.md"
+
+route:
+  selected: "whiteboard" # whiteboard | remotion | hyperframes
+  selected_at: ""
+  reason: "Default route for explanatory, educational, and concept-breakdown videos."
+
+outputs:
+  current_dist: "../../dist/YYYY-MM-DD/<platform>/<中文论题名>/"
+  version: 1
+  primary_schema: "outputs.platforms"
+  video: ""
+  audio: ""
+  subtitle: ""
+  preview: ""
+  platforms:
+    douyin:
+      platform: "douyin"
+      aspect_ratio: "3:4"
+      date: ""
+      status: "pending" # pending | generated | skipped | archived
+      video: "../../dist/YYYY-MM-DD/douyin/<中文论题名>/<中文论题名>-抖音-3x4-v01.mp4"
+      subtitle: "../../dist/YYYY-MM-DD/douyin/<中文论题名>/<中文论题名>-抖音-3x4-v01.srt"
+      cover: "../../dist/YYYY-MM-DD/douyin/<中文论题名>/<中文论题名>-封面.jpg"
+      notes: ""
+    bilibili:
+      platform: "bilibili"
+      aspect_ratio: "16:9"
+      date: ""
+      status: "pending" # pending | generated | skipped | archived
+      video: "../../dist/YYYY-MM-DD/bilibili/<中文论题名>/<中文论题名>-B站-16x9-v01.mp4"
+      subtitle: "../../dist/YYYY-MM-DD/bilibili/<中文论题名>/<中文论题名>-B站-16x9-v01.srt"
+      cover: "../../dist/YYYY-MM-DD/bilibili/<中文论题名>/<中文论题名>-封面.jpg"
+      notes: ""
+    xiaohongshu:
+      platform: "xiaohongshu"
+      aspect_ratio: "9:16"
+      date: ""
+      status: "pending" # pending | generated | skipped | archived
+      video: "../../dist/YYYY-MM-DD/xiaohongshu/<中文论题名>/<中文论题名>-小红书-9x16-v01.mp4"
+      subtitle: "../../dist/YYYY-MM-DD/xiaohongshu/<中文论题名>/<中文论题名>-小红书-9x16-v01.srt"
+      cover: "../../dist/YYYY-MM-DD/xiaohongshu/<中文论题名>/<中文论题名>-封面.jpg"
+      notes: ""
+
+archive:
+  latest_archive: ""
+  policy: "Archive old dist before replacing current formal deliverables."

@@ -1,0 +1,706 @@
+{
+  "totalDuration": 247215,
+  "sceneCount": 15,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 0,
+      "duration": 12943,
+      "segments": [
+        {
+          "text": "如果一扇门被打开，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "你真的只剩二选一吗？",
+          "relativeStart": 2130,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "三门问题最会骗我们的，",
+          "relativeStart": 4426,
+          "relativeDuration": 2383
+        },
+        {
+          "text": "不是数学，而是直觉。",
+          "relativeStart": 6889,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "今天用一块白板，",
+          "relativeStart": 9019,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "把它从头拆清楚。",
+          "relativeStart": 10981,
+          "relativeDuration": 1882
+        }
+      ],
+      "visualHint": "开场白板：标题“三门问题”，两扇门之间的问号，旁边写“直觉会骗人”。"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 12943,
+      "duration": 11774,
+      "segments": [
+        {
+          "text": "游戏是这样的。",
+          "relativeStart": 0,
+          "relativeDuration": 1716
+        },
+        {
+          "text": "你面前有三扇门。",
+          "relativeStart": 1796,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "一扇后面是汽车，",
+          "relativeStart": 3758,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "另外两扇后面是山羊。",
+          "relativeStart": 5720,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "你先随便选一扇。",
+          "relativeStart": 8016,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "比如，选一号门。",
+          "relativeStart": 9978,
+          "relativeDuration": 1716
+        }
+      ],
+      "visualHint": "画三扇编号门，门后用小图标表示一辆车和两只羊，观众手指向一号门。"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 24717,
+      "duration": 16866,
+      "segments": [
+        {
+          "text": "这时主持人出现。",
+          "relativeStart": 0,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "他知道每扇门后面是什么。",
+          "relativeStart": 1962,
+          "relativeDuration": 2550
+        },
+        {
+          "text": "而且他必须打开一扇羊门。",
+          "relativeStart": 4592,
+          "relativeDuration": 2550
+        },
+        {
+          "text": "他打开三号门，",
+          "relativeStart": 7222,
+          "relativeDuration": 1716
+        },
+        {
+          "text": "里面果然是山羊。",
+          "relativeStart": 9018,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "现在只剩一号和二号。",
+          "relativeStart": 10980,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "主持人问你：",
+          "relativeStart": 13276,
+          "relativeDuration": 1548
+        },
+        {
+          "text": "要不要换到二号？",
+          "relativeStart": 14904,
+          "relativeDuration": 1882
+        }
+      ],
+      "visualHint": "主持人站在三扇门旁，打开一扇羊门，剩下两扇门高亮，出现“换不换？”"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 41583,
+      "duration": 16696,
+      "segments": [
+        {
+          "text": "很多人第一反应是，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "两扇门了，",
+          "relativeStart": 2130,
+          "relativeDuration": 1713
+        },
+        {
+          "text": "不就是一半一半吗？",
+          "relativeStart": 3923,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "这一步，就是陷阱。",
+          "relativeStart": 6053,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "正确策略是：",
+          "relativeStart": 8015,
+          "relativeDuration": 1548
+        },
+        {
+          "text": "换门。",
+          "relativeStart": 9643,
+          "relativeDuration": 1713
+        },
+        {
+          "text": "不换赢的概率是三分之一。",
+          "relativeStart": 11436,
+          "relativeDuration": 2550
+        },
+        {
+          "text": "换门赢的概率是三分之二。",
+          "relativeStart": 14066,
+          "relativeDuration": 2550
+        }
+      ],
+      "visualHint": "左右对比板书：直觉“五五开？”与正确结论“换门=2/3”。"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 58279,
+      "duration": 12940,
+      "segments": [
+        {
+          "text": "为什么不是五五开？",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "关键在于，",
+          "relativeStart": 2130,
+          "relativeDuration": 1713
+        },
+        {
+          "text": "主持人不是随机开门。",
+          "relativeStart": 3923,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "他带着答案行动。",
+          "relativeStart": 6219,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "他开的那扇羊门，",
+          "relativeStart": 8181,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "会把信息集中到另一扇门上。",
+          "relativeStart": 10143,
+          "relativeDuration": 2717
+        }
+      ],
+      "visualHint": "主持人带着答案开门的信息流图，羊门被排除，概率箭头指向未开门。"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 71219,
+      "duration": 23087,
+      "segments": [
+        {
+          "text": "我们先看最小模型。",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "一开始你选一号。",
+          "relativeStart": 2130,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "汽车可能在三处。",
+          "relativeStart": 4092,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "每一种概率都是三分之一。",
+          "relativeStart": 6054,
+          "relativeDuration": 2550
+        },
+        {
+          "text": "第一种，车就在一号。",
+          "relativeStart": 8684,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "你原本选中了。",
+          "relativeStart": 10814,
+          "relativeDuration": 1716
+        },
+        {
+          "text": "主持人只能在二号、三号里，",
+          "relativeStart": 12610,
+          "relativeDuration": 2550
+        },
+        {
+          "text": "打开一扇羊门。",
+          "relativeStart": 15240,
+          "relativeDuration": 1716
+        },
+        {
+          "text": "如果你换，",
+          "relativeStart": 17036,
+          "relativeDuration": 1713
+        },
+        {
+          "text": "你会从汽车换到山羊。",
+          "relativeStart": 18829,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "这一种，换门会输。",
+          "relativeStart": 21125,
+          "relativeDuration": 1882
+        }
+      ],
+      "visualHint": "三种情况表格第一行：车在一号，换门从车到羊，标注“换会输”。"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 94306,
+      "duration": 14067,
+      "segments": [
+        {
+          "text": "第二种，车在二号。",
+          "relativeStart": 0,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "你一开始选到羊。",
+          "relativeStart": 1962,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "主持人不能打开二号，",
+          "relativeStart": 3924,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "因为那是汽车。",
+          "relativeStart": 6220,
+          "relativeDuration": 1716
+        },
+        {
+          "text": "他只能打开三号羊门。",
+          "relativeStart": 8016,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "如果你换到二号，",
+          "relativeStart": 10312,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "你赢。",
+          "relativeStart": 12274,
+          "relativeDuration": 1713
+        }
+      ],
+      "visualHint": "三种情况表格第二行：车在二号，主持人开三号羊门，换到二号赢。"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 108373,
+      "duration": 15236,
+      "segments": [
+        {
+          "text": "第三种，车在三号。",
+          "relativeStart": 0,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "你一开始还是选到羊。",
+          "relativeStart": 1962,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "主持人不能打开三号。",
+          "relativeStart": 4258,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "他只能打开二号羊门。",
+          "relativeStart": 6554,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "如果你换到剩下那扇门，",
+          "relativeStart": 8850,
+          "relativeDuration": 2383
+        },
+        {
+          "text": "你也赢。",
+          "relativeStart": 11313,
+          "relativeDuration": 1713
+        },
+        {
+          "text": "把三种情况放成表。",
+          "relativeStart": 13106,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "三种情况表格第三行：车在三号，主持人开二号羊门，换到三号赢。"
+    },
+    {
+      "id": "scene_009",
+      "startTime": 123609,
+      "duration": 16193,
+      "segments": [
+        {
+          "text": "换门输一次，",
+          "relativeStart": 0,
+          "relativeDuration": 1548
+        },
+        {
+          "text": "赢两次。",
+          "relativeStart": 1628,
+          "relativeDuration": 1713
+        },
+        {
+          "text": "所以换门胜率是三分之二。",
+          "relativeStart": 3421,
+          "relativeDuration": 2550
+        },
+        {
+          "text": "不换正好相反。",
+          "relativeStart": 6051,
+          "relativeDuration": 1716
+        },
+        {
+          "text": "你只有一开始就选中汽车，",
+          "relativeStart": 7847,
+          "relativeDuration": 2550
+        },
+        {
+          "text": "才会赢。",
+          "relativeStart": 10477,
+          "relativeDuration": 1713
+        },
+        {
+          "text": "概率只有三分之一。",
+          "relativeStart": 12270,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "换句话说，",
+          "relativeStart": 14400,
+          "relativeDuration": 1713
+        }
+      ],
+      "visualHint": "完整三行胜负表，换门一输两赢，不换一赢两输，标出1/3和2/3。"
+    },
+    {
+      "id": "scene_010",
+      "startTime": 139802,
+      "duration": 20206,
+      "segments": [
+        {
+          "text": "你的第一次选择，",
+          "relativeStart": 0,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "不是把概率平均分给两扇门。",
+          "relativeStart": 1962,
+          "relativeDuration": 2717
+        },
+        {
+          "text": "它把三分之一留在自己手里，",
+          "relativeStart": 4759,
+          "relativeDuration": 2717
+        },
+        {
+          "text": "把三分之二留给另外两扇门。",
+          "relativeStart": 7556,
+          "relativeDuration": 2717
+        },
+        {
+          "text": "主持人打开一扇羊门后，",
+          "relativeStart": 10353,
+          "relativeDuration": 2383
+        },
+        {
+          "text": "那三分之二没有消失。",
+          "relativeStart": 12816,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "它转移到了唯一没开的那扇门。",
+          "relativeStart": 15112,
+          "relativeDuration": 2884
+        },
+        {
+          "text": "如果还是觉得别扭，",
+          "relativeStart": 18076,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "概率分组图：你选的门占1/3，另外两门合计2/3，开羊门后箭头转移到唯一未开门。"
+    },
+    {
+      "id": "scene_011",
+      "startTime": 160008,
+      "duration": 17826,
+      "segments": [
+        {
+          "text": "把门数放大。",
+          "relativeStart": 0,
+          "relativeDuration": 1548
+        },
+        {
+          "text": "现在有二十扇门。",
+          "relativeStart": 1628,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "只有一扇有车。",
+          "relativeStart": 3590,
+          "relativeDuration": 1716
+        },
+        {
+          "text": "你先选一扇。",
+          "relativeStart": 5386,
+          "relativeDuration": 1548
+        },
+        {
+          "text": "你一开始选中的概率，",
+          "relativeStart": 7014,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "只有二十分之一。",
+          "relativeStart": 9310,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "剩下十九扇门合起来，",
+          "relativeStart": 11272,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "概率是二十分之十九。",
+          "relativeStart": 13568,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "主持人知道答案。",
+          "relativeStart": 15864,
+          "relativeDuration": 1882
+        }
+      ],
+      "visualHint": "二十扇门放大示意，观众先选一扇，剩余十九扇作为一个大概率区域。"
+    },
+    {
+      "id": "scene_012",
+      "startTime": 177834,
+      "duration": 17534,
+      "segments": [
+        {
+          "text": "他从那十九扇里，",
+          "relativeStart": 0,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "连续打开十八扇羊门。",
+          "relativeStart": 1962,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "最后只留下一扇没开。",
+          "relativeStart": 4258,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "你觉得那扇门普通吗？",
+          "relativeStart": 6554,
+          "relativeDuration": 2216
+        },
+        {
+          "text": "它其实承接了，",
+          "relativeStart": 8850,
+          "relativeDuration": 1716
+        },
+        {
+          "text": "原来十九扇门的总概率。",
+          "relativeStart": 10646,
+          "relativeDuration": 2383
+        },
+        {
+          "text": "所以换门接近百分之九十五。",
+          "relativeStart": 13109,
+          "relativeDuration": 2717
+        },
+        {
+          "text": "再夸张一点。",
+          "relativeStart": 15906,
+          "relativeDuration": 1548
+        }
+      ],
+      "visualHint": "主持人连续打开十八扇羊门，剩下一扇未开门承接19/20概率，标注约95%。"
+    },
+    {
+      "id": "scene_013",
+      "startTime": 195368,
+      "duration": 16072,
+      "segments": [
+        {
+          "text": "一百扇门里，",
+          "relativeStart": 0,
+          "relativeDuration": 1548
+        },
+        {
+          "text": "你先选一扇。",
+          "relativeStart": 1628,
+          "relativeDuration": 1548
+        },
+        {
+          "text": "你手里的中奖率是一百分之一。",
+          "relativeStart": 3256,
+          "relativeDuration": 2884
+        },
+        {
+          "text": "主持人帮你排除九十八扇羊门。",
+          "relativeStart": 6220,
+          "relativeDuration": 2884
+        },
+        {
+          "text": "另一扇没开的门，",
+          "relativeStart": 9184,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "就几乎拿走了剩下的概率。",
+          "relativeStart": 11146,
+          "relativeDuration": 2550
+        },
+        {
+          "text": "所以三门问题的核心，",
+          "relativeStart": 13776,
+          "relativeDuration": 2216
+        }
+      ],
+      "visualHint": "一百扇门极简矩阵，手中门标1%，另一扇未开门标99%。"
+    },
+    {
+      "id": "scene_014",
+      "startTime": 211440,
+      "duration": 18158,
+      "segments": [
+        {
+          "text": "不是门变少以后重新抽签。",
+          "relativeStart": 0,
+          "relativeDuration": 2550
+        },
+        {
+          "text": "而是主持人的排除，",
+          "relativeStart": 2630,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "带着信息。",
+          "relativeStart": 4760,
+          "relativeDuration": 1713
+        },
+        {
+          "text": "只要规则满足三点：",
+          "relativeStart": 6553,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "主持人知道答案，",
+          "relativeStart": 8683,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "一定开羊门，",
+          "relativeStart": 10645,
+          "relativeDuration": 1548
+        },
+        {
+          "text": "一定给你换门机会。",
+          "relativeStart": 12273,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "那么答案就很稳。",
+          "relativeStart": 14403,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "坚持原门，",
+          "relativeStart": 16365,
+          "relativeDuration": 1713
+        }
+      ],
+      "visualHint": "规则条件卡片：知道答案、一定开羊门、给换门机会，三条打勾。"
+    },
+    {
+      "id": "scene_015",
+      "startTime": 229598,
+      "duration": 17617,
+      "segments": [
+        {
+          "text": "等于相信第一次就蒙中。",
+          "relativeStart": 0,
+          "relativeDuration": 2383
+        },
+        {
+          "text": "选择换门，",
+          "relativeStart": 2463,
+          "relativeDuration": 1713
+        },
+        {
+          "text": "等于押注第一次没蒙中。",
+          "relativeStart": 4256,
+          "relativeDuration": 2383
+        },
+        {
+          "text": "而第一次没蒙中的概率，",
+          "relativeStart": 6719,
+          "relativeDuration": 2383
+        },
+        {
+          "text": "本来就是三分之二。",
+          "relativeStart": 9182,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "所以当主持人问你换不换，",
+          "relativeStart": 11312,
+          "relativeDuration": 2550
+        },
+        {
+          "text": "更聪明的选择是：",
+          "relativeStart": 13942,
+          "relativeDuration": 1882
+        },
+        {
+          "text": "换。",
+          "relativeStart": 15904,
+          "relativeDuration": 1713
+        }
+      ],
+      "visualHint": "结尾总结板书：不换=押第一次蒙中，换=押第一次没蒙中；最终大字“换”。"
+    }
+  ]
+}

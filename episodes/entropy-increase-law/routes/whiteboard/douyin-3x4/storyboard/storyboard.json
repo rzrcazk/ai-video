@@ -1,0 +1,869 @@
+{
+  "totalDuration": 286199,
+  "sceneCount": 26,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 0,
+      "duration": 15260,
+      "segments": [
+        {
+          "text": "如果世界会慢慢变乱，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "那努力还有意义吗？",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "熵增定律最吓人的地方，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "不是它预言毁灭。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "而是它提醒我们：",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "混乱会自动发生。",
+          "relativeStart": 10900,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "秩序却必须有人维护。",
+          "relativeStart": 13080,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "白板中央写“熵增定律”，左侧画自动扩散的混乱线团，右侧画被手维护的整齐方块。"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 15260,
+      "duration": 11187,
+      "segments": [
+        {
+          "text": "先把熵说简单一点。",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "熵，可以理解成系统的混乱度，",
+          "relativeStart": 2180,
+          "relativeDuration": 2106
+        },
+        {
+          "text": "也可以理解成能量变得不好用。",
+          "relativeStart": 4416,
+          "relativeDuration": 2281
+        },
+        {
+          "text": "一杯热水放在桌上，",
+          "relativeStart": 6827,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "它会慢慢变凉。",
+          "relativeStart": 9007,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画一杯热水和温度箭头，旁边写“熵=混乱度/能量不好用”。"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 26447,
+      "duration": 8720,
+      "segments": [
+        {
+          "text": "不是热量消失了，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "而是热量散到空气里，",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "再也难集中起来做事。",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "这就是熵在增加。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画热量从杯子向空气散开，能量箭头由集中变分散。"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 35167,
+      "duration": 10900,
+      "segments": [
+        {
+          "text": "再看一个日常画面。",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "刚整理好的书桌，",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "只要几天不收拾，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "纸张、杯子、数据线，",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "就会自己长成一片混乱。",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画书桌从整齐到杂乱的对比，纸张、杯子、数据线逐渐散开。"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 46067,
+      "duration": 10900,
+      "segments": [
+        {
+          "text": "没有什么神秘力量。",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "只是整齐状态很少，",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "混乱状态太多。",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "所以不干预的时候，",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "系统更容易滑向混乱。",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画“整齐状态少、混乱状态多”的分叉图，箭头自然滑向混乱。"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 56967,
+      "duration": 10900,
+      "segments": [
+        {
+          "text": "热力学第二定律说的是：",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "在一个孤立系统里，",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "熵的总量不会自发减少。",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "注意两个关键词。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "第一，孤立系统。",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "板书“热力学第二定律”，画孤立系统边界和熵向上箭头。"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 67867,
+      "duration": 10900,
+      "segments": [
+        {
+          "text": "也就是不和外界交换物质，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "也不交换能量。",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "第二，自发减少。",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "它不是说永远不能变整齐，",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "而是说整齐需要代价。",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画两个关键词卡片：“孤立系统”“自发减少”，用边界和锁头表示封闭。"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 78767,
+      "duration": 13080,
+      "segments": [
+        {
+          "text": "你整理房间，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "房间的熵变小了。",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "但你消耗了体力，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "身体释放了热量。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "把更大的环境算进去，",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "总熵仍然增加。",
+          "relativeStart": 10900,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画人整理房间，房间变整齐，同时身体热量散到外部环境。"
+    },
+    {
+      "id": "scene_009",
+      "startTime": 91847,
+      "duration": 13080,
+      "segments": [
+        {
+          "text": "所以熵增不是一句鸡汤，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "它是方向性的规律。",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "能量会从集中走向分散，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "结构会从可控走向松散，",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "如果没有持续输入，",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "秩序就会慢慢掉线。",
+          "relativeStart": 10900,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画集中能量到分散能量的流程，结构从清晰网格变松散线条。"
+    },
+    {
+      "id": "scene_010",
+      "startTime": 104927,
+      "duration": 8720,
+      "segments": [
+        {
+          "text": "这也是为什么很多事，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "开始很清楚，后来变复杂。",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "一个项目刚启动时，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "目标、分工、文件都很整齐。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画一个项目启动板：目标、分工、文件三列清楚排列。"
+    },
+    {
+      "id": "scene_011",
+      "startTime": 113647,
+      "duration": 8720,
+      "segments": [
+        {
+          "text": "但时间一长，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "需求变多，沟通变少，",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "临时方案堆在一起，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "系统就开始熵增。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画需求、沟通、临时方案堆叠成杂乱系统，标注“项目熵增”。"
+    },
+    {
+      "id": "scene_012",
+      "startTime": 122367,
+      "duration": 13080,
+      "segments": [
+        {
+          "text": "一个人的生活也是这样。",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "你不需要刻意变混乱。",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "只要不睡好，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "不复盘，",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "不处理小问题，",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "生活就会自动积灰。",
+          "relativeStart": 10900,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画人的生活仪表盘积灰：睡眠、复盘、小问题三个指示灯变暗。"
+    },
+    {
+      "id": "scene_013",
+      "startTime": 135447,
+      "duration": 13080,
+      "segments": [
+        {
+          "text": "这听起来悲观，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "但真正的重点在后半句。",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "熵增无法彻底战胜，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "却可以局部对抗。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "方法不是喊口号，",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "而是让系统不再孤立。",
+          "relativeStart": 10900,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画局部对抗熵增的转折，封闭圆被打开，外部能量进入。"
+    },
+    {
+      "id": "scene_014",
+      "startTime": 148527,
+      "duration": 8720,
+      "segments": [
+        {
+          "text": "第一步，打开系统。",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "人要和外界交换信息。",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "读书、请教、旅行、训练，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "都是在引入新的能量。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画第一步“打开系统”，书本、对话、旅行、训练四个输入箭头进入人。"
+    },
+    {
+      "id": "scene_015",
+      "startTime": 157247,
+      "duration": 8720,
+      "segments": [
+        {
+          "text": "一个封闭的人，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "会反复使用旧答案。",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "一个开放的人，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "会不断更新自己的模型。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画封闭旧答案和开放新模型的对比，旧循环变成更新箭头。"
+    },
+    {
+      "id": "scene_016",
+      "startTime": 165967,
+      "duration": 10900,
+      "segments": [
+        {
+          "text": "第二步，持续做功。",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "所谓外力做功，",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "放到生活里，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "就是主动整理、主动选择，",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "主动把重要的事往前推。",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画第二步“持续做功”，手把重要事项推向前方，旁边是主动整理和主动选择。"
+    },
+    {
+      "id": "scene_017",
+      "startTime": 176867,
+      "duration": 13080,
+      "segments": [
+        {
+          "text": "不要等桌面变成废墟，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "才想起收拾。",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "不要等关系裂开，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "才想起沟通。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "不要等身体报警，",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "才想起休息。",
+          "relativeStart": 10900,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画三个不要等：桌面废墟、关系裂缝、身体报警，用提前维护箭头连接。"
+    },
+    {
+      "id": "scene_018",
+      "startTime": 189947,
+      "duration": 10900,
+      "segments": [
+        {
+          "text": "第三步，建立低成本秩序。",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "真正厉害的熵减，",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "不是每天靠意志硬撑。",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "而是设计一套环境，",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "让好行为更容易发生。",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画第三步“低成本秩序”，环境设计成轨道，让好行为顺着轨道发生。"
+    },
+    {
+      "id": "scene_019",
+      "startTime": 200847,
+      "duration": 13080,
+      "segments": [
+        {
+          "text": "比如固定睡眠时间，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "固定整理入口，",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "固定复盘清单，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "固定把杂事清空。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "秩序不是一次性成就，",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "而是一种维护机制。",
+          "relativeStart": 10900,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画固定睡眠、整理入口、复盘清单、杂事清空四个大图标。"
+    },
+    {
+      "id": "scene_020",
+      "startTime": 213927,
+      "duration": 10900,
+      "segments": [
+        {
+          "text": "这里也要纠正一个误解。",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "熵增定律不等于宿命论。",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "它没有说努力没用，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "恰恰相反，",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "它说明努力为什么必要。",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画“不是宿命论”的叉号，旁边写“努力为什么必要”。"
+    },
+    {
+      "id": "scene_021",
+      "startTime": 224827,
+      "duration": 8951,
+      "segments": [
+        {
+          "text": "因为不努力，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "系统就会沿着最省力的方向走。",
+          "relativeStart": 2180,
+          "relativeDuration": 2281
+        },
+        {
+          "text": "而最省力的方向，",
+          "relativeStart": 4591,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "通常不是你想要的方向。",
+          "relativeStart": 6771,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画最省力方向和目标方向分叉，省力箭头滑向混乱，目标箭头需要做功。"
+    },
+    {
+      "id": "scene_022",
+      "startTime": 233778,
+      "duration": 10900,
+      "segments": [
+        {
+          "text": "从宇宙尺度看，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "恒星会燃尽，",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "能量会摊平，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "热寂是一个遥远图景。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "但从人的尺度看，",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画宇宙尺度：恒星燃尽、能量摊平、远处写“热寂”。"
+    },
+    {
+      "id": "scene_023",
+      "startTime": 244678,
+      "duration": 8720,
+      "segments": [
+        {
+          "text": "我们能做的事情很具体。",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "给混乱命名，",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "给系统开口，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "给秩序持续供能。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画人的尺度：给混乱命名、给系统开口、给秩序供能三步。"
+    },
+    {
+      "id": "scene_024",
+      "startTime": 253398,
+      "duration": 11131,
+      "segments": [
+        {
+          "text": "所以别把熵增只看成恐怖预言。",
+          "relativeStart": 0,
+          "relativeDuration": 2281
+        },
+        {
+          "text": "它更像一张说明书。",
+          "relativeStart": 2411,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "它告诉你：",
+          "relativeStart": 4591,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "凡是值得的东西，",
+          "relativeStart": 6771,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "都需要被维护。",
+          "relativeStart": 8951,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画一本说明书，标题“熵增不是恐怖预言”，翻到维护页。"
+    },
+    {
+      "id": "scene_025",
+      "startTime": 264529,
+      "duration": 8720,
+      "segments": [
+        {
+          "text": "房间如此，",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "身体如此，",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "关系如此，",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "公司和文明也是如此。",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画房间、身体、关系、公司、文明五个维护对象，以同一条能量线连接。"
+    },
+    {
+      "id": "scene_026",
+      "startTime": 273249,
+      "duration": 12950,
+      "segments": [
+        {
+          "text": "最后记住一句话。",
+          "relativeStart": 0,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "混乱会免费到来，",
+          "relativeStart": 2180,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "秩序从来不是免费的。",
+          "relativeStart": 4360,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "所谓成长，",
+          "relativeStart": 6540,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "就是在看清这个规律之后，",
+          "relativeStart": 8720,
+          "relativeDuration": 2050
+        },
+        {
+          "text": "仍然愿意一次次做功。",
+          "relativeStart": 10900,
+          "relativeDuration": 2050
+        }
+      ],
+      "visualHint": "画结尾金句：混乱免费到来，秩序需要做功；人物持续给秩序充电。"
+    }
+  ]
+}

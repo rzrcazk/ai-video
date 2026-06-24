@@ -1,0 +1,72 @@
+objc[74908]: Class AVFFrameReceiver is implemented in both /Volumes/juanshen/github/ai-video/.agents/skills/whiteboard-animation/.venv/lib/python3.9/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x10643c3a8) and /Volumes/juanshen/github/ai-video/.agents/skills/whiteboard-animation/.venv/lib/python3.9/site-packages/av/.dylibs/libavdevice.61.3.100.dylib (0x10d7483a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[74908]: Class AVFAudioReceiver is implemented in both /Volumes/juanshen/github/ai-video/.agents/skills/whiteboard-animation/.venv/lib/python3.9/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x10643c3f8) and /Volumes/juanshen/github/ai-video/.agents/skills/whiteboard-animation/.venv/lib/python3.9/site-packages/av/.dylibs/libavdevice.61.3.100.dylib (0x10d7483f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+==================================================
+白板手绘动画生成器
+==================================================
+
+读取图片: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/image/scene_001_jimeng.png
+  原始尺寸: 2560x1440
+  目标尺寸: 1920x1080
+
+预处理图片...
+  绘制顺序已生成: 1670 个格子, 7 个布局块
+加载手部素材...
+  手部尺寸: 303x493
+
+时长计算: 总时长 18300ms (18.300s) = 1098帧
+  动画: 15.800s (948帧), 停留: 2.500s (150帧)
+  线稿: 632帧, 上色: 316帧 (2:1)
+  skip_rate=4, 线稿格子数: 2528, 上色格子数: 1264
+
+开始生成动画 (split_len=10, skip_rate=4, frame_rate=60)...
+  网格总数: 108x192, 有内容的格子: 1670, 目标帧: 632
+  进度: 5% (100/1670)
+  进度: 11% (200/1670)
+  进度: 17% (300/1670)
+  进度: 23% (400/1670)
+  进度: 29% (500/1670)
+  进度: 35% (600/1670)
+  进度: 41% (700/1670)
+  进度: 47% (800/1670)
+  进度: 53% (900/1670)
+  进度: 59% (1000/1670)
+  进度: 65% (1100/1670)
+  进度: 71% (1200/1670)
+  进度: 77% (1300/1670)
+  进度: 83% (1400/1670)
+  进度: 89% (1500/1670)
+  进度: 95% (1600/1670)
+  绘制完成，共 1670 步, 写入 632 帧
+
+开始上色阶段...
+  上色格子数: 1670 (笔刷半径: 50px, 目标帧: 316)
+  上色进度: 5%
+  上色进度: 11%
+  上色进度: 17%
+  上色进度: 23%
+  上色进度: 29%
+  上色进度: 35%
+  上色进度: 41%
+  上色进度: 47%
+  上色进度: 53%
+  上色进度: 59%
+  上色进度: 65%
+  上色进度: 71%
+  上色进度: 77%
+  上色进度: 83%
+  上色进度: 89%
+  上色进度: 95%
+  上色完成，共 1670 步, 写入 316 帧
+
+原始视频生成完成: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213353_028337.mp4
+  耗时: 10.0秒
+
+转码为 H.264...
+  H.264 转码完成: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213353_028337_h264.mp4
+
+最终视频: /Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213353_028337_h264.mp4
+  文件大小: 6.3 MB
+__RESULT_JSON__
+{"success": true, "videoPath": "/Volumes/juanshen/github/ai-video/episodes/ep_20260621_概率的本质_频率派vs贝叶斯派/routes/whiteboard/master/video/vid_20260622_213353_028337_h264.mp4", "durationMs": 18300, "frameRate": 60, "splitLen": 10, "skipRate": 4, "sizeMB": 6.3}
+==================================================
+完成!

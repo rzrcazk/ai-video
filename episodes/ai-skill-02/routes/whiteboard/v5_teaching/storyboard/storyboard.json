@@ -1,0 +1,347 @@
+{
+  "totalDuration": 124500,
+  "sceneCount": 17,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 0,
+      "duration": 12500,
+      "segments": [
+        {
+          "text": "想让 AI 自动发邮件、查天气、写代码？",
+          "relativeStart": 0,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "光靠对话可做不到。",
+          "relativeStart": 3300,
+          "relativeDuration": 2200
+        },
+        {
+          "text": "你需要给 AI 装\"外挂\"——也就是 Skill。",
+          "relativeStart": 5800,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "今天一次讲清楚：Skill 是什么、怎么写、怎么用。",
+          "relativeStart": 8800,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "白板大标题\"AI Skill = AI 的外挂插件\"，旁边画一个简笔机器人和加号，下方列举\"发邮件、查天气、写代码\"三个功能图标。"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 12500,
+      "duration": 4800,
+      "segments": [
+        {
+          "text": "一个标准的 Skill，就是一个文件夹。",
+          "relativeStart": 0,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "里面至少要有这四个东西。",
+          "relativeStart": 2300,
+          "relativeDuration": 2200
+        }
+      ],
+      "visualHint": "画一个文件夹图标，标注\"一个 Skill = 一个文件夹\"，为目录树做铺垫。"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 17300,
+      "duration": 6500,
+      "segments": [
+        {
+          "text": "第一个是 skill.md，它是 Skill 的身份证。",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "里面写着：这个 Skill 叫什么名字、什么时候用、怎么用。",
+          "relativeStart": 3000,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "目录树第一分支：skill.md 文件，带星星标记，旁边写\"身份证\"三个字，文件内展示几行描述文字。"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 23800,
+      "duration": 3000,
+      "segments": [
+        {
+          "text": "第二个是 scripts 文件夹，放真正干活的代码。",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "目录树第二分支：scripts/ 文件夹，下面画一个小代码块图标（{ }符号），标注\"代码\"。"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 26800,
+      "duration": 3000,
+      "segments": [
+        {
+          "text": "第三个是 reference 文件夹，放说明书引用的资料。",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "目录树第三分支：reference/ 文件夹，下面画几页纸的图标，标注\"资料\"。"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 29800,
+      "duration": 6200,
+      "segments": [
+        {
+          "text": "第四个是 assets 文件夹，放图片素材。",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "这四个凑齐，一个 Skill 就完整了。",
+          "relativeStart": 3000,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "目录树第四分支：assets/ 文件夹，下面画一张图片图标，标注\"素材\"。四个分支全部亮起，打勾。"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 36000,
+      "duration": 2800,
+      "segments": [
+        {
+          "text": "想自己写一个 Skill，有三条路。",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        }
+      ],
+      "visualHint": "白板顶部写\"写 Skill 的 3 条路\"，下面画三条平行箭头，箭头起点对齐。"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 38800,
+      "duration": 6000,
+      "segments": [
+        {
+          "text": "第一条：用官方自带的 Skill Creator。",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "它是一个专门帮你生成 Skill 框架的工具。",
+          "relativeStart": 3000,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "第一条路：画一个工具/扳手图标，标注\"官方 Skill Creator\"，旁边画一个框架示意图。"
+    },
+    {
+      "id": "scene_009",
+      "startTime": 44800,
+      "duration": 9000,
+      "segments": [
+        {
+          "text": "第二条：安装一个 Writing Skill。",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "它会一步步问你：要什么功能、什么规则。",
+          "relativeStart": 3000,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "你回答，它自动填好。",
+          "relativeStart": 6500,
+          "relativeDuration": 2200
+        }
+      ],
+      "visualHint": "第二条路：画一支笔的图标，标注\"Writing Skill\"，旁边画一个问答对话框（问：功能？规则？答：自动填）。"
+    },
+    {
+      "id": "scene_010",
+      "startTime": 53800,
+      "duration": 12200,
+      "segments": [
+        {
+          "text": "第三条最简单：直接对 AI 说。",
+          "relativeStart": 0,
+          "relativeDuration": 2200
+        },
+        {
+          "text": "\"帮我写一个发邮件的 Skill，规则是...\"",
+          "relativeStart": 2500,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "AI 一边问一边写，整套帮你搞定。",
+          "relativeStart": 6000,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "三条路，从繁到简，挑顺手的就行。",
+          "relativeStart": 9000,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "第三条路：画一个对话框，里面写\"帮我写发邮件 Skill\"，旁边画 AI 机器人点头写字的动作。三条路下方汇总：\"从繁到简\"。"
+    },
+    {
+      "id": "scene_011",
+      "startTime": 66000,
+      "duration": 8800,
+      "segments": [
+        {
+          "text": "写好了 Skill，还不能直接用。",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "必须做一件事：拷贝。",
+          "relativeStart": 2800,
+          "relativeDuration": 2200
+        },
+        {
+          "text": "拷贝到哪里？一个叫 .cloud-skills 的目录。",
+          "relativeStart": 5300,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "画面中央画一个 Skill 文件夹，一个大箭头指向右侧的目录 .cloud-skills/，箭头上方写\"拷贝\"两个大字。"
+    },
+    {
+      "id": "scene_012",
+      "startTime": 74800,
+      "duration": 3000,
+      "segments": [
+        {
+          "text": "但这里有个关键概念：项目级 和 用户级。",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "画面分成左右两半，中间画一条竖线。左边写\"项目级\"，右边写\"用户级\"，两个大字高亮。"
+    },
+    {
+      "id": "scene_013",
+      "startTime": 77800,
+      "duration": 7000,
+      "segments": [
+        {
+          "text": "项目级，就是把 Skill 拷贝到当前工作目录的 .cloud-skills 里。",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "只有这个目录下的项目，才能用这个 Skill。",
+          "relativeStart": 3500,
+          "relativeDuration": 3200
+        }
+      ],
+      "visualHint": "左半边：画一个工作目录文件夹，里面有个 .cloud-skills/ 子文件夹，Skill 文件夹在里面。箭头指向\"当前项目可用\"。"
+    },
+    {
+      "id": "scene_014",
+      "startTime": 84800,
+      "duration": 10000,
+      "segments": [
+        {
+          "text": "用户级，就是把 Skill 拷贝到 AI 安装目录的 .cloud-skills 里。",
+          "relativeStart": 0,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "这样，你电脑上的所有项目，都能用这个 Skill。",
+          "relativeStart": 3500,
+          "relativeDuration": 3200
+        },
+        {
+          "text": "想专属就项目级，想通用就用户级。",
+          "relativeStart": 7000,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "右半边：画一个 AI 安装目录（比如 ~/.codex/），里面有个 .cloud-skills/ 子文件夹。箭头指向\"所有项目可用\"。下方总结：\"专属 vs 通用\"。"
+    },
+    {
+      "id": "scene_015",
+      "startTime": 94800,
+      "duration": 3200,
+      "segments": [
+        {
+          "text": "拷贝对了，AI 才能真正调用你的 Skill。",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "左右两半并列，中间 Skill 文件夹有两个箭头分别指向左右。底部大勾：\"拷贝对了才能用\"。"
+    },
+    {
+      "id": "scene_016",
+      "startTime": 98000,
+      "duration": 18000,
+      "segments": [
+        {
+          "text": "懒得自己写？网上有很多现成的。",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "去 skills.ss 这个网站，按使用量排名搜索。",
+          "relativeStart": 2800,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "找到想要的，下载、拷贝、直接用。",
+          "relativeStart": 5800,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "还可以装一个 find-skills 插件。",
+          "relativeStart": 8800,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "直接在 AI 里搜，不用打开浏览器。",
+          "relativeStart": 11800,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "别人的 Skill，也是你的 Skill。",
+          "relativeStart": 14800,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "画一个浏览器窗口：地址栏 skills.ss，下面列表显示 Skill 名称和下载量。旁边画一个搜索框，写 find-skills。"
+    },
+    {
+      "id": "scene_017",
+      "startTime": 116000,
+      "duration": 8500,
+      "segments": [
+        {
+          "text": "记住：Skill 就是 AI 的外挂。",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "写对了、放对了、用对了，AI 才能真正帮你干活。",
+          "relativeStart": 2800,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "去写一个属于你的 Skill 吧。",
+          "relativeStart": 5800,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "回到目录树，四个分支全部亮起发光。底部大标题：\"Skill = AI 的外挂\"，旁边写\"动手写一个吧\"。"
+    }
+  ]
+}

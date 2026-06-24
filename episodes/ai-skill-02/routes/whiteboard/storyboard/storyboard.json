@@ -1,0 +1,235 @@
+{
+  "totalDuration": 100500,
+  "sceneCount": 8,
+  "scenes": [
+    {
+      "id": "scene_001",
+      "startTime": 500,
+      "duration": 14600,
+      "segments": [
+        {
+          "text": "别再做只会套模板的AI小白了！",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "想让你的AI助手自动帮你查天气，",
+          "relativeStart": 2800,
+          "relativeDuration": 2900
+        },
+        {
+          "text": "甚至自动去帮你发邮件吗？",
+          "relativeStart": 5800,
+          "relativeDuration": 2200
+        },
+        {
+          "text": "今天，教你给AI装上“超能力插件”！",
+          "relativeStart": 8300,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "用大白话带你搞懂如何编写和使用。",
+          "relativeStart": 11600,
+          "relativeDuration": 2500
+        }
+      ],
+      "visualHint": "画面中央画着一个呆萌的AI机器人拿着一叠生硬的“模板”纸张，上方画上一个大红色的叉（表示不要只套模板）。左右两边画出查天气的太阳/雨伞图标和发邮件的信封图标。最后给AI机器人画上一副红色的超人斗篷，胸前有闪电标志，代表被装上了“超能力插件”。"
+    },
+    {
+      "id": "scene_002",
+      "startTime": 15100,
+      "duration": 9000,
+      "segments": [
+        {
+          "text": "首先，来看看一个标准的技能结构。",
+          "relativeStart": 0,
+          "relativeDuration": 2400
+        },
+        {
+          "text": "它就像是一个精密的外挂工具包。",
+          "relativeStart": 2700,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "里面包含了五个最核心的要素。",
+          "relativeStart": 5700,
+          "relativeDuration": 3000
+        }
+      ],
+      "visualHint": "画一个被打开的精密工具箱（外挂工具包），从箱子里伸出齿轮、螺丝刀、扳手等工具，工具箱上方用醒目的字体写着“标准技能结构”，并画出一根连线指向 5 个空心圆圈，代表待填入的“五个最核心要素”。"
+    },
+    {
+      "id": "scene_003",
+      "startTime": 24100,
+      "duration": 18900,
+      "segments": [
+        {
+          "text": "第一是目录名，代表这个技能的身份证。",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "第二是skill.md，也就是技能说明书。",
+          "relativeStart": 3000,
+          "relativeDuration": 3100
+        },
+        {
+          "text": "它会告诉AI在什么情况下使用这个技能。",
+          "relativeStart": 6400,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "第三是scripts文件夹，存放干活的代码。",
+          "relativeStart": 9700,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "第四是reference，用来放参考文档。",
+          "relativeStart": 12700,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "第五是assets，存放图片等辅助素材。",
+          "relativeStart": 15700,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "画出一排五个并列的卡片或图标：1.身份证图标（上面写着ID/目录名）；2.展开的说明书折页（skill.md，画上放大镜和问号，写着“Why & When”）；3.电脑文件夹图标（scripts，露出代码行 </>）；4.一本书或文件夹（reference，代表参考文档）；5.一个带有照片和波浪线图标的文件夹（assets，代表媒体/图片素材）。每个图标都有细线连着主线，展示技能的核心五要素。"
+    },
+    {
+      "id": "scene_004",
+      "startTime": 43000,
+      "duration": 11300,
+      "segments": [
+        {
+          "text": "那么，如何去编写一个全新的技能呢？",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "这里有三条路可以供你选择。",
+          "relativeStart": 2800,
+          "relativeDuration": 2000
+        },
+        {
+          "text": "第一，直接使用官方提供的快捷创建脚本。",
+          "relativeStart": 5100,
+          "relativeDuration": 2900
+        },
+        {
+          "text": "第二，借助专门的写作技能包来辅助。",
+          "relativeStart": 8300,
+          "relativeDuration": 2700
+        }
+      ],
+      "visualHint": "画面左侧是一个人看着一个大问号（如何编写全新技能），右侧分出三条分叉路口。第一条路上画着一个闪烁的快捷命令脚本图标（像是一个快速启动的火箭 $）；第二条路旁立着一本书和笔的图标（代表写作辅助技能包）。"
+    },
+    {
+      "id": "scene_005",
+      "startTime": 54300,
+      "duration": 10000,
+      "segments": [
+        {
+          "text": "最省事的第三种：直接对AI说出要求！",
+          "relativeStart": 0,
+          "relativeDuration": 2900
+        },
+        {
+          "text": "例如：帮我写个发邮件的技能，规则如下。",
+          "relativeStart": 3200,
+          "relativeDuration": 3000
+        },
+        {
+          "text": "AI就会自动引导你，一步步帮你写好。",
+          "relativeStart": 6500,
+          "relativeDuration": 3000
+        }
+      ],
+      "visualHint": "承接上一场景，指向第三条分叉路，画上一个大大的对话气泡（直接说出要求），里面是写信和发邮件的规则描述。右侧画出AI机器人和人正在进行对话，AI头顶冒出一步步导向终点旗帜的路径（引导完成）。"
+    },
+    {
+      "id": "scene_006",
+      "startTime": 64300,
+      "duration": 15000,
+      "segments": [
+        {
+          "text": "写好之后，千万别以为直接就能用了。",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "想要生效，必须先有一个拷贝的过程！",
+          "relativeStart": 3000,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "这里需要区分两个概念：项目级和用户级。",
+          "relativeStart": 6000,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "项目级，是指把技能拷贝到当前目录。",
+          "relativeStart": 9000,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "只有这个项目能用它，适合你的专属定制。",
+          "relativeStart": 11800,
+          "relativeDuration": 2900
+        }
+      ],
+      "visualHint": "画一个装满文件的文件夹被虚线复制（拷贝过程），分别指向两个不同的范围：左侧是一个小房子或局部圈圈，写着“项目级（当前项目）”，里面画一个特定的小锁和钥匙，代表专属定制，只有此项目可用。"
+    },
+    {
+      "id": "scene_007",
+      "startTime": 79300,
+      "duration": 9000,
+      "segments": [
+        {
+          "text": "而用户级，是拷贝到系统用户根目录下。",
+          "relativeStart": 0,
+          "relativeDuration": 2500
+        },
+        {
+          "text": "这意味着你的电脑里，所有项目都能白嫖！",
+          "relativeStart": 2800,
+          "relativeDuration": 2900
+        },
+        {
+          "text": "拷贝到对应的skills目录才生效。",
+          "relativeStart": 6000,
+          "relativeDuration": 2500
+        }
+      ],
+      "visualHint": "右侧画出一个大地球或巨大的齿轮系统，代表“用户级（系统根目录）”。周围围绕着很多代表不同项目的小电脑，都在免费白嫖这个技能。最下方写着目标路径“拷贝到 /skills 目录”，打上绿色的对勾。"
+    },
+    {
+      "id": "scene_008",
+      "startTime": 88300,
+      "duration": 12200,
+      "segments": [
+        {
+          "text": "觉得写代码太麻烦？也可以白嫖别人的！",
+          "relativeStart": 0,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "去skills.ss开源网站，各种技能应有尽有。",
+          "relativeStart": 3000,
+          "relativeDuration": 2900
+        },
+        {
+          "text": "直接安装find-skills一键检索。",
+          "relativeStart": 6200,
+          "relativeDuration": 2700
+        },
+        {
+          "text": "给AI装上超能力插件，赶紧自己动手试试吧！",
+          "relativeStart": 9200,
+          "relativeDuration": 3000
+        }
+      ],
+      "visualHint": "画一个琳琅满目的开源应用商店橱窗，上面写着 skills.ss，橱窗里摆着各式各样的技能卡片。橱窗前画着一个一键搜索的放大镜框，里面写着 find-skills。最后画面出现一只手，给AI机器人扣上一顶发光的科技皇冠，并配上“立即动手”的动感箭头。"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "groups": [
+    {
+      "sceneId": "scene_001",
+      "fromIndex": 1,
+      "toIndex": 5,
+      "visualHint": "标题板：'最美的公式'大字，问号和五个常数符号散落"
+    },
+    {
+      "sceneId": "scene_002",
+      "fromIndex": 6,
+      "toIndex": 10,
+      "visualHint": "公式 e^(iπ)+1=0 写在中央，下方写'从地基开始搭'"
+    },
+    {
+      "sceneId": "scene_003",
+      "fromIndex": 11,
+      "toIndex": 17,
+      "visualHint": "水平数轴，零标左端，向右标一二三，双向箭头表示加减法"
+    },
+    {
+      "sceneId": "scene_004",
+      "fromIndex": 18,
+      "toIndex": 21,
+      "visualHint": "数轴标注'第一层地基'，零和一高亮"
+    },
+    {
+      "sceneId": "scene_005",
+      "fromIndex": 22,
+      "toIndex": 25,
+      "visualHint": "一维数轴向二维平面展开的过渡图，问号"
+    },
+    {
+      "sceneId": "scene_006",
+      "fromIndex": 26,
+      "toIndex": 30,
+      "visualHint": "符号i，i²=-1，标注'乘以i=旋转90度'"
+    },
+    {
+      "sceneId": "scene_007",
+      "fromIndex": 31,
+      "toIndex": 36,
+      "visualHint": "数轴上3→3i→-3路径图，三箭头显示正右→正上→正左"
+    },
+    {
+      "sceneId": "scene_008",
+      "fromIndex": 37,
+      "toIndex": 44,
+      "visualHint": "复平面坐标系，a+bi乘以i变成-b+ai的代数变换，箭头旋转"
+    },
+    {
+      "sceneId": "scene_009",
+      "fromIndex": 45,
+      "toIndex": 52,
+      "visualHint": "复平面全图：乘法=缩放+旋转，标注'第二层地基'"
+    },
+    {
+      "sceneId": "scene_010",
+      "fromIndex": 53,
+      "toIndex": 59,
+      "visualHint": "竹林增长示意图，增长曲线趋近2.718的渐近线"
+    },
+    {
+      "sceneId": "scene_011",
+      "fromIndex": 60,
+      "toIndex": 70,
+      "visualHint": "e^x函数图像，切线斜率=函数值，标注'自驱动'，第三层地基"
+    },
+    {
+      "sceneId": "scene_012",
+      "fromIndex": 71,
+      "toIndex": 77,
+      "visualHint": "e^(ix)导数推导：f'=i·e^(ix)，箭头标注'多了一个i=旋转90度'"
+    },
+    {
+      "sceneId": "scene_013",
+      "fromIndex": 78,
+      "toIndex": 86,
+      "visualHint": "甩绳子圆周运动图，速度切线箭头垂直于半径，单位圆"
+    },
+    {
+      "sceneId": "scene_014",
+      "fromIndex": 87,
+      "toIndex": 91,
+      "visualHint": "单位圆从(1,0)出发匀速前进，标注速率恒定半径为1"
+    },
+    {
+      "sceneId": "scene_015",
+      "fromIndex": 92,
+      "toIndex": 101,
+      "visualHint": "单位圆走π到达(-1,0)，e^(iπ)=-1，移项得欧拉公式"
+    },
+    {
+      "sceneId": "scene_016",
+      "fromIndex": 102,
+      "toIndex": 114,
+      "visualHint": "五层地基快速回顾，五个常数汇聚到等号，收束画面"
+    }
+  ]
+}

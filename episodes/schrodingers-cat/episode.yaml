@@ -1,0 +1,76 @@
+archive:
+  latest_archive: ''
+  policy: Archive old dist before replacing current formal deliverables.
+outputs:
+  audio: ''
+  current_dist: ../../dist/2026-06-13/
+  legacy:
+    remotion_old_dir: routes/remotion/legacy/2026-06-13/
+    vertical_old: dist/legacy/2026-06-13/薛定谔的猫-竖屏旧版.mp4
+  platforms:
+    bilibili:
+      aspect_ratio: '16:9'
+      cover: ../../dist/2026-06-13/bilibili/薛定谔的猫/薛定谔的猫-封面.jpg
+      date: '2026-06-13'
+      notes: 已迁入正式平台目录，文件名改为中文内容名。
+      platform: bilibili
+      status: generated
+      subtitle: ../../dist/2026-06-13/bilibili/薛定谔的猫/薛定谔的猫-B站-16x9-v01.srt
+      video: ../../dist/2026-06-13/bilibili/薛定谔的猫/薛定谔的猫-B站-16x9-v01.mp4
+    douyin:
+      aspect_ratio: '3:4'
+      cover: ../../dist/2026-06-13/douyin/薛定谔的猫/薛定谔的猫-封面.jpg
+      date: '2026-06-13'
+      notes: 已迁入正式平台目录，文件名改为中文内容名。
+      platform: douyin
+      status: generated
+      subtitle: ../../dist/2026-06-13/douyin/薛定谔的猫/薛定谔的猫-抖音-3x4-v01.srt
+      video: ../../dist/2026-06-13/douyin/薛定谔的猫/薛定谔的猫-抖音-3x4-v01.mp4
+    xiaohongshu:
+      aspect_ratio: '9:16'
+      cover: ../../dist/2026-06-14/xiaohongshu/薛定谔的猫/薛定谔的猫-封面.jpg
+      date: '2026-06-14'
+      notes: 已迁入正式平台目录，文件名改为中文内容名。
+      platform: xiaohongshu
+      status: generated
+      subtitle: ../../dist/2026-06-14/xiaohongshu/薛定谔的猫/薛定谔的猫-小红书-9x16-v01.srt
+      video: ../../dist/2026-06-14/xiaohongshu/薛定谔的猫/薛定谔的猫-小红书-9x16-v01.mp4
+  preview: ../../dist/2026-06-13/bilibili/薛定谔的猫/薛定谔的猫-封面.jpg
+  primary_schema: outputs.platforms
+  subtitle: ../../dist/2026-06-13/bilibili/薛定谔的猫/薛定谔的猫-B站-16x9-v01.srt
+  version: 1
+  video: ../../dist/2026-06-13/bilibili/薛定谔的猫/薛定谔的猫-B站-16x9-v01.mp4
+rewrite:
+  notes: rewrite/rewrite-notes.md
+  script: rewrite/script.md
+  srt: rewrite/rewrite.srt
+route:
+  reason: 用户选择 Whiteboard 路线，并指定 B站横屏 16:9；目标是将参考视频结构改写为原创白板科普视频。
+  selected: whiteboard
+  selected_at: '2026-06-13'
+slug: schrodingers-cat
+source:
+  notes: reference/lapian/transcript.txt
+  reference_subtitle: reference/解析：物理学四大神兽之薛定谔的猫.字幕.ai-zh.srt
+  reference_video: reference/解析：物理学四大神兽之薛定谔的猫.mp4
+status: delivered
+title: 薛定谔的猫原创白板科普
+tts:
+  analysis_method: manual
+  confidence: 0.741
+  content_type: physics
+  llm_analysis:
+    atmosphere: 科普课堂
+    emotional_tone: 有趣、轻松，略带神秘
+    narrative_perspective: 第三人称讲解
+    rhythm: 中等节奏
+  matched_keywords:
+  - 物理
+  - 量子
+  - 力学
+  - 原子
+  - 粒子
+  model: mimo-v2.5-tts-voicedesign
+  provider: mimo
+  reason: 物理科普内容，需要沉稳的语调来解释复杂概念
+  voice_style: 沉稳清晰的男声，语速适中，语气中带点探索和引导的感觉
